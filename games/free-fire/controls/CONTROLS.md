@@ -1,24 +1,12 @@
-# Controls and configurations — Free Fire
+# Controls and settings — Garena Free Fire
 
-**Research status:** UNRESEARCHED
+**Status:** PARTIAL / INCOMPLETE.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / area | Verified information | Source / limitation |
+| --- | --- | --- |
+| Android / iOS touch | Mobile FPS touch interface; complete button positions and mapping not captured from official source in this batch. | Capture current Free Fire and Free Fire MAX in-game control HUD separately. |
+| Custom HUD / sensitivity | Current HUD editor and sensitivity options not documented here. | Capture from live build and record device resolution/build. |
+| Clash Squad / Battle Royale | Mode-specific purchases, loadouts and actions need separate capture. | Do not assume same interaction flow. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Required capture
+Record all relevant actions, movement, camera, combat, abilities, interaction, inventory, map, menu, communication, accessibility and remapping by exact platform/device/version. For platform/creator ecosystems, distinguish editor controls from the controls of each individual experience.

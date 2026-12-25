@@ -1,22 +1,16 @@
-# Feature matrix — Roblox
+# Feature matrix — Roblox (creation platform reference)
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+**Status:** PARTIAL. Verified means official source material supports the stated capability.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Status | Verified description | Source | GameWave implementation implication |
+| --- | --- | --- | --- | --- |
+| Creation suite | Verified | Studio supports building, scripting, testing and publishing experiences. | Roblox Creator Hub | Use a separate GameWave game development pipeline. |
+| 3D engine / physics | Verified | Engine includes physics simulation, data storage and 3D world building. | Roblox platform docs | Study physics, asset pipelines and simulation; implement TIKORA/GameWave own tech. |
+| Cloud / storage / APIs | Verified | Open Cloud APIs and data services support creator operations. | Roblox platform docs | Use robust APIs, persistence and secure server validation. |
+| Cross-device delivery | Verified | Intelligent streaming and multi-device delivery are documented. | Roblox platform docs | Optimize assets and stream world content per device capability. |
+| Avatar persistence | Verified | Avatars persist across Roblox experiences by default. | Roblox platform docs | Only adopt a shared GameWave profile system as a product decision; avoid copying platform assets. |
+| Social/community systems | EXCLUDED_FROM_GAMEWAVE | Roblox platform includes community/communication features; they are not part of GameWave scope. | Roblox Creator Hub / product context | Do not add social-network features to GameWave. |
+| Experience-specific gameplay controls | Not universal | Each experience may define controls; no universal single-game layout. | Roblox documentation | Build adaptable per-game inputs. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Implementation safeguards
+Do not claim a platform feature has been implemented merely because it appears in a reference. Validate GameWave's actual input, persistence, physics, streaming, multiplayer, security, performance, and device behavior in its real deployment. Social/community features remain excluded from GameWave.

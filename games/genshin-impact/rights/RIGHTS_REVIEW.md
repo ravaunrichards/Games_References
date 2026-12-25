@@ -1,27 +1,23 @@
 # Rights review — Genshin Impact
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+**Decision:** EXTERNAL_REFERENCE_ONLY; no commercial asset reuse approved.  
+**Review date:** 2026-12-25
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Official sources
+- HoYoverse — Genshin Impact official game page: https://genshin.hoyoverse.com/en/game
+- Genshin Impact verified official channel — Version 1.0 Gameplay Trailer: https://www.youtube.com/watch?v=SY3XGzDousM
+- HoYoverse — Genshin Impact update/news hub: https://genshin.hoyoverse.com/en/news
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Rights assessment
+HoYoverse and other rights holders control Genshin Impact's characters, Teyvat regions, elemental abilities/visuals, monsters, weapons, UI, art, music, voice, models and code. Official pages and trailers are research references only; no assets were downloaded. GameWave needs original RPG characters, regions, abilities, creatures, sound and interface or explicit commercial licences.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Clearance checklist
+- [ ] Identify creator and rights holder of each exact file.
+- [ ] Save and review the asset-specific licence/version.
+- [ ] Confirm commercial use, modification, redistribution, public display and sublicensing.
+- [ ] Clear trademarks, likenesses, user-generated media, audio and third-party assets separately.
+- [ ] Record attribution and restrictions.
+- [ ] Record source, original filename, acquisition date and SHA-256 for acquired, approved files.
+- [ ] Complete independent approval before GameWave integration.
+
+No publisher/creator assets were acquired in this batch.

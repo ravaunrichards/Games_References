@@ -1,24 +1,13 @@
-# Controls and configurations — Call of Duty Mobile
+# Controls and settings — Call of Duty: Mobile
 
-**Research status:** UNRESEARCHED
+**Status:** PARTIAL / INCOMPLETE.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / area | Verified information | Source / limitation |
+| --- | --- | --- |
+| Android / iOS touch | Mobile FPS controls; full HUD layout not transcribed from official publisher source. | Capture current Simple/Advanced control mode, HUD and layout. |
+| Controller | Supported controller models and mapping need current official support confirmation. | Do not assume console Call of Duty mapping. |
+| Gyroscope / sensitivity | Not fully documented in sources reviewed. | Capture each sensitivity preset and gyroscope option from live build. |
+| Mode-specific actions | Multiplayer and Battle Royale use different interactions and HUDs. | Document separately. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Required capture
+Record all relevant actions, movement, camera, combat, abilities, interaction, inventory, map, menu, communication, accessibility and remapping by exact platform/device/version. For platform/creator ecosystems, distinguish editor controls from the controls of each individual experience.

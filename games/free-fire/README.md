@@ -1,77 +1,43 @@
-# Free Fire
+# Garena Free Fire
 
 - **Reference ID:** `free-fire`
-- **Reference categories:** battle-royale, mobile
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** battle-royale;mobile
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Garena Free Fire is a mobile survival shooter with Battle Royale, Clash Squad and other modes. The official Garena page describes short-form matches and a mobile-first experience; Free Fire MAX is presented as a higher-fidelity variant with Firelink compatibility to play with Free Fire users. Garena's support article, updated February 17, 2026, describes Battle Royale with 50 players and Clash Squad as 4v4 rounds where the first team to win four rounds takes the match.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Verified gameplay / creation flow
+1. Choose Battle Royale, Ranked Battle Royale, Clash Squad, Ranked Clash Squad or a currently available alternate mode.
+2. Select a character/loadout and prepare for mobile combat.
+3. Battle Royale: deploy, gather gear, rotate with the safe zone and survive against other players.
+4. Clash Squad: compete in 4v4 rounds and win the required round count.
+5. Use weapons, movement, cover, character abilities and team coordination to win the selected mode.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified systems
+- Official Garena page identifies Battle Royale and Clash Squad as core modes.
+- The official support page states Battle Royale uses 50 players in the documented mode setup.
+- The support article states Clash Squad is a four-versus-four match in which the first side to win four rounds wins.
+- Free Fire MAX is described as a visual/presentation upgrade with Ultra HD resolution and enhanced effects while Firelink allows play with Free Fire users.
+- The official current site lists OB56 patch notes dated December 16, 2026; mode and feature details should be kept patch-stamped.
+- Official page describes approximate short match sessions and mobile accessibility; exact match length depends on mode and conditions.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Free%20Fire%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Free%20Fire%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls / input status
+Official product/support pages reviewed in this batch do not provide a full current touch-control diagram. Capture the active iOS/Android HUD and layout settings, including movement joystick, camera/aim, fire, scope, crouch/prone/jump, weapon/item select, character skills, gloo wall or tactical deployables, map, ping, teammate communication, vehicle actions, sensitivity, button sizing and custom HUD. Free Fire and Free Fire MAX can differ by version/device and must be checked separately.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official source register
+- **Garena — Free Fire official website** — https://ff.garena.com/en
+  - Type: Official current product page
+  - Evidence: Current description of Battle Royale, Clash Squad, Free Fire MAX, Firelink and official December 2026 patch/news.
+- **Garena Support — Game Modes** — https://ffsoporte.garena.com/hc/es-419/articles/360031569991-Modos-de-juego
+  - Type: Official support article, Spanish
+  - Evidence: Updated February 17, 2026; Battle Royale 50-player format and Clash Squad 4v4/first-to-four-rounds format.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation direction
+Study the verified high-level patterns only. Build original GameWave game mechanics, worlds, characters, maps, touch controls, physics, network logic, UI, models, textures, audio and code. For Roblox, use only creation-platform and engine architecture observations; exclude its social/community and messaging features from GameWave. Do not copy proprietary character, map, weapon, world or platform assets without explicit commercial rights.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
-
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
-
-## Required child folders
-```
-free-fire/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+## Media / rights
+The image manifest stores official external links only. No publisher/creator images, game packages, scripts, models, textures, audio or code were copied.

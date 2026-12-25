@@ -1,77 +1,47 @@
-# Roblox
+# Roblox (creation platform reference)
 
 - **Reference ID:** `roblox`
-- **Reference categories:** open-world, mobile
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** open-world;mobile;platform
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Roblox is not a single game; it is a user-generated 3D experience platform and creator toolchain. Roblox's official developer documentation describes Roblox Studio for building, scripting, testing and publishing, an engine with physics and storage services, Open Cloud APIs, creator asset management, localization and dynamic multi-device delivery. This record is included as a technical reference for game creation, avatar persistence and experience delivery—not as a social-network design reference for GameWave.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Verified gameplay / creation flow
+1. Create a new experience/project in the creator toolchain.
+2. Build 3D worlds, assets, gameplay logic and interactive systems in Studio.
+3. Script and test experience behavior, physics and persistence.
+4. Configure storage, localization, platform/client performance and assets.
+5. Publish the experience and use development analytics/operations to update it.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified systems
+- Roblox Creator Hub defines Roblox as a platform for creating, testing, distributing and monetizing experiences and avatar items.
+- Roblox Studio combines building, scripting, testing and publishing workflows.
+- Roblox Engine includes physics simulation, standard primitives and data storage capabilities.
+- Open Cloud exposes web APIs for creator tools and operations.
+- Roblox documentation describes cross-device delivery, intelligent client streaming, localization and cloud asset management.
+- Avatars persist across Roblox experiences by default; this is a platform-specific cross-experience identity design and is not a requirement for GameWave unless the user separately specifies one.
+- Roblox's platform includes community and communication features; those are deliberately excluded from GameWave's product scope.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Roblox%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Roblox%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls / input status
+Roblox does not have one universal game control set: each user-created experience can define its own controls and UI. Document the Studio editor controls separately from in-experience player controls. For GameWave research, capture only platform/engine-level input abstractions: keyboard, mouse, controller, touch, device-safe UI, input contexts, remapping and accessibility; do not copy another experience's control layout.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official source register
+- **Roblox Creator Hub — What is Roblox?** — https://create.roblox.com/docs/what-is-roblox
+  - Type: Official developer documentation
+  - Evidence: 3D creation platform for building, testing, distributing and monetizing experiences and avatar items.
+- **Roblox Creator Hub — Platform overview** — https://create.roblox.com/docs/platform
+  - Type: Official platform documentation
+  - Evidence: Roblox Studio, Engine, Open Cloud, physics, storage, localization, asset management, device streaming and customizable avatars.
+- **Roblox Creator Hub — Getting started** — https://create.roblox.com/docs/get-started/creating
+  - Type: Official developer documentation
+  - Evidence: Create account, Studio onboarding, experiences and creator workflow.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation direction
+Study the verified high-level patterns only. Build original GameWave game mechanics, worlds, characters, maps, touch controls, physics, network logic, UI, models, textures, audio and code. For Roblox, use only creation-platform and engine architecture observations; exclude its social/community and messaging features from GameWave. Do not copy proprietary character, map, weapon, world or platform assets without explicit commercial rights.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
-
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
-
-## Required child folders
-```
-roblox/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+## Media / rights
+The image manifest stores official external links only. No publisher/creator images, game packages, scripts, models, textures, audio or code were copied.

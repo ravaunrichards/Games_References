@@ -1,22 +1,15 @@
-# Feature matrix — Call Of Duty Mobile
+# Feature matrix — Call of Duty: Mobile
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+**Status:** PARTIAL. Verified means official source material supports the stated capability.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Status | Verified description | Source | GameWave implementation implication |
+| --- | --- | --- | --- | --- |
+| 5v5 multiplayer | Verified | Activision lists Team Deathmatch, Domination, Search & Destroy, Hardpoint, Frontline and other playlists. | Official app listing | Separate rules and scoring per mode. |
+| Battle Royale | Verified | 100-player mobile survival mode with squads, vehicles and tactical equipment. | Official app listing | Use authoritative player/match state. |
+| Maps | Partial | Official listing provides named examples; complete current map rotation not recorded. | Official app listing | Keep map rotation versioned. |
+| Ranked progression | Verified | Ranked competitive play and seasonal rewards are described. | Official app listing | Use fair progression and transparent reward rules. |
+| Loadouts / weapons / operator skills | Partial | Complete item and weapon catalogues not indexed. | Pending official guide | Version tuning and unlock rules. |
+| Controls / accessibility | Not yet researched | Full touch/controller HUD and accessibility settings not captured. | Pending | Capture from exact current client. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Implementation safeguards
+Do not claim a platform feature has been implemented merely because it appears in a reference. Validate GameWave's actual input, persistence, physics, streaming, multiplayer, security, performance, and device behavior in its real deployment. Social/community features remain excluded from GameWave.

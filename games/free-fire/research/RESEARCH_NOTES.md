@@ -1,28 +1,25 @@
-# Research notes — Free fire
+# Research notes — Garena Free Fire
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+**Status:** RESEARCHED_PARTIAL  
+**Checked:** 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official sources reviewed
+| Source | URL | Type | Evidence |
+| --- | --- | --- | --- |
+| Garena — Free Fire official website | [official source](https://ff.garena.com/en) | Official current product page | Current description of Battle Royale, Clash Squad, Free Fire MAX, Firelink and official December 2026 patch/news. |
+| Garena Support — Game Modes | [official source](https://ffsoporte.garena.com/hc/es-419/articles/360031569991-Modos-de-juego) | Official support article, Spanish | Updated February 17, 2026; Battle Royale 50-player format and Clash Squad 4v4/first-to-four-rounds format. |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified findings
+- Official Garena page identifies Battle Royale and Clash Squad as core modes.
+- The official support page states Battle Royale uses 50 players in the documented mode setup.
+- The support article states Clash Squad is a four-versus-four match in which the first side to win four rounds wins.
+- Free Fire MAX is described as a visual/presentation upgrade with Ultra HD resolution and enhanced effects while Firelink allows play with Free Fire users.
+- The official current site lists OB56 patch notes dated December 16, 2026; mode and feature details should be kept patch-stamped.
+- Official page describes approximate short match sessions and mobile accessibility; exact match length depends on mode and conditions.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Caveats and open tasks
+Official mode and product pages support the broad formats and current patch reference, but full character/weapon/mode rosters, touch controls and rank rules were not captured. The Spanish support article is an official Garena source; preserve its original URL and translated summary.
+
+
+
+Complete work must capture all applicable editions/platforms, update history, menus, controls, progression, maps/characters/items, accessibility, account/network rules and licensing.

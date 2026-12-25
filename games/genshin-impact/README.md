@@ -1,77 +1,47 @@
 # Genshin Impact
 
 - **Reference ID:** `genshin-impact`
-- **Reference categories:** open-world, mobile
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** open-world;mobile;role-playing
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Genshin Impact is an open-world action RPG set in Teyvat. The official HoYoverse page describes the Traveler's journey to reunite with a lost sibling, free exploration by climbing, gliding and swimming, elemental combat and party building. The official product page also describes co-op play with friends and cross-platform availability. Regions, character rosters, banners and events are live-service content and must be documented by version.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Verified gameplay / creation flow
+1. Create or load the Traveler account and follow the current Archon/quest progression.
+2. Explore Teyvat by running, climbing, swimming and gliding through landscapes and domains.
+3. Build a four-character party and combine elemental abilities to trigger combat reactions.
+4. Complete quests, domains, bosses, exploration challenges and events to acquire resources.
+5. Develop characters, weapons and artifacts and improve party synergy.
+6. Use supported co-op features for selected activities and progress through versioned updates.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified systems
+- The protagonist is the Traveler from another world searching for a lost sibling.
+- Teyvat is a connected open world with exploration across terrain by climbing, swimming and gliding.
+- Combat is based on seven elements and combinations/reactions; the official initial trailer identifies Anemo, Pyro, Electro, Cryo, Hydro, Dendro and Geo.
+- The product page describes parties built from characters with distinct abilities, personalities and combat styles.
+- The official page describes single-player campaign progression and co-op invitations/cross-platform play.
+- Character/region/event counts and availability evolve by version; old marketing pages may show historical counts and should not be treated as current roster totals.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Genshin%20Impact%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Genshin%20Impact%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls / input status
+The official gameplay page reviewed does not provide a complete current control table. Capture PC keyboard/mouse, PlayStation controller, Xbox controller, iOS/Android touch and supported controller mappings separately. Verify party switching, normal/charged attacks, elemental skill/burst, aim mode, jump/glide, climb, swim, interact, map, inventory, quests, menus, camera, sprint, accessibility and controller remapping. Do not assume controls map identically across platforms.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official source register
+- **HoYoverse — Genshin Impact official game page** — https://genshin.hoyoverse.com/en/game
+  - Type: Official product/gameplay page
+  - Evidence: Teyvat open world, Traveler story, exploration, elemental combat, party building, co-op and supported platforms.
+- **Genshin Impact verified official channel — Version 1.0 Gameplay Trailer** — https://www.youtube.com/watch?v=SY3XGzDousM
+  - Type: Official publisher channel video
+  - Evidence: Initial system overview: open-world exploration, elemental reactions, companion abilities and cross-platform co-op; historical release-era snapshot.
+- **HoYoverse — Genshin Impact update/news hub** — https://genshin.hoyoverse.com/en/news
+  - Type: Official current news hub
+  - Evidence: Versioned events, updates, character/region release context.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation direction
+Study the verified high-level patterns only. Build original GameWave game mechanics, worlds, characters, maps, touch controls, physics, network logic, UI, models, textures, audio and code. For Roblox, use only creation-platform and engine architecture observations; exclude its social/community and messaging features from GameWave. Do not copy proprietary character, map, weapon, world or platform assets without explicit commercial rights.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
-
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
-
-## Required child folders
-```
-genshin-impact/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+## Media / rights
+The image manifest stores official external links only. No publisher/creator images, game packages, scripts, models, textures, audio or code were copied.

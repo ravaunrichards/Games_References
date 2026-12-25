@@ -1,21 +1,15 @@
-# Phase and content index — Call of duty mobile
+# Phase / creation index — Call of Duty: Mobile
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** PARTIAL. These are verified high-level flows, not exhaustive level, character or item indexes.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase / system | Description | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Mode hub / loadout | Select Multiplayer or Battle Royale and configure loadout | Activision app listing | Verified broad modes |
+| 02 | 5v5 multiplayer match | Play Team Deathmatch, Domination, Search & Destroy, Hardpoint or Frontline | Activision listing | Verified examples |
+| 03 | Objective execution | Eliminate opponents or complete mode-specific objectives | Activision listing | Verified mode level |
+| 04 | Battle Royale deployment | Enter a 100-player survival map with squad/vehicle/tactical systems | Activision listing | Verified |
+| 05 | Ranked progression | Advance ranked levels and seasonal rewards | Activision listing | Verified broad progression; exact thresholds pending |
+| 06 | Seasonal updates | Follow current mode, map, weapon and reward rotation | Activision official site | Current live-service details pending |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirements
+For games: index every map, quest, mission, level, stage, playlist, boss, character, weapon, build system, event and ending. For creator platforms: document the complete build/test/publish/operate workflow, API/resource surface, deployment and version lifecycle. Record exact current version and platform. Do not mark complete based on this high-level summary.

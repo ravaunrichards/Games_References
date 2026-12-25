@@ -1,28 +1,26 @@
-# Research notes — Genshin impact
+# Research notes — Genshin Impact
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+**Status:** RESEARCHED_PARTIAL  
+**Checked:** 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official sources reviewed
+| Source | URL | Type | Evidence |
+| --- | --- | --- | --- |
+| HoYoverse — Genshin Impact official game page | [official source](https://genshin.hoyoverse.com/en/game) | Official product/gameplay page | Teyvat open world, Traveler story, exploration, elemental combat, party building, co-op and supported platforms. |
+| Genshin Impact verified official channel — Version 1.0 Gameplay Trailer | [official source](https://www.youtube.com/watch?v=SY3XGzDousM) | Official publisher channel video | Initial system overview: open-world exploration, elemental reactions, companion abilities and cross-platform co-op; historical release-era snapshot. |
+| HoYoverse — Genshin Impact update/news hub | [official source](https://genshin.hoyoverse.com/en/news) | Official current news hub | Versioned events, updates, character/region release context. |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified findings
+- The protagonist is the Traveler from another world searching for a lost sibling.
+- Teyvat is a connected open world with exploration across terrain by climbing, swimming and gliding.
+- Combat is based on seven elements and combinations/reactions; the official initial trailer identifies Anemo, Pyro, Electro, Cryo, Hydro, Dendro and Geo.
+- The product page describes parties built from characters with distinct abilities, personalities and combat styles.
+- The official page describes single-player campaign progression and co-op invitations/cross-platform play.
+- Character/region/event counts and availability evolve by version; old marketing pages may show historical counts and should not be treated as current roster totals.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Caveats and open tasks
+The official HoYoverse product page confirms the core design and cross-platform co-op, but older official trailers and pages are historical snapshots. Current roster, regions, progression formulas and event availability must be tied to a version/date. Controls require direct client capture.
+
+
+
+Complete work must capture all applicable editions/platforms, update history, menus, controls, progression, maps/characters/items, accessibility, account/network rules and licensing.

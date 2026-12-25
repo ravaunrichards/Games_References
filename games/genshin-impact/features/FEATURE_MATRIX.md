@@ -1,22 +1,16 @@
 # Feature matrix — Genshin Impact
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+**Status:** PARTIAL. Verified means official source material supports the stated capability.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Status | Verified description | Source | GameWave implementation implication |
+| --- | --- | --- | --- | --- |
+| Open-world exploration | Verified | Teyvat traversal includes climbing, swimming and gliding. | HoYoverse official game page | Create an original world with coherent traversal and exploration rewards. |
+| Elemental system | Verified | Seven elements interact in combat and puzzles. | Official gameplay trailer | Design distinct elemental interactions, counters and feedback. |
+| Party building | Verified | Characters have unique abilities, personalities and combat styles. | HoYoverse official page | Use original roster and role synergy. |
+| Story / quests | Verified | Traveler searches for their lost sibling while uncovering Teyvat's mysteries. | HoYoverse official page | Create original main story and branching side quests. |
+| Co-op / cross-platform | Verified | Official page describes co-op and cross-play across supported platforms. | HoYoverse official page | Implement authenticated multiplayer with clear mode constraints. |
+| Versioned characters / regions | Partial | Update/news hub exists; complete current roster, region and event list not captured. | HoYoverse official news hub | Store version-specific catalogs. |
+| Controls / progression formulas | Not yet researched | Full input and exact progression/upgrade formulas not documented here. | Pending | Capture per platform and version. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Implementation safeguards
+Do not claim a platform feature has been implemented merely because it appears in a reference. Validate GameWave's actual input, persistence, physics, streaming, multiplayer, security, performance, and device behavior in its real deployment. Social/community features remain excluded from GameWave.

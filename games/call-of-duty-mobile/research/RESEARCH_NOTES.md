@@ -1,28 +1,25 @@
-# Research notes — Call of duty mobile
+# Research notes — Call of Duty: Mobile
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+**Status:** RESEARCHED_PARTIAL  
+**Checked:** 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official sources reviewed
+| Source | URL | Type | Evidence |
+| --- | --- | --- | --- |
+| Activision — Call of Duty: Mobile Google Play listing | [official source](https://play.google.com/store/apps/details?id=com.activision.callofduty.shooter) | Official publisher app listing | Mobile multiplayer FPS, 5v5 modes, named map/mode examples, ranked progression and 100-player Battle Royale. |
+| Activision — Call of Duty: Mobile official site | [official source](https://www.callofduty.com/mobile) | Official product page | Mobile-specific shooter overview; platform and live-service content reference. |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified findings
+- Activision's official app listing describes Call of Duty: Mobile as a mobile online multiplayer FPS plus Battle Royale.
+- The listing describes classic 5v5 multiplayer modes such as Team Deathmatch, Domination, Search & Destroy, Hardpoint and Frontline.
+- Named map examples in the listing include Nuketown, Shipment, Rust, Terminal, Raid and Hijacked; the current playable map pool changes.
+- The Battle Royale mode is described as 100-player survival with squads, vehicles and tactical combat.
+- Ranked Multiplayer offers seasonal progression/rewards; the exact rank rules and reward catalog are live-service data.
+- The official listing states in-app purchases and optional content; account, device and update requirements should be checked for the specific release.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Caveats and open tasks
+The app store page is published by Activision Publishing and is treated as the publisher's current public app description. It is not a full technical manual. The complete mode/map/weapon roster, device control layouts, controller support matrix and exact rank rules remain open.
+
+
+
+Complete work must capture all applicable editions/platforms, update history, menus, controls, progression, maps/characters/items, accessibility, account/network rules and licensing.

@@ -1,28 +1,27 @@
-# Research notes — Roblox
+# Research notes — Roblox (creation platform reference)
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+**Status:** RESEARCHED_PARTIAL  
+**Checked:** 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official sources reviewed
+| Source | URL | Type | Evidence |
+| --- | --- | --- | --- |
+| Roblox Creator Hub — What is Roblox? | [official source](https://create.roblox.com/docs/what-is-roblox) | Official developer documentation | 3D creation platform for building, testing, distributing and monetizing experiences and avatar items. |
+| Roblox Creator Hub — Platform overview | [official source](https://create.roblox.com/docs/platform) | Official platform documentation | Roblox Studio, Engine, Open Cloud, physics, storage, localization, asset management, device streaming and customizable avatars. |
+| Roblox Creator Hub — Getting started | [official source](https://create.roblox.com/docs/get-started/creating) | Official developer documentation | Create account, Studio onboarding, experiences and creator workflow. |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified findings
+- Roblox Creator Hub defines Roblox as a platform for creating, testing, distributing and monetizing experiences and avatar items.
+- Roblox Studio combines building, scripting, testing and publishing workflows.
+- Roblox Engine includes physics simulation, standard primitives and data storage capabilities.
+- Open Cloud exposes web APIs for creator tools and operations.
+- Roblox documentation describes cross-device delivery, intelligent client streaming, localization and cloud asset management.
+- Avatars persist across Roblox experiences by default; this is a platform-specific cross-experience identity design and is not a requirement for GameWave unless the user separately specifies one.
+- Roblox's platform includes community and communication features; those are deliberately excluded from GameWave's product scope.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Caveats and open tasks
+Roblox is a creation ecosystem/platform, not an individual title in the conventional sense. This reference is limited to creation workflow, engine services, physics, persistence, cloud APIs and cross-device delivery. Community, messaging, social discovery and creator-network features are explicitly out of scope for GameWave.
+
+
+
+Complete work must capture all applicable editions/platforms, update history, menus, controls, progression, maps/characters/items, accessibility, account/network rules and licensing.
