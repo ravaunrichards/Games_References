@@ -1,27 +1,9 @@
-# Rights review — Dance Dance Revolution
+# Dance Dance Revolution — rights review
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+**Overall status: PENDING. No local assets acquired.**
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+The game title, trademarks, logos, characters, environments, maps, UI, artwork, screenshots, video, music, sound effects, voice, models, textures and animations may be protected. Official product pages are research references, not asset licences.
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+Before any asset is acquired, record the exact source page and original filename; creator/rightsholder; licence name and version; commercial-use, modification and redistribution permissions; required attribution; restrictions; download date; and SHA-256. Written permission must be retained where applicable. Do not extract assets from game installations, application packages, protected downloads or private services.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+**Decision:** external reference only until rights are verified. Use original GameWave-created equivalents where permission is unavailable.

@@ -1,77 +1,22 @@
 # Cyber Hunter
 
-- **Reference ID:** `cyber-hunter`
-- **Reference categories:** battle-royale
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+**Developer/publisher:** NetEase Games
+**Reference category:** battle-royale
+**Scope:** Original NetEase Cyber Hunter (2019-era mobile/PC battle royale); exclude unrelated cyberpunk shooters and similarly named products. Treat region, client and service availability as dated variables; the official site remains a historical reference and does not prove that matchmaking is currently operational.
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+A science-fiction battle royale in which Wanderers land in a large open map, scavenge weapons, vehicles and upgrades, traverse vertical terrain using parkour/climbing and gliding, and compete to be the last survivor. NetEase's launch material describes a 6×6 km map and mobile release; the official game site advertises climbing, weapon variety, character/weapon customization and 5v5 Team Battle.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core loop
+Select server/mode and character → deploy → loot weapons, equipment and vehicles → traverse, climb, swim and glide while tracking the safe zone → engage or evade opponents → survive to victory or elimination → review rewards/progression and customize.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Evidence boundary
+This is a researched partial reference, not a complete implementation specification or authorization to reproduce protected content. See the research notes and rights review.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Cyber%20Hunter%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Cyber%20Hunter%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Official sources
+- Official Cyber Hunter site — https://www.cyberhunter.game/
+- NetEase launch announcement — https://pressreleases.triplepointpr.com/2019/04/25/netease-games-launches-cyber-hunter-a-sci-fi-battle-royale-for-ios-and-android/
+- NetEase official feature announcement — https://www.neteasegames.com/news/20230612/37000_795139.html
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
-
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
-
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
-
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
-
-## Required child folders
-```
-cyber-hunter/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+## GameWave use
+Use this material to understand genre expectations and plan original GameWave implementation. Do not copy source code, protected assets, distinctive expression, licensed music or trademarks without permission.

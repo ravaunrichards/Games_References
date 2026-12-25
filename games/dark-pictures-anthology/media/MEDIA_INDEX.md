@@ -1,28 +1,15 @@
-# Media index — Dark Pictures Anthology
+# The Dark Pictures Anthology — media index
 
-**Status:** NOT DOWNLOADED  
-**Rights:** PENDING. Public visibility is not redistribution permission.
+**Status:** EXTERNAL_REFERENCE_ONLY. **No images, video, audio or game files downloaded.**
 
-## Required image/video evidence
-| Sequence | Required reference | Source URL | Rights verified? | Local file | Checksum |
-|---|---|---|---|---|---|
-| 00 | Key art / cover | Pending | No | None | None |
-| 01 | Title screen / main menu | Pending | No | None | None |
-| 02 | Tutorials / onboarding | Pending | No | None | None |
-| 03 | Early gameplay phases | Pending | No | None | None |
-| 04 | Mid-game phases | Pending | No | None | None |
-| 05 | Late-game / endgame phases | Pending | No | None | None |
-| 06 | Characters / vehicles / plants / zombies / units | Pending | No | None | None |
-| 07 | Environments / maps / tracks / arenas | Pending | No | None | None |
-| 08 | HUD / menus / inventory / settings | Pending | No | None | None |
-| 09 | Cutscenes / story beats / endings | Pending | No | None | None |
-| 10 | Multiplayer / match results / tournament screens | Pending | No | None | None |
-| 11 | Expansions / DLC / version differences | Pending | No | None | None |
+Official source pages are linked in the README and research notes for discovery and verification only. Their public availability does not grant permission to copy or redistribute artwork, screenshots, logos, music, footage or UI.
 
-## Rules
-1. Prefer publisher/developer media galleries, official press kits and authorized storefront media.
-2. Store a binary image/video only if the precise licence or written permission allows repository redistribution and intended use.
-3. Otherwise record the source page and direct media page URL as an external reference; do not mirror it.
-4. Keep original file name, author, copyright holder, capture/source date, licence, attribution, restrictions and SHA-256.
-5. No asset extraction from game installs, archives, application bundles or protected sites.
-6. Do not use screenshots from fan sites as if they were official or openly licensed.
+| Media type | Required evidence | Local file | Licence/permission | Status |
+|---|---|---|---|---|
+| Cover/key art | Official media/press-kit source | None | Pending | NOT DOWNLOADED |
+| Gameplay screenshots | Exact edition/platform and phase | None | Pending | NOT DOWNLOADED |
+| Menus/HUD/settings | Exact build capture | None | Pending | NOT DOWNLOADED |
+| Characters/entities/environments | Official or authorized source | None | Pending | NOT DOWNLOADED |
+| Audio/music/voice | Exact recording and rights holder | None | Pending | NOT DOWNLOADED |
+
+Acquire only when the exact licence permits intended commercial use, modification and redistribution. Preserve source filename/page, owner, licence/version, attribution, restrictions, download date and SHA-256.

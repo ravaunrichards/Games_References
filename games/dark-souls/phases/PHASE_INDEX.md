@@ -1,21 +1,13 @@
-# Phase and content index — Dark souls
+# Dark Souls — phase and content index
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+## Verified high-level flow
+Character creation/class selection → Northern Undead Asylum tutorial → Firelink Shrine hub → branching Lordran areas and shortcuts → bell/major progression milestones → Lord Soul collection and late-game areas → Kiln of the First Flame finale → ending choice. DLC areas and Remastered changes are separate phase overlays.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+## Required exhaustive indexing
+- [ ] Every applicable tutorial, mission, chapter, map, song/chart, level, mode or route.
+- [ ] Entry conditions, objective, fail/success state, rewards and unlock dependencies.
+- [ ] All branches, endings, boss encounters or progression gates where applicable.
+- [ ] Exact edition, platform and build for each entry.
+- [ ] Source and authorized media manifest IDs for each phase.
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+No phase inventory is marked complete until all applicable content in the chosen edition is enumerated and reviewed.

@@ -1,22 +1,17 @@
-# Feature matrix — Dark Souls
+# Dark Souls — feature matrix
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+| Area | Evidence | Status |
+|---|---|---|
+| Identity and scope | Original Dark Souls (2011) baseline, with Dark Souls: Remastered tracked as a separate edition and Artorias of the Abyss DLC explicitly identified. Exclude Dark Souls II, Dark Souls III, Demon's Souls, Elden Ring and the broader Soulslike genre. | PARTIAL |
+| Core loop | Explore interconnected areas → observe hazards/enemies and uncover routes → fight, evade or negotiate encounters → collect souls/items → rest at bonfires and manage resource/risk → improve attributes/equipment/magic → unlock shortcuts/boss paths → defeat bosses and progress through the world. | PARTIAL |
+| Gameplay systems | Stamina-based combat; weapon classes and upgrade paths; armor/equipment loadouts; spells/miracles/pyromancy; attributes and souls-based leveling; bonfire checkpoints; death/recovery risk; interconnected world and shortcuts; NPC questlines; bosses; asynchronous online messages/ghosts, co-op and PvP invasions. | PARTIAL |
+| Modes and content | Bandai Namco's original page describes nearly 100 unique monsters, an expansive interconnected world and nuanced RPG systems including weaponry, armor, miracles and faith. Remastered includes the base game and Artorias of the Abyss DLC and is listed for PS4, Xbox One, PC and Switch. Exact area, enemy, boss, NPC, weapon, spell, item and covenant catalogues remain to be inventoried. | PARTIAL |
+| Controls and settings | Third-person controller-oriented action: movement, camera, light/heavy attacks, guard/parry, dodge/roll, lock-on, interact, item use and equipment/menu management. Exact bindings, keyboard/mouse behavior and remapping vary by original PC, console and Remastered editions; record from the selected platform/build. | PENDING |
+| Phases and progression | Character creation/class selection → Northern Undead Asylum tutorial → Firelink Shrine hub → branching Lordran areas and shortcuts → bell/major progression milestones → Lord Soul collection and late-game areas → Kiln of the First Flame finale → ending choice. DLC areas and Remastered changes are separate phase overlays. | PARTIAL |
+| Platform parity | Exact build-by-build review required | PENDING |
+| Accessibility | Official documentation and direct-build audit required | PENDING |
+| Media/licensing | External references only; no assets acquired | PENDING |
+| QA | No target game build executed | NOT TESTED |
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Open items
+Exact target edition/platform/build; exhaustive areas, bosses, enemies, NPCs, quests, items, weapons, armor, spells, upgrades and endings; combat values and status effects; covenant and multiplayer rules; controls/settings/accessibility; online service status; original vs Remastered differences; DLC entitlements and media rights.

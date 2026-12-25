@@ -1,22 +1,17 @@
-# Feature matrix — Dark Pictures Anthology
+# The Dark Pictures Anthology — feature matrix
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+| Area | Evidence | Status |
+|---|---|---|
+| Identity and scope | Anthology franchise reference; every standalone entry must have its own edition, story, cast, platform, controls, phase index and media-rights record. Season One bundle includes Man of Medan, Little Hope, House of Ashes and The Devil in Me; do not imply the series consists only of those four forever. | PARTIAL |
+| Core loop | Choose anthology entry → start solo or supported multiplayer mode → watch/explore cinematic scenes → inspect environments and interact → make timed or untimed decisions → complete quick-time/action sequences where present → manage character survival and relationships → branch to scenes/endings → review outcome and replay for alternate paths. | PARTIAL |
+| Gameplay systems | Branching narrative and consequence tracking; playable ensemble casts; exploration/interactions; dialogue choices; QTE/action sequences; character traits/relationships; death/survival branches; solo, online Shared Story and offline Movie Night modes (availability varies by entry/platform). | PARTIAL |
+| Modes and content | Season One consists of Man of Medan, Little Hope, House of Ashes and The Devil in Me. Each is a separate story with distinct characters, setting, antagonists, chapter structure and content. The Curator provides framing narration across the anthology. Later entries/season bundles and platform entitlements must be tracked separately. | PARTIAL |
+| Controls and settings | Controller and keyboard/mouse mappings vary by entry and platform. Capture movement, camera, interact, dialogue choice, QTE/action prompts, pause, accessibility and multiplayer handoff for each exact build. Do not assume controls are identical across anthology entries. | PENDING |
+| Phases and progression | Entry selection → story setup/difficulty/accessibility → prologue → character introductions → exploration/dialogue → threat/QTE sequences → branching decisions → chapter transitions → climax/fates → ending/Curator wrap-up → replay/collectible or scene selection where supported. Map every chapter and branch per entry. | PARTIAL |
+| Platform parity | Exact build-by-build review required | PENDING |
+| Accessibility | Official documentation and direct-build audit required | PENDING |
+| Media/licensing | External references only; no assets acquired | PENDING |
+| QA | No target game build executed | NOT TESTED |
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Open items
+Full entry/season list and release chronology; complete chapter/scene/branch/ending graph for each game; collectibles and character states; QTE variants; controls/settings/accessibility; multiplayer platform parity and player limits; save/relationship rules; current availability; licensed music, likeness, footage and artwork rights.
