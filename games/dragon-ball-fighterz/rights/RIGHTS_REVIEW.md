@@ -1,27 +1,17 @@
-# Rights review — Dragon Ball Fighterz
+# Rights review — Dragon Ball FighterZ
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+## Current disposition
+Official publisher page and trailers are discovery references only. Do not download/rehost character art, anime footage, logos or screenshots without an explicit licence.
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+- Media status: EXTERNAL_REFERENCE_ONLY
+- Asset rights: PENDING
+- Commercial use: NOT VERIFIED
+- Modification: NOT VERIFIED
+- Redistribution: NOT VERIFIED
+- Downloaded original files: NONE VERIFIED IN THIS BATCH
+- SHA-256: NOT APPLICABLE until a permitted file is acquired
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Required per-asset provenance
+Original filename; source page URL; source website; description; format; licence name/version; copyright owner; required attribution; commercial-use permission; modification permission; redistribution permission; restrictions; acquisition date; SHA-256; review decision; reviewer; evidence snapshot.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+Do not scrape, rip or rehost proprietary game art, screenshots, logos, character likenesses, music, audio or extracted game files. Publisher/store pages are discovery references, not licences.

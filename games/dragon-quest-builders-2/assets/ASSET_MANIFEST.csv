@@ -1,1 +1,7 @@
-asset_id,asset_type,asset_name,source_page,source_file,creator_or_owner,license,license_version,commercial_use,modification,redistribution,attribution,restrictions,download_date,sha256,game_phase,local_path,status
+# Asset manifest — Dragon Quest Builders 2
+
+No assets are approved for bundling yet. Keep original and processed assets in separate directories after lawful acquisition. Store metadata, licence, attribution, checksums, rejected files and version history. Reject files without verifiable provenance or explicit required permissions.
+
+```csv
+asset_id,asset_type,original_filename,source_page_url,source_website,description,format,license_name,license_version,copyright_owner,attribution,commercial_use,modification,redistribution,restrictions,download_date,sha256,review_status
+```

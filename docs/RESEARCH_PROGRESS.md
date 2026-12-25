@@ -16,3 +16,13 @@ Last updated: 2026-12-25
 - **Dragon Age** — research and edition boundaries recorded; exhaustive content, controls, licensed media and QA remain open.
 
 No proprietary media downloaded. Rights pending. GameWave remains part of TIKORA; no app code or deployment changed.
+
+## Batch 32 — five additional titles
+
+- Dragon Ball FighterZ
+- Dragon Ball: Sparking! ZERO
+- Dragon Quest (franchise umbrella; intentionally not a single game)
+- Dragon Quest Builders 2
+- Dragon's Dogma 2
+
+Batch 32 adds five title-specific reference sets (45 files). All five remain RESEARCHED_PARTIAL. Media is external-reference-only, rights remain pending, and no image binaries or game assets are claimed as downloaded. Full controls, exhaustive phase inventories, licensing and runtime QA remain open.

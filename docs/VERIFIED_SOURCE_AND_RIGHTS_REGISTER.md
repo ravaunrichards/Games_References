@@ -21,3 +21,13 @@ Do not treat a public press page, official gallery, Steam store page or fan poli
 | DOOM Eternal | https://bethesda.net/en/game/doom | Edition-specific manual/client settings still required | id Software/Bethesda own the DOOM Eternal IP and proprietary art, music, sound, models, levels and code. Official pages and trailers do not confer reuse rights. No proprietary assets may be copied or redistribu | External reference only; no commercial redistribution permission verified |
 | Dota 2 | https://www.dota2.com/home | Edition-specific manual/client settings still required | Valve owns Dota 2 code, branding, characters, art and game content; community workshop submissions have their own terms. Do not copy hero portraits, models, voice lines, music, UI or maps without appropriate pe | External reference only; no commercial redistribution permission verified |
 | Dragon Age | https://www.ea.com/games/dragon-age | Edition-specific manual/client settings still required | BioWare/EA and contributors own Dragon Age characters, world, story, art, music, voice acting, code and trademarks. Official EA pages provide factual product information only, not permission to reproduce assets | External reference only; no commercial redistribution permission verified |
+
+## Batch 32 source and rights review
+
+- Dragon Ball FighterZ — Bandai Namco official product information; publisher/developer/feature reference. © BIRD STUDIO/SHUEISHA, TOEI ANIMATION and Bandai Namco. Reference only; no asset reuse permission.
+- Dragon Ball: Sparking! ZERO — Bandai Namco official product information; Spike Chunsoft developer and game feature reference. © BIRD STUDIO/SHUEISHA, TOEI ANIMATION and Bandai Namco. Reference only; no asset reuse permission.
+- Dragon Quest — Square Enix official franchise/product pages; franchise umbrella must be split by title/edition. Copyrighted artwork/music; no reuse permission.
+- Dragon Quest Builders 2 — Square Enix official game/store pages; KOEI TECMO GAMES developer, Square Enix publisher; multiplayer/building feature reference. No asset reuse permission.
+- Dragon's Dogma 2 — source verification not completed to the required first-party standard in this batch; record remains conservative. Capcom assets not cleared.
+
+All Batch 32 media: EXTERNAL_REFERENCE_ONLY. Asset rights: PENDING. Commercial use, modification and redistribution are NOT VERIFIED. No proprietary assets downloaded.

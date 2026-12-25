@@ -1,28 +1,14 @@
-# Research notes — Dragon ball fighterz
+# Research notes — Dragon Ball FighterZ
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Bandai Namco identifies Arc System Works as developer; official feature set includes 3v3 tag/support combat, aerial combos, destructible stages, a dedicated Android 21 story scenario, ranked matches, interactive lobbies and six-player Party Match. Edition and DLC inventory must be treated separately from base game.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Research method
+Prioritize publisher/developer product pages, official manuals, patch notes and platform-specific documentation. Store dated source URLs and distinguish first-party facts from community observations. The franchise umbrella entry must not be treated as a single product.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
-
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open verification questions
+- Exact supported platforms, regional editions and current build/version.
+- Complete story chapter/quest/mode inventory and optional/postgame content.
+- Current balance/system changes and online service availability.
+- Accessibility, language, save and cross-play behavior by platform.
+- Hands-on confirmation of all controls and UI flows.
