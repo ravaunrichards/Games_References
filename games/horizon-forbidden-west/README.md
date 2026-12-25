@@ -1,77 +1,57 @@
 # Horizon Forbidden West
 
-- **Reference ID:** `horizon-forbidden-west`
-- **Reference categories:** action-adventure, playstation
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- Reference ID: `horizon-forbidden-west`
+- Category: action-adventure;playstation
+- Research status: `RESEARCHED_PARTIAL`
+- Checked: 2026-12-25
+- Media: external references only
+- Asset rights: pending
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Open-world action-adventure following Aloy through the Forbidden West. Official PlayStation sources describe a living world of tribes, settlements and machines, machine-component targeting, traversal tools and a six-branch skill tree. Accessibility material documents custom difficulty, Easy Loot, remappable controls and numerous input options.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Gameplay flow
+1. Follow Aloy's story and explore settlements, wilderness, ruins and machine habitats.
+2. Scan machines with the Focus to identify components, weaknesses and resources.
+3. Choose a combat specialization and prepare weapons, ammunition, traps and outfits.
+4. Fight machines and human enemies using ranged and melee options, component detachment and machine weaknesses.
+5. Use climbing, swimming, Shieldwing, Pullcaster and machine overrides to traverse the world.
+6. Gather resources to craft ammunition and upgrade gear.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified features
+- **Open world — Verified:** Tribes, settlements, ruins and machine ecosystems. (Source: PlayStation product page). Build original ecosystems/world state.
+- **Machine combat — Verified:** Scan components, exploit weak points and harvest parts. (Source: PlayStation gameplay deep dive). Readable weak points and component harvesting.
+- **Traversal tools — Verified:** Pullcaster, Shieldwing, free climbing, underwater swimming and Diving Mask. (Source: PlayStation gameplay deep dive). Physics-aware traversal.
+- **Machine override — Verified:** Selected machines can become mounts or combat allies. (Source: PlayStation gameplay deep dive). Original mount/companion mechanics.
+- **Skill tree — Verified:** Six specialization areas shape player style. (Source: PlayStation product page). Meaningful skill paths.
+- **Accessibility — Verified:** Remapping, left-handed presets, sensitivity, dead zones, Easy Loot, difficulty, Co-pilot and subtitle/audio options. (Source: PlayStation Blog). Accessibility as a core acceptance requirement.
+- **Platform parity — Partial:** PS4/PS5 features differ; PC feature matrix not captured. (Source: PlayStation sources). Keep platform matrices separate.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Horizon%20Forbidden%20West%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Horizon%20Forbidden%20West%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls
+| Area | Verified information | Limitation |
+| --- | --- | --- |
+| PS4/PS5 | Fully remappable gameplay controls; left-handed presets; Toggle/Hold, stick inversion/sensitivity and dead zones. | Official PlayStation Blog. |
+| PS5 motion aiming | Optional DualSense motion sensor aiming. | Official PlayStation Blog. |
+| Co-pilot | Two PlayStation controllers can use mirrored controls with a second profile. | Official PlayStation Blog. |
+| Default button mappings | Full button-by-button defaults not transcribed. | Capture in-game presets by platform. |
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official sources
+- **PlayStation official product page**: https://www.playstation.com/en-us/games/horizon-forbidden-west
+  - Aloy, open-world, machines, skill tree and traversal
+- **PlayStation Blog — gameplay reveal**: https://blog.playstation.com/2021/05/27/14-minutes-of-new-gameplay-for-horizon-forbidden-west/
+  - Pullcaster, Shieldwing, Diving Mask, free climbing, swimming, machine overrides and combat
+- **PlayStation Blog — accessibility**: https://blog.playstation.com/2022/02/10/accessibility-features-in-horizon-forbidden-west/
+  - Difficulty, Easy Loot, remapping, left-handed presets, sensitivity/dead zones, toggle/hold and Co-pilot
+- **PlayStation Store PS5 accessibility**: https://store.playstation.com/en-us/product/UP9000-PPSA04072_00-FORBIDDENWESTPS5/
+  - Accessibility metadata for PS5 edition
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave use
+Use only high-level genre/system lessons. GameWave must have original characters, worlds, maps, creatures, machines, vehicles, UI, sounds, animation and code or appropriately licensed content. Do not add social networking, community sharing or messaging features to GameWave based on any reference title.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media and rights
+Only external links are recorded. No publisher-owned images, game files, code, models, textures, audio or community creations were downloaded.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Limitations
+Official feature/gameplay/accessibility sources do not provide a complete quest, machine, weapon or default-control index. Accessibility options and platform capabilities need exact build checks.
 
-## Required child folders
-```
-horizon-forbidden-west/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial research, not a complete edition/phase inventory or a playable GameWave implementation.

@@ -1,77 +1,58 @@
 # Rocket League
 
-- **Reference ID:** `rocket-league`
-- **Reference categories:** sports
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- Reference ID: `rocket-league`
+- Category: sports
+- Research status: `RESEARCHED_PARTIAL`
+- Checked: 2026-12-25
+- Media: external references only
+- Asset rights: pending
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+High-speed vehicle-based soccer. Players drive rocket-powered cars to strike a ball into goals, using aerial movement, boost management and team coordination. Epic support confirms cross-platform matchmaking across PC, PlayStation, Xbox and Switch. The Dec 14, 2026 Season 25 v2.80 patch adds Aerial Targets, MMR refunds for cheaters and other live-service changes.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Gameplay flow
+1. Select a casual, competitive, special playlist or practice mode.
+2. Choose a car body and configure controls/camera.
+3. Join a match and use throttle, steering, jump, boost, flips and aerial movement to strike the ball toward goal.
+4. Defend, rotate positions and manage boost with teammates.
+5. Win by scoring more goals before the match timer expires, subject to overtime rules.
+6. Practice in Free Play/custom training and check patch notes for current playlist changes.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified features
+- **Vehicle soccer — Verified:** Arcade-style soccer played with customizable cars. (Source: Official Rocket League site). Accurate original car/ball physics.
+- **Cross-platform matchmaking — Verified:** PC, PlayStation, Xbox, Switch and Steam; enabled by default. (Source: Epic support). Authenticated cross-play.
+- **Private matches — Verified:** Cross-platform private matches are supported. (Source: Epic support). Real private sessions.
+- **Free Play — Verified:** Take Possession, Start Dribble, Pass Ball, Launch Ball and Defend Shot controls. (Source: Official Free Play article). Meaningful practice modes.
+- **Season 25 v2.80 — Verified:** Aerial Targets, competitive MMR refunds for cheater bans, tournament rewards and playlist experiments. (Source: Official Dec 14 2026 patch). Date-stamp live-service rules.
+- **Controls — Partial:** Free Look and Free Look Recenter binds added for keyboard/mouse; full default mapping pending. (Source: Season 25 patch notes). Capture all input profiles.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Rocket%20League%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Rocket%20League%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls
+| Area | Verified information | Limitation |
+| --- | --- | --- |
+| PC keyboard/mouse | Season 25 adds Free Look modifier and Free Look Recenter binds, with Ball Cam condition and dead-zone setting. | Official v2.80 notes. |
+| Free Play | Five ball control actions; assignments configurable. | Official Free Play article. |
+| PlayStation | PS4/PS5 does not currently support keyboard/mouse input. | Epic support. |
+| Xbox/Switch/controller | Full default button maps not transcribed in this batch. | Capture exact settings per platform. |
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official sources
+- **Rocket League official site**: https://www.rocketleague.com/
+  - Vehicle-based arcade soccer and car customization
+- **Season 25 v2.80 patch notes**: https://www.rocketleague.com/news/rocket-league-s25-patch-notes-v280
+  - Dec 14, 2026 patch: Aerial Targets, MMR refund, tournaments, playlist experiments and free-look binds
+- **Epic support — Cross-platform play**: https://www.epicgames.com/help/c-37599050/c-trending_0/a13381289
+  - Crossplay across Epic, PlayStation, Xbox, Switch and Steam; private matches
+- **Epic support — supported platforms**: https://www.epicgames.com/help/c-37599050/a16278460
+  - PC, PS4/PS5, Xbox One/Series and Switch
+- **Rocket League — Free Play controls**: https://www.rocketleague.com/news/using-the-new-free-play-controls-and-training-pack-refresh
+  - Free Play ball control options and customizable bind context
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave use
+Use only high-level genre/system lessons. GameWave must have original characters, worlds, maps, creatures, machines, vehicles, UI, sounds, animation and code or appropriately licensed content. Do not add social networking, community sharing or messaging features to GameWave based on any reference title.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media and rights
+Only external links are recorded. No publisher-owned images, game files, code, models, textures, audio or community creations were downloaded.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Limitations
+Live-service playlists, MMR rules and seasonal mechanics change. This is a snapshot at Season 25 v2.80 (Dec 14, 2026). The full rules, default controls and current mode catalogue remain open.
 
-## Required child folders
-```
-rocket-league/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial research, not a complete edition/phase inventory or a playable GameWave implementation.

@@ -1,24 +1,13 @@
-# Controls and configurations — Horizon Forbidden West
+# Controls and settings — Horizon Forbidden West
 
-**Research status:** UNRESEARCHED
+Status: PARTIAL / INCOMPLETE.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform/context | Verified controls/options | Evidence/limitation |
+| --- | --- | --- |
+| PS4/PS5 | Fully remappable gameplay controls; left-handed presets; Toggle/Hold, stick inversion/sensitivity and dead zones. | Official PlayStation Blog. |
+| PS5 motion aiming | Optional DualSense motion sensor aiming. | Official PlayStation Blog. |
+| Co-pilot | Two PlayStation controllers can use mirrored controls with a second profile. | Official PlayStation Blog. |
+| Default button mappings | Full button-by-button defaults not transcribed. | Capture in-game presets by platform. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Full capture required
+Record movement, camera, action, combat, ability, interaction, traversal, inventory, map, menus, communication, accessibility, sensitivity, inversion, remapping and hold/toggle settings by exact platform, input device, edition and patch. Do not assume defaults across platforms.

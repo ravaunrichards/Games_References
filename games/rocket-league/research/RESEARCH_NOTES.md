@@ -1,28 +1,31 @@
-# Research notes — Rocket league
+# Research notes — Rocket League
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+Status: RESEARCHED_PARTIAL  
+Checked: 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official source register
+| Source | URL | Evidence scope |
+| --- | --- | --- |
+| Rocket League official site | https://www.rocketleague.com/ | Vehicle-based arcade soccer and car customization |
+| Season 25 v2.80 patch notes | https://www.rocketleague.com/news/rocket-league-s25-patch-notes-v280 | Dec 14, 2026 patch: Aerial Targets, MMR refund, tournaments, playlist experiments and free-look binds |
+| Epic support — Cross-platform play | https://www.epicgames.com/help/c-37599050/c-trending_0/a13381289 | Crossplay across Epic, PlayStation, Xbox, Switch and Steam; private matches |
+| Epic support — supported platforms | https://www.epicgames.com/help/c-37599050/a16278460 | PC, PS4/PS5, Xbox One/Series and Switch |
+| Rocket League — Free Play controls | https://www.rocketleague.com/news/using-the-new-free-play-controls-and-training-pack-refresh | Free Play ball control options and customizable bind context |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified facts
+- Vehicle soccer [Verified]: Arcade-style soccer played with customizable cars. Source: Official Rocket League site.
+- Cross-platform matchmaking [Verified]: PC, PlayStation, Xbox, Switch and Steam; enabled by default. Source: Epic support.
+- Private matches [Verified]: Cross-platform private matches are supported. Source: Epic support.
+- Free Play [Verified]: Take Possession, Start Dribble, Pass Ball, Launch Ball and Defend Shot controls. Source: Official Free Play article.
+- Season 25 v2.80 [Verified]: Aerial Targets, competitive MMR refunds for cheater bans, tournament rewards and playlist experiments. Source: Official Dec 14 2026 patch.
+- Controls [Partial]: Free Look and Free Look Recenter binds added for keyboard/mouse; full default mapping pending. Source: Season 25 patch notes.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Limitations
+Live-service playlists, MMR rules and seasonal mechanics change. This is a snapshot at Season 25 v2.80 (Dec 14, 2026). The full rules, default controls and current mode catalogue remain open.
+
+## Remaining tasks
+- Confirm exact supported editions, platforms, patches and service status.
+- Capture every menu, mode, setting and control by input device.
+- Index the complete map/mission/quest/level/character/creature/item/expansion catalogue as relevant.
+- Capture platform-specific performance and accessibility data.
+- Record media provenance, licence, attribution, restrictions and checksums for any approved local asset.

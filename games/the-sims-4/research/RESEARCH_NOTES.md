@@ -1,28 +1,32 @@
-# Research notes — The sims 4
+# Research notes — The Sims 4
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+Status: RESEARCHED_PARTIAL  
+Checked: 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official source register
+| Source | URL | Evidence scope |
+| --- | --- | --- |
+| EA official The Sims 4 page | https://www.ea.com/games/the-sims/the-sims-4 | Create Sims, build homes, live life, add-on content |
+| EA The Sims 4 Features | https://www.ea.com/games/the-sims/the-sims-4/features | Create Sims, Build Mode, worlds, neighborhoods and Gallery |
+| EA Player's Guide | https://cdn-assets-ts4.pulse.ea.com/Guide/TheSims4_PlayersGuide_ENGLISH.pdf | Emotions, traits, autonomous choices, multitasking, Create-a-Sim and Build Mode |
+| EA FAQ | https://www.ea.com/games/the-sims/the-sims-4/faq | PC, Mac, Xbox, PlayStation and support context |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified facts
+- Create-a-Sim [Verified]: Appearance, age, fashion, walk style, voice, traits and aspirations. Source: EA feature page / guide.
+- Build Mode [Verified]: Design home layouts, rooms, furnishings and terrain. Source: EA feature page / guide.
+- Life simulation [Verified]: Daily activities, relationships, careers and aspirations. Source: EA product page.
+- Personality/emotions [Verified]: Traits/emotions influence behavior; autonomy and multitasking described. Source: EA Player's Guide.
+- Worlds/venues [Verified]: Distinct neighborhoods, communities and venues. Source: EA features.
+- Gallery [Verified for Sims 4]: Download, like and comment on player-created Sims, rooms and homes. Source: EA features.
+- Expansion packs/kits [Verified]: Add-ons expand fashion, decor, careers and more. Source: EA page.
+- Controls/catalogue [Not yet researched]: Full keyboard/controller mappings and complete pack/world index not captured. Source: Pending.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Limitations
+EA's current product/features pages and an older official player's guide support broad systems only. The guide is not a complete 2026 expansion, controls or platform-feature inventory. Current packs/kits, platform parity and Gallery/service restrictions remain open.
+
+## Remaining tasks
+- Confirm exact supported editions, platforms, patches and service status.
+- Capture every menu, mode, setting and control by input device.
+- Index the complete map/mission/quest/level/character/creature/item/expansion catalogue as relevant.
+- Capture platform-specific performance and accessibility data.
+- Record media provenance, licence, attribution, restrictions and checksums for any approved local asset.

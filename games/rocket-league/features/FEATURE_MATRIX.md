@@ -1,22 +1,15 @@
 # Feature matrix — Rocket League
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: PARTIAL.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Evidence status | Verified description | Source | GameWave research note |
+| --- | --- | --- | --- | --- |
+| Vehicle soccer | Verified | Arcade-style soccer played with customizable cars. | Official Rocket League site | Accurate original car/ball physics. |
+| Cross-platform matchmaking | Verified | PC, PlayStation, Xbox, Switch and Steam; enabled by default. | Epic support | Authenticated cross-play. |
+| Private matches | Verified | Cross-platform private matches are supported. | Epic support | Real private sessions. |
+| Free Play | Verified | Take Possession, Start Dribble, Pass Ball, Launch Ball and Defend Shot controls. | Official Free Play article | Meaningful practice modes. |
+| Season 25 v2.80 | Verified | Aerial Targets, competitive MMR refunds for cheater bans, tournament rewards and playlist experiments. | Official Dec 14 2026 patch | Date-stamp live-service rules. |
+| Controls | Partial | Free Look and Free Look Recenter binds added for keyboard/mouse; full default mapping pending. | Season 25 patch notes | Capture all input profiles. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Safeguards
+Verified describes evidence, not implementation. Do not claim the feature exists in GameWave unless it is implemented and tested in the real build. Use original GameWave content and verify accessibility, controls, persistence, performance and network behavior.

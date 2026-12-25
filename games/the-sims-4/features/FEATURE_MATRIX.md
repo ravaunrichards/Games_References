@@ -1,22 +1,17 @@
 # Feature matrix — The Sims 4
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: PARTIAL.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Evidence status | Verified description | Source | GameWave research note |
+| --- | --- | --- | --- | --- |
+| Create-a-Sim | Verified | Appearance, age, fashion, walk style, voice, traits and aspirations. | EA feature page / guide | Rich original character creation. |
+| Build Mode | Verified | Design home layouts, rooms, furnishings and terrain. | EA feature page / guide | Modular editor with precision/undo. |
+| Life simulation | Verified | Daily activities, relationships, careers and aspirations. | EA product page | Persistent agents and state. |
+| Personality/emotions | Verified | Traits/emotions influence behavior; autonomy and multitasking described. | EA Player's Guide | Believable NPC behavior. |
+| Worlds/venues | Verified | Distinct neighborhoods, communities and venues. | EA features | Varied world spaces. |
+| Gallery | Verified for Sims 4 | Download, like and comment on player-created Sims, rooms and homes. | EA features | Sims-specific; do not bring social networking into GameWave. |
+| Expansion packs/kits | Verified | Add-ons expand fashion, decor, careers and more. | EA page | Modular content ownership. |
+| Controls/catalogue | Not yet researched | Full keyboard/controller mappings and complete pack/world index not captured. | Pending | Capture current per-platform UI. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Safeguards
+Verified describes evidence, not implementation. Do not claim the feature exists in GameWave unless it is implemented and tested in the real build. Use original GameWave content and verify accessibility, controls, persistence, performance and network behavior.

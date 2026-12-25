@@ -1,21 +1,15 @@
-# Phase and content index — Rocket league
+# Phase and progression index — Rocket League
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: PARTIAL. The entries below describe high-level flows, not exhaustive mission/level/catalogue data.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase | Scope | Source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Mode selection | Choose casual, competitive, training, private or rotating playlists | Official site / patch notes | Partial |
+| 02 | Vehicle setup | Select car body and control/camera settings | Official site | Verified broad feature |
+| 03 | Match play | Use car physics, boost, jumps and aerial movement to score | Official site | Core loop |
+| 04 | Team rotation/defense | Coordinate position and boost use | Further official mechanics research needed | Open |
+| 05 | Free Play/training | Practice with ball controls and Aerial Targets | Official article / v2.80 notes | Verified |
+| 06 | Competitive rank | Season 25 MMR refund when a cheating opponent is banned | v2.80 notes | Verified |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirements
+Index every applicable chapter, quest, map, level, mission, event, boss, character, machine, item, mode, pack, region and ending. For live-service content, snapshot changes by patch/date. Keep platform and edition distinctions. Do not mark complete until every applicable phase is accounted for.

@@ -1,22 +1,16 @@
 # Feature matrix — Horizon Forbidden West
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: PARTIAL.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Evidence status | Verified description | Source | GameWave research note |
+| --- | --- | --- | --- | --- |
+| Open world | Verified | Tribes, settlements, ruins and machine ecosystems. | PlayStation product page | Build original ecosystems/world state. |
+| Machine combat | Verified | Scan components, exploit weak points and harvest parts. | PlayStation gameplay deep dive | Readable weak points and component harvesting. |
+| Traversal tools | Verified | Pullcaster, Shieldwing, free climbing, underwater swimming and Diving Mask. | PlayStation gameplay deep dive | Physics-aware traversal. |
+| Machine override | Verified | Selected machines can become mounts or combat allies. | PlayStation gameplay deep dive | Original mount/companion mechanics. |
+| Skill tree | Verified | Six specialization areas shape player style. | PlayStation product page | Meaningful skill paths. |
+| Accessibility | Verified | Remapping, left-handed presets, sensitivity, dead zones, Easy Loot, difficulty, Co-pilot and subtitle/audio options. | PlayStation Blog | Accessibility as a core acceptance requirement. |
+| Platform parity | Partial | PS4/PS5 features differ; PC feature matrix not captured. | PlayStation sources | Keep platform matrices separate. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Safeguards
+Verified describes evidence, not implementation. Do not claim the feature exists in GameWave unless it is implemented and tested in the real build. Use original GameWave content and verify accessibility, controls, persistence, performance and network behavior.

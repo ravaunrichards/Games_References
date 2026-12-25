@@ -1,24 +1,13 @@
-# Controls and configurations — Rocket League
+# Controls and settings — Rocket League
 
-**Research status:** UNRESEARCHED
+Status: PARTIAL / INCOMPLETE.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform/context | Verified controls/options | Evidence/limitation |
+| --- | --- | --- |
+| PC keyboard/mouse | Season 25 adds Free Look modifier and Free Look Recenter binds, with Ball Cam condition and dead-zone setting. | Official v2.80 notes. |
+| Free Play | Five ball control actions; assignments configurable. | Official Free Play article. |
+| PlayStation | PS4/PS5 does not currently support keyboard/mouse input. | Epic support. |
+| Xbox/Switch/controller | Full default button maps not transcribed in this batch. | Capture exact settings per platform. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Full capture required
+Record movement, camera, action, combat, ability, interaction, traversal, inventory, map, menus, communication, accessibility, sensitivity, inversion, remapping and hold/toggle settings by exact platform, input device, edition and patch. Do not assume defaults across platforms.
