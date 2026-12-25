@@ -1,21 +1,20 @@
-# Phase and content index — Civilization vii
+# Phase index — Civilization VII
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: partial; framework only, not exhaustive confirmed content.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Sequence | Phase | Research focus | Evidence | Status |
+|---|---|---|---|---|
+| 01 | Game setup, leader and civilization choice | 2K and Steam identify Firaxis Games as developer and 2K as publisher. Civilization VII is a turn-based 4X strategy game built around three Ages—Antiquity, Exploration and | https://store.2k.com/game/buy-civilization-7 | Partial |
+| 02 | Antiquity Age exploration and settlement | 2K and Steam identify Firaxis Games as developer and 2K as publisher. Civilization VII is a turn-based 4X strategy game built around three Ages—Antiquity, Exploration and | https://store.2k.com/game/buy-civilization-7 | Partial |
+| 03 | City growth, yields and infrastructure | 2K and Steam identify Firaxis Games as developer and 2K as publisher. Civilization VII is a turn-based 4X strategy game built around three Ages—Antiquity, Exploration and | https://store.2k.com/game/buy-civilization-7 | Partial |
+| 04 | Technology and civic advancement | 2K and Steam identify Firaxis Games as developer and 2K as publisher. Civilization VII is a turn-based 4X strategy game built around three Ages—Antiquity, Exploration and | https://store.2k.com/game/buy-civilization-7 | Partial |
+| 05 | Wonders, specialists and resource management | 2K and Steam identify Firaxis Games as developer and 2K as publisher. Civilization VII is a turn-based 4X strategy game built around three Ages—Antiquity, Exploration and | https://store.2k.com/game/buy-civilization-7 | Partial |
+| 06 | Diplomacy, trade and relationships | 2K and Steam identify Firaxis Games as developer and 2K as publisher. Civilization VII is a turn-based 4X strategy game built around three Ages—Antiquity, Exploration and | https://store.2k.com/game/buy-civilization-7 | Partial |
+| 07 | Military units, commanders and combat | 2K and Steam identify Firaxis Games as developer and 2K as publisher. Civilization VII is a turn-based 4X strategy game built around three Ages—Antiquity, Exploration and | https://store.2k.com/game/buy-civilization-7 | Partial |
+| 08 | Legacy paths and Age transition | 2K and Steam identify Firaxis Games as developer and 2K as publisher. Civilization VII is a turn-based 4X strategy game built around three Ages—Antiquity, Exploration and | https://store.2k.com/game/buy-civilization-7 | Partial |
+| 09 | Exploration Age settlement and competition | 2K and Steam identify Firaxis Games as developer and 2K as publisher. Civilization VII is a turn-based 4X strategy game built around three Ages—Antiquity, Exploration and | https://store.2k.com/game/buy-civilization-7 | Partial |
+| 10 | Modern Age systems and endgame victory | 2K and Steam identify Firaxis Games as developer and 2K as publisher. Civilization VII is a turn-based 4X strategy game built around three Ages—Antiquity, Exploration and | https://store.2k.com/game/buy-civilization-7 | Partial |
+| 11 | Multiplayer and cross-play | 2K and Steam identify Firaxis Games as developer and 2K as publisher. Civilization VII is a turn-based 4X strategy game built around three Ages—Antiquity, Exploration and | https://store.2k.com/game/buy-civilization-7 | Partial |
+| 12 | Edition and post-launch content parity | 2K and Steam identify Firaxis Games as developer and 2K as publisher. Civilization VII is a turn-based 4X strategy game built around three Ages—Antiquity, Exploration and | https://store.2k.com/game/buy-civilization-7 | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+Full version-specific content inventory and primary evidence remain required.

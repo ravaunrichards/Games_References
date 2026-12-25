@@ -1,22 +1,15 @@
-# Feature matrix — Civilization Vii
+# Feature matrix — Civilization VII
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: partial.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Area | Verified summary | Source | Status |
+|---|---|---|---|
+| Core gameplay | Choose a leader, starting civilization, map and game mode; explore and settle; develop settlements and cities; advance technologies and civics; build wonders and units; negotiate, trade and fight; complete Age-specific legacy objectives; adapt the civilization at transition and pursue a final victory. | https://store.2k.com/game/buy-civilization-7 | Partial |
+| Modes/phases | Game setup, leader and civilization choice; Antiquity Age exploration and settlement; City growth, yields and infrastructure; Technology and civic advancement; Wonders, specialists and resource management; Diplomacy, trade and relationships; Military units, commanders and combat; Legacy paths and Age transition; Exploration Age settlement and competition; Modern Age systems and endgame victory; Multiplayer and cross-play; Edition and post-launch content parity | https://store.2k.com/game/buy-civilization-7 | Partial |
+| Controls | PC uses keyboard and mouse; console versions use controller-oriented interfaces. Full key/button maps, unit selection, camera, city panels, hotkeys, remapping and accessibility must be captured separately per platform and patch. | https://store.steampowered.com/app/1295660/Sid_Meiers_Civilization_VII/ | Partial |
+| Settings/accessibility | Incomplete; build inspection required. | Pending | Open |
+| Progression/content | 2K and Steam identify Firaxis Games as developer and 2K as publisher. Civilization VII is a turn-based 4X strategy game built around three Ages—Antiquity, Exploration and Modern. Players found settlements, build cities and wonders, research technologies and civics, explore, trade, wage war or cooperate, and select a civilization at Age transitions. Leaders can be selected independently from the current civilization; multiplayer supports cross-play between PC and consoles.
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+Distinct Age systems and changing civilizations make it essential to version every feature matrix by ruleset and update. | https://store.2k.com/game/buy-civilization-7 | Partial |
+| Media/rights | External links only; reuse rights not established. | https://store.2k.com/game/buy-civilization-7 | Open |
+| Platform/edition parity | Separate review required. | https://store.2k.com/game/buy-civilization-7; https://store.steampowered.com/app/1295660/Sid_Meiers_Civilization_VII/ | Open |

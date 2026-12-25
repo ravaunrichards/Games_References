@@ -1,21 +1,20 @@
-# Phase and content index — Command and conquer
+# Phase index — Command & Conquer
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: partial; framework only, not exhaustive confirmed content.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Sequence | Phase | Research focus | Evidence | Status |
+|---|---|---|---|---|
+| 01 | Franchise title and edition disambiguation | EA's franchise page lists multiple distinct Command & Conquer products, including the Remastered Collection, Rivals, Tiberium Alliances and other entries. EA describes Ti | https://www.ea.com/games/command-and-conquer | Partial |
+| 02 | Classic RTS campaign and mission briefing | EA's franchise page lists multiple distinct Command & Conquer products, including the Remastered Collection, Rivals, Tiberium Alliances and other entries. EA describes Ti | https://www.ea.com/games/command-and-conquer | Partial |
+| 03 | Base placement and construction | EA's franchise page lists multiple distinct Command & Conquer products, including the Remastered Collection, Rivals, Tiberium Alliances and other entries. EA describes Ti | https://www.ea.com/games/command-and-conquer | Partial |
+| 04 | Resource harvesting and economy | EA's franchise page lists multiple distinct Command & Conquer products, including the Remastered Collection, Rivals, Tiberium Alliances and other entries. EA describes Ti | https://www.ea.com/games/command-and-conquer | Partial |
+| 05 | Unit production and faction roster | EA's franchise page lists multiple distinct Command & Conquer products, including the Remastered Collection, Rivals, Tiberium Alliances and other entries. EA describes Ti | https://www.ea.com/games/command-and-conquer | Partial |
+| 06 | Scouting, fog of war and defense | EA's franchise page lists multiple distinct Command & Conquer products, including the Remastered Collection, Rivals, Tiberium Alliances and other entries. EA describes Ti | https://www.ea.com/games/command-and-conquer | Partial |
+| 07 | Tactical combat and mission objectives | EA's franchise page lists multiple distinct Command & Conquer products, including the Remastered Collection, Rivals, Tiberium Alliances and other entries. EA describes Ti | https://www.ea.com/games/command-and-conquer | Partial |
+| 08 | Campaign progression and cinematics | EA's franchise page lists multiple distinct Command & Conquer products, including the Remastered Collection, Rivals, Tiberium Alliances and other entries. EA describes Ti | https://www.ea.com/games/command-and-conquer | Partial |
+| 09 | Multiplayer and online-service status per title | EA's franchise page lists multiple distinct Command & Conquer products, including the Remastered Collection, Rivals, Tiberium Alliances and other entries. EA describes Ti | https://www.ea.com/games/command-and-conquer | Partial |
+| 10 | Remastered Collection content and compatibility | EA's franchise page lists multiple distinct Command & Conquer products, including the Remastered Collection, Rivals, Tiberium Alliances and other entries. EA describes Ti | https://www.ea.com/games/command-and-conquer | Partial |
+| 11 | Tiberium Alliances browser MMO branch | EA's franchise page lists multiple distinct Command & Conquer products, including the Remastered Collection, Rivals, Tiberium Alliances and other entries. EA describes Ti | https://www.ea.com/games/command-and-conquer | Partial |
+| 12 | Rivals mobile branch and distinct controls | EA's franchise page lists multiple distinct Command & Conquer products, including the Remastered Collection, Rivals, Tiberium Alliances and other entries. EA describes Ti | https://www.ea.com/games/command-and-conquer | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+Full version-specific content inventory and primary evidence remain required.

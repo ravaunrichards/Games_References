@@ -1,28 +1,24 @@
-# Research notes — Civilization vii
+# Research notes — Civilization VII
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Sid Meier's Civilization VII base game; edition packs and post-launch content are tracked separately.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+2K and Steam identify Firaxis Games as developer and 2K as publisher. Civilization VII is a turn-based 4X strategy game built around three Ages—Antiquity, Exploration and Modern. Players found settlements, build cities and wonders, research technologies and civics, explore, trade, wage war or cooperate, and select a civilization at Age transitions. Leaders can be selected independently from the current civilization; multiplayer supports cross-play between PC and consoles.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+Distinct Age systems and changing civilizations make it essential to version every feature matrix by ruleset and update.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Gameplay loop
+Choose a leader, starting civilization, map and game mode; explore and settle; develop settlements and cities; advance technologies and civics; build wonders and units; negotiate, trade and fight; complete Age-specific legacy objectives; adapt the civilization at transition and pursue a final victory.
+
+## Primary sources
+| Source | Type | Supports |
+|---|---|---|
+| https://store.2k.com/game/buy-civilization-7 | Official publisher/platform | Identity, scope and documented features |
+| https://store.steampowered.com/app/1295660/Sid_Meiers_Civilization_VII/ | Official publisher/developer | Additional product/feature detail |
+
+## Evidence discipline
+Only claims visible in cited sources are treated as verified. Live-service features and balances need dated snapshots. No unsupported complete rosters, controls or licensing claims are made.
+
+## Open research
+Exact edition/build, exhaustive content, settings, controls, accessibility, licensed media, provenance and QA.

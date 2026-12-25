@@ -1,28 +1,24 @@
-# Research notes — Clash royale
+# Research notes — Clash Royale
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Clash Royale mobile real-time strategy/card battler. Keep Clash of Clans and other Supercell games separate.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+Supercell describes Clash Royale as a real-time multiplayer card battler featuring Clash characters, troops, spells and defenses. Players collect and upgrade cards, deploy units and spells in arena battles, attack opposing towers and earn trophies and crowns. Card balance, arena progression, events, modes and seasonal systems change over time and require dated build snapshots.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+
+## Gameplay loop
+Build a deck from owned cards; enter a real-time arena match; manage elixir; deploy troops, buildings and spells; defend lanes and pressure enemy towers; win by tower destruction or the match's tiebreak rules; earn rewards and trophies; upgrade cards and refine the deck.
+
+## Primary sources
+| Source | Type | Supports |
+|---|---|---|
+| https://supercell.com/en/games/clashroyale/ | Official publisher/platform | Identity, scope and documented features |
+| https://supercell.com/en/games/clashroyale/ | Official publisher/developer | Additional product/feature detail |
+
+## Evidence discipline
+Only claims visible in cited sources are treated as verified. Live-service features and balances need dated snapshots. No unsupported complete rosters, controls or licensing claims are made.
+
+## Open research
+Exact edition/build, exhaustive content, settings, controls, accessibility, licensed media, provenance and QA.

@@ -1,28 +1,24 @@
-# Research notes — Command and conquer
+# Research notes — Command & Conquer
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Franchise-level reference because the catalogue label is ambiguous. Primary focus is the classic Command & Conquer real-time strategy lineage and Remastered Collection; Red Alert, Tiberian Sun, Generals, Rivals, Tiberium Alliances and later entries remain separate subproducts.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+EA's franchise page lists multiple distinct Command & Conquer products, including the Remastered Collection, Rivals, Tiberium Alliances and other entries. EA describes Tiberium Alliances as a strategic warfare MMO with base construction, unit production, research, alliances and PvP/PvE. The franchise cannot be treated as one single game: faction rosters, campaigns, resources, interfaces, online services and mechanics differ by title.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+
+## Gameplay loop
+For classic RTS entries, choose a campaign/faction and mission; establish a base; harvest the title-specific resource; construct buildings; train units; scout and defend; attack objectives and enemy bases; complete mission goals. For Tiberium Alliances, separately model persistent browser-based base development, world selection, alliances and PvP/PvE.
+
+## Primary sources
+| Source | Type | Supports |
+|---|---|---|
+| https://www.ea.com/games/command-and-conquer | Official publisher/platform | Identity, scope and documented features |
+| https://www.ea.com/games/command-and-conquer/command-and-conquer-tiberium-alliances | Official publisher/developer | Additional product/feature detail |
+
+## Evidence discipline
+Only claims visible in cited sources are treated as verified. Live-service features and balances need dated snapshots. No unsupported complete rosters, controls or licensing claims are made.
+
+## Open research
+Exact edition/build, exhaustive content, settings, controls, accessibility, licensed media, provenance and QA.

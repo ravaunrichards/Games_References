@@ -1,28 +1,19 @@
 # Media index — Company of Heroes
 
-**Status:** NOT DOWNLOADED  
-**Rights:** PENDING. Public visibility is not redistribution permission.
+External references only; no local media downloaded. Rights pending.
 
-## Required image/video evidence
-| Sequence | Required reference | Source URL | Rights verified? | Local file | Checksum |
-|---|---|---|---|---|---|
-| 00 | Key art / cover | Pending | No | None | None |
-| 01 | Title screen / main menu | Pending | No | None | None |
-| 02 | Tutorials / onboarding | Pending | No | None | None |
-| 03 | Early gameplay phases | Pending | No | None | None |
-| 04 | Mid-game phases | Pending | No | None | None |
-| 05 | Late-game / endgame phases | Pending | No | None | None |
-| 06 | Characters / vehicles / plants / zombies / units | Pending | No | None | None |
-| 07 | Environments / maps / tracks / arenas | Pending | No | None | None |
-| 08 | HUD / menus / inventory / settings | Pending | No | None | None |
-| 09 | Cutscenes / story beats / endings | Pending | No | None | None |
-| 10 | Multiplayer / match results / tournament screens | Pending | No | None | None |
-| 11 | Expansions / DLC / version differences | Pending | No | None | None |
+| Evidence | Source | Local file | Redistribution permission | Status |
+|---|---|---|---|---|
+| Cover/key art | https://store.steampowered.com/app/228200/Company_of_Heroes/ | None | Not established | External only |
+| Title/menu | https://store.steampowered.com/app/228200/Company_of_Heroes/ | None | Not established | External only |
+| Tutorial | https://store.steampowered.com/app/228200/Company_of_Heroes/ | None | Not established | External only |
+| Gameplay | https://store.steampowered.com/app/228200/Company_of_Heroes/ | None | Not established | External only |
+| Advanced content | https://store.steampowered.com/app/228200/Company_of_Heroes/ | None | Not established | External only |
+| Units/items | https://store.steampowered.com/app/228200/Company_of_Heroes/ | None | Not established | External only |
+| Maps/environments | https://store.steampowered.com/app/228200/Company_of_Heroes/ | None | Not established | External only |
+| HUD/settings | https://store.steampowered.com/app/228200/Company_of_Heroes/ | None | Not established | External only |
+| Controls/accessibility | https://store.steampowered.com/app/228200/Company_of_Heroes/ | None | Not established | External only |
+| Results/progression | https://store.steampowered.com/app/228200/Company_of_Heroes/ | None | Not established | External only |
+| Modes/platform differences | https://store.steampowered.com/app/228200/Company_of_Heroes/ | None | Not established | External only |
 
-## Rules
-1. Prefer publisher/developer media galleries, official press kits and authorized storefront media.
-2. Store a binary image/video only if the precise licence or written permission allows repository redistribution and intended use.
-3. Otherwise record the source page and direct media page URL as an external reference; do not mirror it.
-4. Keep original file name, author, copyright holder, capture/source date, licence, attribution, restrictions and SHA-256.
-5. No asset extraction from game installs, archives, application bundles or protected sites.
-6. Do not use screenshots from fan sites as if they were official or openly licensed.
+Acquire only with explicit commercial-use, modification, storage and redistribution rights. Record source, creator, licence/version, attribution, restrictions, date and SHA-256.

@@ -1,28 +1,24 @@
-# Research notes — Company of heroes
+# Research notes — Company of Heroes
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Original Company of Heroes (2006) PC game baseline. Opposing Fronts, Tales of Valor, Company of Heroes 2 and Company of Heroes 3 are distinct releases/expansions and require separate coverage.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+Steam identifies Relic Entertainment as developer and publisher and dates the original release to 11 September 2006. The product description covers a World War II real-time strategy campaign beginning with the Normandy invasion, squad-based tactics, advanced squad AI, cover and environmental interaction, destructible terrain and 2–8 player online multiplayer. Relic's franchise history lists standalone expansions Opposing Fronts and Tales of Valor and later sequels.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+
+## Gameplay loop
+Select a campaign mission or multiplayer match; deploy infantry and vehicle squads; capture territory and resource points; manage manpower, munitions and fuel; use cover, suppression, flanking and combined arms; construct defenses and support weapons; complete mission objectives or defeat the opposing force.
+
+## Primary sources
+| Source | Type | Supports |
+|---|---|---|
+| https://store.steampowered.com/app/228200/Company_of_Heroes/ | Official publisher/platform | Identity, scope and documented features |
+| https://www.relic.com/ | Official publisher/developer | Additional product/feature detail |
+
+## Evidence discipline
+Only claims visible in cited sources are treated as verified. Live-service features and balances need dated snapshots. No unsupported complete rosters, controls or licensing claims are made.
+
+## Open research
+Exact edition/build, exhaustive content, settings, controls, accessibility, licensed media, provenance and QA.

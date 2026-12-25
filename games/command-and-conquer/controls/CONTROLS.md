@@ -1,24 +1,25 @@
-# Controls and configurations — Command & Conquer
+# Controls and settings — Command & Conquer
 
-**Research status:** UNRESEARCHED
+Status: partial.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+## Verified interaction model
+Controls vary substantially by title and platform. Classic PC RTS entries use mouse-driven selection and orders with keyboard shortcuts; mobile Rivals uses touch; browser Tiberium Alliances uses web UI. Never reuse a single control map across the franchise.
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
+## Platform verification
+| Input | Evidence | Required |
+|---|---|---|
+| Mobile touch | Platform-specific; see above. | Exact gestures, HUD and build |
+| PC keyboard/mouse | Platform-specific; see above. | Complete bindings and remapping |
+| Controller/console | Not generalized across editions. | Button map and supported devices |
+| Accessibility | Incomplete. | Text, color, motion, assist and input options |
 
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Settings audit
+- [ ] Display/performance
+- [ ] Audio
+- [ ] Input mapping
+- [ ] Camera/interface
+- [ ] Difficulty/rules
+- [ ] Accessibility
+- [ ] Language/subtitles
+- [ ] Network/account/privacy
+- [ ] Save/cloud/cross-progression

@@ -1,28 +1,24 @@
-# Research notes — Coin master
+# Research notes — Coin Master
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Coin Master mobile game by Moon Active; exclude similarly named casual titles and document app-store build and region.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+The official store listing identifies Moon Active as developer and describes a progression game built around spinning a prize wheel, earning coins, attacking and raiding other villages, using shields to protect a village, collecting cards and completing sets. It also documents social teams, expeditions, live events and optional in-app purchases. The listing states that gameplay does not award real money or real prizes; it includes simulated gambling and random-item purchase disclosures.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+
+## Gameplay loop
+Use available spins on the wheel; receive coin, attack, raid or shield outcomes; build and upgrade the current village; defend against other players; complete card collections and expeditions; advance through villages and recurring events. Record energy/spin limits, event schedules and economy from dated live-build evidence.
+
+## Primary sources
+| Source | Type | Supports |
+|---|---|---|
+| https://play.google.com/store/apps/details?id=com.moonactive.coinmaster | Official publisher/platform | Identity, scope and documented features |
+| https://www.coinmastergame.com/ | Official publisher/developer | Additional product/feature detail |
+
+## Evidence discipline
+Only claims visible in cited sources are treated as verified. Live-service features and balances need dated snapshots. No unsupported complete rosters, controls or licensing claims are made.
+
+## Open research
+Exact edition/build, exhaustive content, settings, controls, accessibility, licensed media, provenance and QA.

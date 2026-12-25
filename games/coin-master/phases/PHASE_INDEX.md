@@ -1,21 +1,20 @@
-# Phase and content index — Coin master
+# Phase index — Coin Master
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: partial; framework only, not exhaustive confirmed content.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Sequence | Phase | Research focus | Evidence | Status |
+|---|---|---|---|---|
+| 01 | First launch, tutorial and account linking | The official store listing identifies Moon Active as developer and describes a progression game built around spinning a prize wheel, earning coins, attacking and raiding  | https://play.google.com/store/apps/details?id=com.moonactive.coinmaster | Partial |
+| 02 | Village construction and upgrade costs | The official store listing identifies Moon Active as developer and describes a progression game built around spinning a prize wheel, earning coins, attacking and raiding  | https://play.google.com/store/apps/details?id=com.moonactive.coinmaster | Partial |
+| 03 | Spin wheel and available spins | The official store listing identifies Moon Active as developer and describes a progression game built around spinning a prize wheel, earning coins, attacking and raiding  | https://play.google.com/store/apps/details?id=com.moonactive.coinmaster | Partial |
+| 04 | Coin rewards and village completion | The official store listing identifies Moon Active as developer and describes a progression game built around spinning a prize wheel, earning coins, attacking and raiding  | https://play.google.com/store/apps/details?id=com.moonactive.coinmaster | Partial |
+| 05 | Attack selection and target village | The official store listing identifies Moon Active as developer and describes a progression game built around spinning a prize wheel, earning coins, attacking and raiding  | https://play.google.com/store/apps/details?id=com.moonactive.coinmaster | Partial |
+| 06 | Raid and treasure collection | The official store listing identifies Moon Active as developer and describes a progression game built around spinning a prize wheel, earning coins, attacking and raiding  | https://play.google.com/store/apps/details?id=com.moonactive.coinmaster | Partial |
+| 07 | Shield defense and revenge mechanics | The official store listing identifies Moon Active as developer and describes a progression game built around spinning a prize wheel, earning coins, attacking and raiding  | https://play.google.com/store/apps/details?id=com.moonactive.coinmaster | Partial |
+| 08 | Card albums, trading and set completion | The official store listing identifies Moon Active as developer and describes a progression game built around spinning a prize wheel, earning coins, attacking and raiding  | https://play.google.com/store/apps/details?id=com.moonactive.coinmaster | Partial |
+| 09 | Expeditions, teams and social play | The official store listing identifies Moon Active as developer and describes a progression game built around spinning a prize wheel, earning coins, attacking and raiding  | https://play.google.com/store/apps/details?id=com.moonactive.coinmaster | Partial |
+| 10 | Events, missions and seasonal reward tracks | The official store listing identifies Moon Active as developer and describes a progression game built around spinning a prize wheel, earning coins, attacking and raiding  | https://play.google.com/store/apps/details?id=com.moonactive.coinmaster | Partial |
+| 11 | Virtual currency, purchase flow and parental controls | The official store listing identifies Moon Active as developer and describes a progression game built around spinning a prize wheel, earning coins, attacking and raiding  | https://play.google.com/store/apps/details?id=com.moonactive.coinmaster | Partial |
+| 12 | Account persistence, support and regional variation | The official store listing identifies Moon Active as developer and describes a progression game built around spinning a prize wheel, earning coins, attacking and raiding  | https://play.google.com/store/apps/details?id=com.moonactive.coinmaster | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+Full version-specific content inventory and primary evidence remain required.
