@@ -1,22 +1,15 @@
 # Feature matrix — Wuthering Waves
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: PARTIAL.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Evidence status | Verified detail | Source | GameWave research use |
+| --- | --- | --- | --- | --- |
+| Open-world exploration | Verified | Open-world action RPG setting and ongoing world exploration. | Official Kuro site | Build original world traversal and discovery. |
+| Combat movesets | Verified | Normal Attack, Evasion, Resonance Skill, Resonance Liberation, Resonance Circuit and Parry. | Official developer combat notes | Design distinct tactical combat actions. |
+| Resonance Energy | Verified | Resonance Skill/Concerto interactions build energy to unleash Resonance Liberation. | Official combat notes | Use clear ability resource loops. |
+| Concerto / team switching | Verified | Max Concerto Energy enables a switch-in Resonator's Concerto Skill/QTE; teammates can synergize. | Official combat notes | Build timing-based team combos. |
+| Resonator-specific mechanics | Verified | Each Resonator has unique moveset and Resonance Circuit mechanic. | Official combat notes | Give each character a distinctive tested gameplay loop. |
+| Current roster / map / controls | Not yet researched | Full current character, region, echo and platform control catalogs not captured. | Pending | Version and device specific research. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Implementation safeguards
+Reference evidence does not mean GameWave implements that feature. Use original designs and validate actual gameplay, controls, accessibility, persistence, performance, security and network behavior.

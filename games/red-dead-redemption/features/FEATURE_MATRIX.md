@@ -1,22 +1,15 @@
 # Feature matrix — Red Dead Redemption
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: PARTIAL.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Evidence status | Verified detail | Source | GameWave research use |
+| --- | --- | --- | --- | --- |
+| Story | Verified | John Marston is compelled by federal agents to hunt his former gang to protect his family. | Rockstar official page | Build an original character-driven western story. |
+| Open-world setting | Verified | Explore the American West and Mexico. | Rockstar official page | Create original frontier environments. |
+| Undead Nightmare | Verified | Zombie-horror companion experience turns frontier towns/outposts into survival horror. | Rockstar official page | Separate expansion/campaign references. |
+| Modern platforms | Verified | Rockstar lists PS5, Xbox Series X|S, Switch 2, PC, iOS, Android and Netflix; older PS4/Switch and Xbox One backwards compatibility also listed. | Rockstar official page | Record each port/edition's capabilities separately. |
+| Single-player content bundle | Verified | Rockstar Store describes complete single-player experiences of both games with bonus GOTY content. | Rockstar Store | Keep bonus content ownership/version explicit. |
+| Controls / missions / side activities | Not yet researched | Full controls and mission index not captured. | Pending | Capture by modern/legacy port. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Implementation safeguards
+Reference evidence does not mean GameWave implements that feature. Use original designs and validate actual gameplay, controls, accessibility, persistence, performance, security and network behavior.

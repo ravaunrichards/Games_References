@@ -1,21 +1,15 @@
-# Phase and content index — Red dead redemption
+# Phase and progression index — Red Dead Redemption
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: PARTIAL. High-level phases only.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase | Description | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | John Marston story | Former outlaw is compelled to pursue former gang members | Rockstar official page | Verified premise |
+| 02 | West and Mexico exploration | Travel across frontier environments | Rockstar official page | Verified |
+| 03 | Main story missions | Pursue gang members and protect family | Rockstar official page | High-level; mission list pending |
+| 04 | Open-world activities | Bounties, travel and other frontier activities | Official game guides needed | Pending |
+| 05 | Undead Nightmare | Separate zombie-horror frontier story | Rockstar official page | Verified |
+| 06 | Modern port comparison | Compare modern supported platforms and edition content | Rockstar Store | Verified broad scope |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion checklist
+Index all missions, chapters, regions, quests, stages, dungeons, bosses, events, creatures, weapons, items, build systems and endings applicable to the title. Record source, platform, edition, build and review date. Do not mark complete based on this summary.

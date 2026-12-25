@@ -1,77 +1,54 @@
 # The Legend of Zelda: Tears of the Kingdom
 
-- **Reference ID:** `the-legend-of-zelda-tears-of-the-kingdom`
-- **Reference categories:** open-world
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- Reference ID: `the-legend-of-zelda-tears-of-the-kingdom`
+- Category: open-world;nintendo
+- Status: `RESEARCHED_PARTIAL`
+- Checked: 2026-12-25
+- Media: external references only
+- Rights: pending
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Open-world action-adventure set in Hyrule, including Sky Islands and subterranean areas. Nintendo's official materials describe four central Link abilities: Ultrahand moves, rotates and attaches objects to build devices; Fuse augments weapons/shields/arrows; Ascend passes through ceilings; Recall reverses an object's movement. These systems make construction, traversal and environmental problem-solving central to the experience.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core player flow
+1. Explore Hyrule's surface, Sky Islands and subterranean areas.
+2. Use Ultrahand to move, rotate and attach objects into bridges, vehicles and other devices.
+3. Fuse objects to weapons, shields and arrows to change durability, damage or effects.
+4. Use Ascend to pass through eligible ceilings and reach elevated routes.
+5. Use Recall to reverse an object's movement and solve traversal/combat puzzles.
+6. Complete shrines, quests, regional objectives and story progress while gathering materials and equipment.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified features
+- **Open world / vertical exploration [Verified]:** Hyrule exploration includes surface, sky and underground regions. Source: Nintendo product page. Build connected vertical worlds.
+- **Ultrahand [Verified]:** Pick up, move, rotate and attach objects to build bridges/vehicles/devices. Source: Nintendo product page. Create physics-based construction.
+- **Fuse [Verified]:** Attach materials to weapons, shields or arrows to modify durability, damage or effects. Source: Nintendo product page. Design composable gear.
+- **Ascend [Verified]:** Move through eligible solid ceilings to create vertical shortcuts. Source: Nintendo product page. Implement rule-bound traversal.
+- **Recall [Verified]:** Reverse the movement of objects, including projectiles and vehicles. Source: Nintendo product page. Build time-reversal interactions.
+- **Controls / full quest index [Not yet researched]:** Full mapping, shrine/quest and construction catalog not captured. Source: Pending. Capture per game build.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22The%20Legend%20of%20Zelda%3A%20Tears%20of%20the%20Kingdom%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22The%20Legend%20of%20Zelda%3A%20Tears%20of%20the%20Kingdom%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls
+| Platform/area | Verified controls | Limitation |
+| --- | --- | --- |
+| Nintendo Switch / Switch 2 compatibility | Nintendo lists Switch game and Switch 2 compatibility as supported, with behavior consistent with Switch. | Official product page; exact Switch 2 enhancements not assumed. |
+| Ultrahand / Fuse / Ascend / Recall | Official sources describe abilities but no full button map in this batch. | Capture in-game controls for each ability. |
+| Camera / inventory / map / menu | Full bindings not transcribed. | Capture current control settings. |
+| Accessibility / remapping | Complete option list not researched. | Audit exact build. |
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official references
+- **Nintendo — Tears of the Kingdom official product page** — https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-switch/
+  - Official game page and four new Link abilities
+- **Nintendo — Get to know Link's four new abilities** — https://www.nintendo.com/us/whatsnew/get-to-know-links-four-new-abilities-in-the-legend-of-zelda-tears-of-the-kingdom/
+  - Official explanation/examples for Fuse, Ascend, Recall and Ultrahand
+- **Nintendo — Tears of the Kingdom official guide/news** — https://www.nintendo.com/us/whatsnew/
+  - Official tips and product updates
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave requirements
+Study only high-level systems and quality expectations. GameWave must use original story, characters, maps, weapons, vehicles, creatures, environments, animation, audio, UI and code or appropriately licensed assets. No social-network functionality is part of GameWave.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Rights/media
+The image manifest contains external URLs only. No publisher-owned images, game files, models, textures, audio, code or binaries were copied.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Open scope
+Nintendo's official product page and tips articles verify the four abilities and broad world loop. Full shrine, cave, quest, boss, armor, recipe and Zonai-device catalogs, default control mapping and platform/accessibility details remain open.
 
-## Required child folders
-```
-the-legend-of-zelda-tears-of-the-kingdom/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial research, not a completed inspection or a playable GameWave implementation.

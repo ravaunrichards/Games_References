@@ -1,27 +1,24 @@
-# Rights review — Pokemon Legends Arceus
+# Rights review — Pokémon Legends: Arceus
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+Decision: EXTERNAL_REFERENCE_ONLY; commercial reuse not approved.  
+Review date: 2026-12-25
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Sources reviewed
+- Pokémon Legends: Arceus official gameplay page: https://legends.arceus.pokemon.com/en-us/gameplay/
+- Nintendo official product listing: https://www.nintendo.com/us/store/products/pokemon-legends-arceus-switch/
+- Pokémon Company press site — launch announcement: https://press.pokemon.com/en-CA/POKEMON-LEGENDS-ARCEUS-NOW-AVAILABLE
+- Play Nintendo — gameplay tips: https://play.nintendo.com/news-tips/tips-tricks/pok%C3%A9mon-legends-arceus-gameplay-tips/
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Assessment
+The Pokémon Company, Nintendo, Game Freak and other rights holders control Pokémon characters, names, creatures, Hisui setting, Poké Balls, art, UI, models, music, animation, sound and code. Official pages are factual references only. No Pokémon assets were downloaded. GameWave must use original creatures/worlds or secure licences.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Clearance checklist
+- [ ] Exact creator and copyright owner identified for each file.
+- [ ] Asset-specific licence/version or written permission saved.
+- [ ] Commercial use, modification, public display, redistribution and sublicensing verified.
+- [ ] Trademarks, likenesses, music, voice and third-party content cleared separately.
+- [ ] Attribution and restrictions recorded.
+- [ ] Original filename, source, acquisition date, SHA-256 and repo path stored for each approved asset.
+- [ ] Independent rights approval completed before GameWave integration.
+
+No copyrighted game assets were acquired in this batch.

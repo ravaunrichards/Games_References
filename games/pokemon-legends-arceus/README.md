@@ -1,77 +1,57 @@
 # Pokémon Legends: Arceus
 
-- **Reference ID:** `pokemon-legends-arceus`
-- **Reference categories:** nintendo
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- Reference ID: `pokemon-legends-arceus`
+- Category: nintendo;role-playing
+- Status: `RESEARCHED_PARTIAL`
+- Checked: 2026-12-25
+- Media: external references only
+- Rights: pending
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Action-RPG/exploration entry set in the Hisui region, ancient Sinnoh. Players join the Galaxy Expedition Team, depart from Jubilife Village on survey missions, study wild Pokémon and build the region's first Pokédex. Official sources describe observing dispositions, sneaking, aiming and throwing Poké Balls, entering battles by throwing an ally Pokémon, crafting at base-camp workbenches, and riding special Pokémon across land, water and sky.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core player flow
+1. Prepare in Jubilife Village and accept a survey assignment/request.
+2. Travel to a base camp in one of the Hisui region's areas.
+3. Observe wild Pokémon's behavior, sneak closer and throw a Poké Ball directly to catch where possible.
+4. Battle some Pokémon to weaken them before capture; toss an ally Pokémon's ball to initiate battle.
+5. Complete research tasks for Pokédex entries and raise Galaxy Team rank to access new areas.
+6. Craft items at base-camp or village workbenches and use ride Pokémon for land, water and air traversal.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified features
+- **Survey mission structure [Verified]:** Assignments begin in Jubilife Village and excursions depart to survey regions before returning to prepare again. Source: Pokémon Company press release. Build mission hub and repeatable exploration loops.
+- **Real-time catching [Verified]:** Observe behavior, sneak and throw a Poké Ball; battle can weaken targets. Source: Official gameplay page. Create stealth-aware creature capture.
+- **Pokédex research tasks [Verified]:** Catching once is insufficient; complete research tasks to increase entries and team rank. Source: Official gameplay page / Play Nintendo. Use multi-step research progression.
+- **Base camps / crafting [Verified]:** Camps provide rest/healing and workbenches for crafting. Source: Official gameplay page. Create field outposts and survival utility.
+- **Ride Pokémon [Verified]:** Special Pokémon provide land, water and air travel. Source: Official gameplay page. Design creature-based traversal.
+- **Agile/Strong styles [Verified]:** Play Nintendo describes Agile and Strong style battle actions. Source: Play Nintendo tips. Support tactical move variants.
+- **Controls / full Pokédex [Not yet researched]:** Full control mappings and all Pokémon/research task catalogue not captured. Source: Pending. Capture current Switch controls and catalog.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Pok%C3%A9mon%20Legends%3A%20Arceus%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Pok%C3%A9mon%20Legends%3A%20Arceus%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls
+| Platform/area | Verified controls | Limitation |
+| --- | --- | --- |
+| Nintendo Switch | Aiming and throwing Poké Balls, calling ride Pokémon, camp and battle actions documented conceptually; full button map not transcribed. | Capture in-game Controls settings/manual. |
+| Catching / aiming | Carefully aim and throw Poké Ball at a target; stealth/approach matters. | Official gameplay page. |
+| Agile/Strong style battle | Combat style choices are documented; exact input/menu flow not captured. | Play Nintendo tips. |
+| Menu / camera / map / crafting | Full current mapping not captured. | Capture from game/manual. |
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official references
+- **Pokémon Legends: Arceus official gameplay page** — https://legends.arceus.pokemon.com/en-us/gameplay/
+  - Catching, behavior research, Pokédex tasks, camps, crafting and ride Pokémon
+- **Nintendo official product listing** — https://www.nintendo.com/us/store/products/pokemon-legends-arceus-switch/
+  - Action/RPG structure, Hisui region, survey missions, Jubilife Village and Pokédex objective
+- **Pokémon Company press site — launch announcement** — https://press.pokemon.com/en-CA/POKEMON-LEGENDS-ARCEUS-NOW-AVAILABLE
+  - Galaxy Expedition Team, Jubilife Village, survey loop and base camps
+- **Play Nintendo — gameplay tips** — https://play.nintendo.com/news-tips/tips-tricks/pok%C3%A9mon-legends-arceus-gameplay-tips/
+  - Pokédex research tasks and exploration preparation
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave requirements
+Study only high-level systems and quality expectations. GameWave must use original story, characters, maps, weapons, vehicles, creatures, environments, animation, audio, UI and code or appropriately licensed assets. No social-network functionality is part of GameWave.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Rights/media
+The image manifest contains external URLs only. No publisher-owned images, game files, models, textures, audio, code or binaries were copied.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Open scope
+Official gameplay and product pages support the survey/catch/craft/traversal loop. A complete region/mission/Pokémon/research-task list, Noble encounter sequence, control map and settings catalogue remain open.
 
-## Required child folders
-```
-pokemon-legends-arceus/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial research, not a completed inspection or a playable GameWave implementation.

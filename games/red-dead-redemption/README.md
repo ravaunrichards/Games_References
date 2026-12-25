@@ -1,77 +1,54 @@
 # Red Dead Redemption
 
-- **Reference ID:** `red-dead-redemption`
-- **Reference categories:** action-adventure
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- Reference ID: `red-dead-redemption`
+- Category: action-adventure
+- Status: `RESEARCHED_PARTIAL`
+- Checked: 2026-12-25
+- Media: external references only
+- Rights: pending
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Western action-adventure following former outlaw John Marston as federal agents force him to hunt members of the gang he once called friends. Rockstar's current official page says the game and its zombie-horror companion Undead Nightmare are available across modern platforms including PS5, Xbox Series X|S, Nintendo Switch 2, PC, iOS, Android and Netflix, with older platform/backward-compatibility options also listed. The game is a distinct prequel-era reference to RDR2's 2018 release.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core player flow
+1. Follow John Marston's story across the American West and Mexico.
+2. Travel on horseback and explore towns, settlements, wilderness and frontier routes.
+3. Complete story missions, bounties and open-world activities while pursuing former gang members.
+4. Use firearms, cover, Dead Eye and horse handling during combat/traversal (full mechanics index pending).
+5. Play Undead Nightmare as a separate horror-themed campaign where owned/available.
+6. Check modern platform edition differences and included content before comparing builds.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified features
+- **Story [Verified]:** John Marston is compelled by federal agents to hunt his former gang to protect his family. Source: Rockstar official page. Build an original character-driven western story.
+- **Open-world setting [Verified]:** Explore the American West and Mexico. Source: Rockstar official page. Create original frontier environments.
+- **Undead Nightmare [Verified]:** Zombie-horror companion experience turns frontier towns/outposts into survival horror. Source: Rockstar official page. Separate expansion/campaign references.
+- **Modern platforms [Verified]:** Rockstar lists PS5, Xbox Series X|S, Switch 2, PC, iOS, Android and Netflix; older PS4/Switch and Xbox One backwards compatibility also listed. Source: Rockstar official page. Record each port/edition's capabilities separately.
+- **Single-player content bundle [Verified]:** Rockstar Store describes complete single-player experiences of both games with bonus GOTY content. Source: Rockstar Store. Keep bonus content ownership/version explicit.
+- **Controls / missions / side activities [Not yet researched]:** Full controls and mission index not captured. Source: Pending. Capture by modern/legacy port.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Red%20Dead%20Redemption%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Red%20Dead%20Redemption%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls
+| Platform/area | Verified controls | Limitation |
+| --- | --- | --- |
+| PC | Complete current keyboard/mouse map not captured. | Capture PC/remaster controls. |
+| PS5 / PS4 | Complete controller map not captured. | Capture version-specific settings. |
+| Xbox / Nintendo Switch / Switch 2 | Complete control mapping not captured. | Capture each platform/edition. |
+| iOS / Android / Netflix | Current touch, controller and Netflix platform input differences not captured. | Verify separately before documenting. |
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official references
+- **Rockstar — Red Dead Redemption official page** — https://www.rockstargames.com/reddeadredemption
+  - Official story, Undead Nightmare and current platform availability
+- **Rockstar Store — Red Dead Redemption** — https://store.rockstargames.com/game/buy-red-dead-redemption
+  - Official product details; single-player content and Undead Nightmare inclusion
+- **Rockstar official media gallery** — https://www.rockstargames.com/reddeadredemption
+  - Official trailer/screens page; external reference only
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave requirements
+Study only high-level systems and quality expectations. GameWave must use original story, characters, maps, weapons, vehicles, creatures, environments, animation, audio, UI and code or appropriately licensed assets. No social-network functionality is part of GameWave.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Rights/media
+The image manifest contains external URLs only. No publisher-owned images, game files, models, textures, audio, code or binaries were copied.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Open scope
+Rockstar's current page gives a platform/edition snapshot and broad story descriptions. Full mission order, region map, weapons, vehicles, side activities, Dead Eye details, online/legacy multiplayer status, mobile/Netflix control differences and platform enhancements are not fully documented.
 
-## Required child folders
-```
-red-dead-redemption/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial research, not a completed inspection or a playable GameWave implementation.

@@ -1,28 +1,24 @@
-# Research notes — Wuthering waves
+# Research notes — Wuthering Waves
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+Status: RESEARCHED_PARTIAL  
+Checked: 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official source register
+| Source | URL | Evidence scope |
+| --- | --- | --- |
+| Kuro Games — Official Wuthering Waves site | https://wutheringwaves.kurogames.com/en/ | Official game/product and news hub |
+| Kuro Games — Developer's Notes: Combat System | https://wutheringwaves.kurogames.com/en/main/news/detail/393 | Official explanation of combat movesets, Resonance resources, Parry, Concerto and switching |
+| Kuro Games — Official news hub | https://wutheringwaves.kurogames.com/en/main/news | Version and update announcements; exact patch content is date-specific |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified claims
+- Open-world exploration [Verified]: Open-world action RPG setting and ongoing world exploration. Source: Official Kuro site.
+- Combat movesets [Verified]: Normal Attack, Evasion, Resonance Skill, Resonance Liberation, Resonance Circuit and Parry. Source: Official developer combat notes.
+- Resonance Energy [Verified]: Resonance Skill/Concerto interactions build energy to unleash Resonance Liberation. Source: Official combat notes.
+- Concerto / team switching [Verified]: Max Concerto Energy enables a switch-in Resonator's Concerto Skill/QTE; teammates can synergize. Source: Official combat notes.
+- Resonator-specific mechanics [Verified]: Each Resonator has unique moveset and Resonance Circuit mechanic. Source: Official combat notes.
+- Current roster / map / controls [Not yet researched]: Full current character, region, echo and platform control catalogs not captured. Source: Pending.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open items
+Kuro's detailed combat note is a developer explanation from 2023, not a full 2026 character roster or control manual. Current versions, characters, echoes, regions, events, combat balance and device bindings require separate dated source records.
+
+Continue with exact edition/platform/build verification, complete menu/settings and control capture, full map/mission/quest/creature/item indexes, update history, accessibility, performance and rights review.

@@ -1,77 +1,54 @@
 # Wuthering Waves
 
-- **Reference ID:** `wuthering-waves`
-- **Reference categories:** open-world
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- Reference ID: `wuthering-waves`
+- Category: open-world;role-playing
+- Status: `RESEARCHED_PARTIAL`
+- Checked: 2026-12-25
+- Media: external references only
+- Rights: pending
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Open-world action RPG set in a post-apocalyptic world where players explore as Rover and recruit Resonators. Kuro Games' official developer notes describe fast-paced combat with Normal Attacks, Evasion, Resonance Skill, Resonance Liberation, Resonance Circuit, Parry and Concerto Skill/QTE team switching. Each Resonator has its own combat cycle, and the Concerto system rewards coordinated switching.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core player flow
+1. Explore the open world as Rover and encounter hostile creatures or story events.
+2. Build a team of Resonators with distinct skills and Resonance Circuit mechanics.
+3. Use Normal Attacks, Evasion and Parry to respond to enemy attacks.
+4. Use Resonance Skills to build Resonance Energy and activate Resonance Liberation when ready.
+5. Accumulate Concerto Energy and switch Resonators at the correct moment to trigger Concerto Skills/QTEs.
+6. Complete story, exploration, challenge and progression activities while collecting character/equipment resources.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified features
+- **Open-world exploration [Verified]:** Open-world action RPG setting and ongoing world exploration. Source: Official Kuro site. Build original world traversal and discovery.
+- **Combat movesets [Verified]:** Normal Attack, Evasion, Resonance Skill, Resonance Liberation, Resonance Circuit and Parry. Source: Official developer combat notes. Design distinct tactical combat actions.
+- **Resonance Energy [Verified]:** Resonance Skill/Concerto interactions build energy to unleash Resonance Liberation. Source: Official combat notes. Use clear ability resource loops.
+- **Concerto / team switching [Verified]:** Max Concerto Energy enables a switch-in Resonator's Concerto Skill/QTE; teammates can synergize. Source: Official combat notes. Build timing-based team combos.
+- **Resonator-specific mechanics [Verified]:** Each Resonator has unique moveset and Resonance Circuit mechanic. Source: Official combat notes. Give each character a distinctive tested gameplay loop.
+- **Current roster / map / controls [Not yet researched]:** Full current character, region, echo and platform control catalogs not captured. Source: Pending. Version and device specific research.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Wuthering%20Waves%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Wuthering%20Waves%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls
+| Platform/area | Verified controls | Limitation |
+| --- | --- | --- |
+| PC keyboard/mouse | Complete current bindings not captured in this batch. | Capture current PC settings. |
+| Mobile touch | Full HUD and touch mappings not captured. | Capture touch layout/sensitivity. |
+| Controller | Current platform-specific mapping not captured. | Capture controller bindings per device. |
+| Combat actions | Normal Attack, Evasion, Skill, Liberation, Parry and switching are documented; buttons are client-specific. | Record exact controls and timing windows per input. |
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official references
+- **Kuro Games — Official Wuthering Waves site** — https://wutheringwaves.kurogames.com/en/
+  - Official game/product and news hub
+- **Kuro Games — Developer's Notes: Combat System** — https://wutheringwaves.kurogames.com/en/main/news/detail/393
+  - Official explanation of combat movesets, Resonance resources, Parry, Concerto and switching
+- **Kuro Games — Official news hub** — https://wutheringwaves.kurogames.com/en/main/news
+  - Version and update announcements; exact patch content is date-specific
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave requirements
+Study only high-level systems and quality expectations. GameWave must use original story, characters, maps, weapons, vehicles, creatures, environments, animation, audio, UI and code or appropriately licensed assets. No social-network functionality is part of GameWave.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Rights/media
+The image manifest contains external URLs only. No publisher-owned images, game files, models, textures, audio, code or binaries were copied.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Open scope
+Kuro's detailed combat note is a developer explanation from 2023, not a full 2026 character roster or control manual. Current versions, characters, echoes, regions, events, combat balance and device bindings require separate dated source records.
 
-## Required child folders
-```
-wuthering-waves/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial research, not a completed inspection or a playable GameWave implementation.

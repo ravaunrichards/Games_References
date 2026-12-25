@@ -1,24 +1,13 @@
-# Controls and configurations — Red Dead Redemption
+# Controls and settings — Red Dead Redemption
 
-**Research status:** UNRESEARCHED
+Status: PARTIAL / INCOMPLETE.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / area | Verified controls or options | Evidence / limitation |
+| --- | --- | --- |
+| PC | Complete current keyboard/mouse map not captured. | Capture PC/remaster controls. |
+| PS5 / PS4 | Complete controller map not captured. | Capture version-specific settings. |
+| Xbox / Nintendo Switch / Switch 2 | Complete control mapping not captured. | Capture each platform/edition. |
+| iOS / Android / Netflix | Current touch, controller and Netflix platform input differences not captured. | Verify separately before documenting. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Required capture
+Document movement, camera, primary/secondary actions, combat, ability, interaction, traversal, inventory, map, menus, accessibility, remapping, sensitivity, hold/toggle and defaults for each platform/device/version. Keep control presets and port differences separate.

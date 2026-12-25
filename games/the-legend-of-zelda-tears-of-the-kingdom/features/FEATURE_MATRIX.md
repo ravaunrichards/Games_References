@@ -1,22 +1,15 @@
-# Feature matrix — The Legend Of Zelda Tears Of The Kingdom
+# Feature matrix — The Legend of Zelda: Tears of the Kingdom
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: PARTIAL.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Evidence status | Verified detail | Source | GameWave research use |
+| --- | --- | --- | --- | --- |
+| Open world / vertical exploration | Verified | Hyrule exploration includes surface, sky and underground regions. | Nintendo product page | Build connected vertical worlds. |
+| Ultrahand | Verified | Pick up, move, rotate and attach objects to build bridges/vehicles/devices. | Nintendo product page | Create physics-based construction. |
+| Fuse | Verified | Attach materials to weapons, shields or arrows to modify durability, damage or effects. | Nintendo product page | Design composable gear. |
+| Ascend | Verified | Move through eligible solid ceilings to create vertical shortcuts. | Nintendo product page | Implement rule-bound traversal. |
+| Recall | Verified | Reverse the movement of objects, including projectiles and vehicles. | Nintendo product page | Build time-reversal interactions. |
+| Controls / full quest index | Not yet researched | Full mapping, shrine/quest and construction catalog not captured. | Pending | Capture per game build. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Implementation safeguards
+Reference evidence does not mean GameWave implements that feature. Use original designs and validate actual gameplay, controls, accessibility, persistence, performance, security and network behavior.

@@ -1,28 +1,24 @@
-# Research notes — The legend of zelda tears of the kingdom
+# Research notes — The Legend of Zelda: Tears of the Kingdom
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+Status: RESEARCHED_PARTIAL  
+Checked: 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official source register
+| Source | URL | Evidence scope |
+| --- | --- | --- |
+| Nintendo — Tears of the Kingdom official product page | https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-switch/ | Official game page and four new Link abilities |
+| Nintendo — Get to know Link's four new abilities | https://www.nintendo.com/us/whatsnew/get-to-know-links-four-new-abilities-in-the-legend-of-zelda-tears-of-the-kingdom/ | Official explanation/examples for Fuse, Ascend, Recall and Ultrahand |
+| Nintendo — Tears of the Kingdom official guide/news | https://www.nintendo.com/us/whatsnew/ | Official tips and product updates |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified claims
+- Open world / vertical exploration [Verified]: Hyrule exploration includes surface, sky and underground regions. Source: Nintendo product page.
+- Ultrahand [Verified]: Pick up, move, rotate and attach objects to build bridges/vehicles/devices. Source: Nintendo product page.
+- Fuse [Verified]: Attach materials to weapons, shields or arrows to modify durability, damage or effects. Source: Nintendo product page.
+- Ascend [Verified]: Move through eligible solid ceilings to create vertical shortcuts. Source: Nintendo product page.
+- Recall [Verified]: Reverse the movement of objects, including projectiles and vehicles. Source: Nintendo product page.
+- Controls / full quest index [Not yet researched]: Full mapping, shrine/quest and construction catalog not captured. Source: Pending.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open items
+Nintendo's official product page and tips articles verify the four abilities and broad world loop. Full shrine, cave, quest, boss, armor, recipe and Zonai-device catalogs, default control mapping and platform/accessibility details remain open.
+
+Continue with exact edition/platform/build verification, complete menu/settings and control capture, full map/mission/quest/creature/item indexes, update history, accessibility, performance and rights review.

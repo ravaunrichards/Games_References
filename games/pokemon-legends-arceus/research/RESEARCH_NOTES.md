@@ -1,28 +1,26 @@
-# Research notes — Pokemon legends arceus
+# Research notes — Pokémon Legends: Arceus
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+Status: RESEARCHED_PARTIAL  
+Checked: 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official source register
+| Source | URL | Evidence scope |
+| --- | --- | --- |
+| Pokémon Legends: Arceus official gameplay page | https://legends.arceus.pokemon.com/en-us/gameplay/ | Catching, behavior research, Pokédex tasks, camps, crafting and ride Pokémon |
+| Nintendo official product listing | https://www.nintendo.com/us/store/products/pokemon-legends-arceus-switch/ | Action/RPG structure, Hisui region, survey missions, Jubilife Village and Pokédex objective |
+| Pokémon Company press site — launch announcement | https://press.pokemon.com/en-CA/POKEMON-LEGENDS-ARCEUS-NOW-AVAILABLE | Galaxy Expedition Team, Jubilife Village, survey loop and base camps |
+| Play Nintendo — gameplay tips | https://play.nintendo.com/news-tips/tips-tricks/pok%C3%A9mon-legends-arceus-gameplay-tips/ | Pokédex research tasks and exploration preparation |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified claims
+- Survey mission structure [Verified]: Assignments begin in Jubilife Village and excursions depart to survey regions before returning to prepare again. Source: Pokémon Company press release.
+- Real-time catching [Verified]: Observe behavior, sneak and throw a Poké Ball; battle can weaken targets. Source: Official gameplay page.
+- Pokédex research tasks [Verified]: Catching once is insufficient; complete research tasks to increase entries and team rank. Source: Official gameplay page / Play Nintendo.
+- Base camps / crafting [Verified]: Camps provide rest/healing and workbenches for crafting. Source: Official gameplay page.
+- Ride Pokémon [Verified]: Special Pokémon provide land, water and air travel. Source: Official gameplay page.
+- Agile/Strong styles [Verified]: Play Nintendo describes Agile and Strong style battle actions. Source: Play Nintendo tips.
+- Controls / full Pokédex [Not yet researched]: Full control mappings and all Pokémon/research task catalogue not captured. Source: Pending.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open items
+Official gameplay and product pages support the survey/catch/craft/traversal loop. A complete region/mission/Pokémon/research-task list, Noble encounter sequence, control map and settings catalogue remain open.
+
+Continue with exact edition/platform/build verification, complete menu/settings and control capture, full map/mission/quest/creature/item indexes, update history, accessibility, performance and rights review.

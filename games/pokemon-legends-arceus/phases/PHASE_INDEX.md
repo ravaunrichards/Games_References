@@ -1,21 +1,16 @@
-# Phase and content index — Pokemon legends arceus
+# Phase and progression index — Pokémon Legends: Arceus
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: PARTIAL. High-level phases only.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase | Description | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Jubilife Village preparation | Accept assignment/request and prepare supplies | Pokémon Company press release | Verified |
+| 02 | Base camp setup | Depart from camp, rest and craft as needed | Official gameplay page | Verified |
+| 03 | Survey / observe | Observe behavior and locate wild Pokémon | Official gameplay page | Verified |
+| 04 | Sneak / catch | Approach quietly and aim/throw Poké Ball | Official gameplay page | Verified |
+| 05 | Battle / capture | Throw ally Pokémon near target and use battle to weaken it | Nintendo product page / gameplay page | Verified |
+| 06 | Research / rank | Complete research tasks and increase team rank to unlock areas | Official gameplay page | Verified |
+| 07 | Ride / explore | Use ride Pokémon across land, water and sky | Official gameplay page | Verified |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion checklist
+Index all missions, chapters, regions, quests, stages, dungeons, bosses, events, creatures, weapons, items, build systems and endings applicable to the title. Record source, platform, edition, build and review date. Do not mark complete based on this summary.
