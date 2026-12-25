@@ -1,27 +1,24 @@
 # Rights review — Street Fighter 6
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+**Decision:** EXTERNAL_REFERENCE_ONLY; commercial reuse not approved.  
+**Review date:** 2026-12-25
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Sources reviewed
+- Capcom — Street Fighter 6 official web manual: https://game.capcom.com/manual/SF6/en/ps4/page/1/2
+- Capcom Support — Street Fighter 6 control types: https://www.capcom-support.com/hc/en-us/articles/7122030981660-What-are-the-control-types-in-Street-Fighter-6
+- Capcom News — Street Fighter 6 Showcase recap: https://news.capcomusa.com/2023/04/20/street-fighter-6-showcase-recap/
+- Capcom — Street Fighter 6 web manual: https://game.capcom.com/manual/SF6/en/ps5/top
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Rights assessment
+Capcom and other rights holders control Street Fighter characters, move names/animations, story, stages, UI, models, sound, music, voice and code. Official pages/manuals are research references only; no publisher media was downloaded. GameWave must use original fighters, moves, arenas, sounds and code or secure commercial licences. Battle Hub social/community features are not part of GameWave requirements.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Clearance checklist
+- [ ] Exact creator and rights holder identified for each proposed file.
+- [ ] Asset-specific licence/version or written permission saved.
+- [ ] Commercial use, modification, public display, distribution and sublicensing verified.
+- [ ] Third-party fighter likenesses, guest characters, brands, music and voice separately cleared.
+- [ ] Attribution and restrictions recorded.
+- [ ] Original filename, source, acquisition date, SHA-256 and repository path recorded for every approved local file.
+- [ ] Independent rights review completed before GameWave integration.
+
+No publisher-owned game assets or media were acquired in this batch.

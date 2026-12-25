@@ -1,21 +1,15 @@
-# Phase and content index — Rainbow six siege
+# Phase and mode index — Tom Clancy's Rainbow Six Siege
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** PARTIAL. These are high-level mode/flow descriptions, not a full character/move index.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase / mode | Description | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Mode / team selection | Choose playlist and attacking or defending team | Ubisoft Discover Siege | 5v5 structure verified |
+| 02 | Operator selection | Select specialized Operator and loadout | Ubisoft Discover Siege | Verified |
+| 03 | Preparation phase | Set defenses or gather information | Ubisoft/official gameplay description | Core phase; detailed phase timer/rules pending |
+| 04 | Breach / objective engagement | Attackers breach while defenders hold and deny entry | Ubisoft / PlayStation | Verified |
+| 05 | Destructible tactical combat | Use walls, floors and ceilings as tactical tools | Ubisoft / PlayStation | Verified |
+| 06 | Round result / progression | Resolve round and progress through playlist match | Official mode pages | High-level; current ranked scoring pending |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirements
+Index all story chapters, arcade ladders, modes, ranked tiers, characters, Kameo/assist characters, command moves, combos, abilities, stages, rewards, DLC, patch changes and endings. Record edition, platform, version, source URL and review date. Keep paid DLC and free updates separate.

@@ -4,30 +4,34 @@ Last updated: 2026-12-25
 
 ## Catalogue status
 - Total entries: **487**
-- `RESEARCHED_PARTIAL`: **50**
+- `RESEARCHED_PARTIAL`: **54**
 - `SOURCES_FOUND`: **6**
-- `UNRESEARCHED`: **431**
-- Fully verified/complete: **0**
+- `UNRESEARCHED`: **427**
+- `RESEARCHED_VERIFIED` / `RESEARCHED_COMPLETE`: **0**
 
-These are documentation research states, not playable GameWave implementations.
+These are documentation research states only, not counts of built or playable GameWave games.
 
-## Newly researched in batch 12
-- Among Us — 4–15 player hidden-role loop, tasks, sabotage, Admin/Security information, emergency meetings and voting.
-- Brawl Stars — current 100+ Brawler / 15+ mode claims, official mode rules, event-slot rotation.
-- Clash of Clans — village building, army attacks, clan structure and current six-Hero/Hero Hall reference.
-- Diablo IV — Sanctuary, Skill Trees, Seasonal/Eternal Realms, Vessel of Hatred and Lord of Hatred expansion scope.
+## Newly researched in batch 13
+- Rainbow Six Siege — official 5v5 attack/defence structure, Operators, gadgets, destructible environments, free-access Quick Match/Unranked and Ranked eligibility.
+- Mortal Kombat 1 — reimagined timeline, Kameo assists, Invasions, Khaos Reigns story/roster and Animalities free update.
+- Tekken 8 — Heat System, Rage Arts, destructible stages, Mishima/Kazama story, Unreal Engine 5 and Arcade Quest.
+- Street Fighter 6 — three principal modes, Drive System, World Tour, Battle Hub, Fighting Ground and official Classic/Modern/Dynamic input restrictions.
 
-## Source-only entries
-Six titles remain at SOURCES_FOUND awaiting stronger primary verification, including four legacy Need for Speed entries.
+## Source-only titles requiring primary/manual verification
+- Need for Speed: Underground (2003)
+- Need for Speed: Underground 2 (2004)
+- Need for Speed: Most Wanted (2005)
+- Need for Speed: Carbon (2006)
+- Two further source-only entries retained in the catalogue
 
-## Rights and media
-Official publisher pages and support articles are external references, not reuse licences. No publisher screenshots, maps, art, audio, models, textures, game files or code were copied. GameWave requires original content or explicit commercial licences. Social, clan, community and party systems in reference titles are not GameWave social-network requirements.
+## Rights and media status
+Official product pages, help content and manuals are linked externally for factual research only. No copyrighted publisher screenshots, maps, characters, logos, models, textures, audio, UI, game packages or code were copied. Public access does not grant commercial reuse rights. GameWave must use original content or explicitly licensed assets. Social/community features in reference titles remain excluded from GameWave requirements.
 
 ## Remaining work
-- 431 titles remain unresearched.
-- 6 have source leads but still need stronger primary verification.
-- 50 have partial source-backed research; none are fully verified or complete.
-- Complete edition/platform controls, menus/settings, maps/missions/phases, rosters, current patches, media provenance and rights clearance remain open.
-- The GameWave app and playable game implementations have not been modified by these reference-repository commits.
+- 427 titles remain unresearched.
+- 6 have source leads requiring stronger primary verification.
+- 54 have partial source-backed research; none are fully verified or complete.
+- Full edition/platform scope, controls, menus/settings, rosters, move lists, phases/maps, patch histories, media provenance and rights clearance remain open.
+- These repository changes do not modify the GameWave application and do not deliver playable games.
 
-Complete status requires full agreed edition/platform scope, all modes and gameplay phases, controls, rosters/assets, provenance/licensing/attribution/restrictions/checksums and independent review. Unknowns remain explicit.
+A title is complete only after all agreed editions/platforms/builds, modes, story/level phases, character/asset catalogs, controls, settings, platform differences, sources, rights, attribution, provenance and checksums are covered and reviewed. Unknowns remain explicit.

@@ -1,27 +1,23 @@
-# Rights review — Rainbow Six Siege
+# Rights review — Tom Clancy's Rainbow Six Siege
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+**Decision:** EXTERNAL_REFERENCE_ONLY; commercial reuse not approved.  
+**Review date:** 2026-12-25
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Sources reviewed
+- Ubisoft — Discover Siege: https://www.ubisoft.com/en-gb/game/rainbow-six/siege/game-info/discover
+- PlayStation — Rainbow Six Siege: https://www.playstation.com/en-us/games/tom-clancys-rainbow-six-siege/
+- Ubisoft — official news/roadmap: https://www.ubisoft.com/en-gb/game/rainbow-six/siege/news-updates
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Rights assessment
+Ubisoft and relevant third parties control the Rainbow Six name, Operators, maps, gadgets, weapons, logos, UI, models, art, animation, sound, music and code. Official product pages are factual research links only. No copyrighted game media or assets were downloaded. GameWave must use original tactical operators, maps, gadgets, weapon designs, audio and code or obtain commercial rights.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Clearance checklist
+- [ ] Exact creator and rights holder identified for each proposed file.
+- [ ] Asset-specific licence/version or written permission saved.
+- [ ] Commercial use, modification, public display, distribution and sublicensing verified.
+- [ ] Third-party fighter likenesses, guest characters, brands, music and voice separately cleared.
+- [ ] Attribution and restrictions recorded.
+- [ ] Original filename, source, acquisition date, SHA-256 and repository path recorded for every approved local file.
+- [ ] Independent rights review completed before GameWave integration.
+
+No publisher-owned game assets or media were acquired in this batch.

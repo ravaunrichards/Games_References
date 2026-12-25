@@ -1,21 +1,16 @@
-# Phase and content index — Tekken 8
+# Phase and mode index — Tekken 8
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** PARTIAL. These are high-level mode/flow descriptions, not a full character/move index.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase / mode | Description | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Story / rivalry setup | Jin and Kazuya continue the Mishima bloodline conflict | Bandai Namco official site | Verified |
+| 02 | Fighter and mode selection | Choose roster character and game mode | Bandai Namco official site | Verified broad flow |
+| 03 | Standard combat | Fight using movement, attacks, defence and combos | Bandai Namco feature page | Core loop |
+| 04 | Heat activation | Trigger Heat and use character-specific offensive mechanics | Bandai Namco official site | Verified |
+| 05 | Rage / comeback | Use Rage Arts as health conditions permit | Bandai Namco official site | Verified |
+| 06 | Arcade Quest progression | Create avatar, battle rivals across arcades and unlock customization | Bandai Namco feature page | Verified |
+| 07 | DLC/roster updates | Track seasonal and paid character releases | Official Bandai Namco news | Current matrix pending |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirements
+Index all story chapters, arcade ladders, modes, ranked tiers, characters, Kameo/assist characters, command moves, combos, abilities, stages, rewards, DLC, patch changes and endings. Record edition, platform, version, source URL and review date. Keep paid DLC and free updates separate.

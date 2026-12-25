@@ -1,21 +1,16 @@
-# Phase and content index — Mortal kombat 1
+# Phase and mode index — Mortal Kombat 1
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** PARTIAL. These are high-level mode/flow descriptions, not a full character/move index.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase / mode | Description | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | New Era / story setup | Establish Liu Kang's reimagined timeline and core cast | WB Games official product page | Verified synopsis |
+| 02 | Fighter / Kameo selection | Choose main fighter and assist character | Official product/feature page | Verified |
+| 03 | Round combat | Use attacks, blocks, throws, specials and combo systems | Official product page | Core fighting loop |
+| 04 | Kameo assist | Call support character to extend pressure or defend | Official feature page | Verified |
+| 05 | Invasions progression | Advance through themed single-player encounters | Official product page | Mode existence verified; full node map pending |
+| 06 | Khaos Reigns expansion | Play additional cinematic story chapters and new fighters | WB Games announcement | Verified expansion scope |
+| 07 | Free content / DLC updates | Track Animalities and paid/guest character releases separately | WB Games announcement | Verified; complete current release matrix pending |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirements
+Index all story chapters, arcade ladders, modes, ranked tiers, characters, Kameo/assist characters, command moves, combos, abilities, stages, rewards, DLC, patch changes and endings. Record edition, platform, version, source URL and review date. Keep paid DLC and free updates separate.

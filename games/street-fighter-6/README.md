@@ -1,77 +1,56 @@
 # Street Fighter 6
 
 - **Reference ID:** `street-fighter-6`
-- **Reference categories:** fighting
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Category:** fighting
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Checked:** 2026-12-25
+- **Media:** external references only
+- **Asset rights:** pending
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+A fighting game organized into three principal modes: World Tour, Battle Hub and Fighting Ground. Capcom's official manual describes World Tour as a single-player avatar story, Battle Hub as an online space for cabinet matches and classic games, and Fighting Ground as the traditional fighting mode. Its Drive System creates multiple offensive and defensive choices around a single gauge. Three control types are documented: Classic, Modern and Dynamic; Dynamic is limited to offline play in certain Fighting Ground modes.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core gameplay flow
+1. Choose Fighting Ground for traditional fighting, World Tour for single-player avatar progression, or Battle Hub for online cabinet experiences.,Select a character and one of the applicable control types: Classic, Modern or Dynamic.,Manage the Drive Gauge to use attacks, parries, counters, rushes or defensive actions.,Play rounds using spacing, movement, normal/special attacks, throws and combos.,In World Tour, develop a custom avatar, meet Masters, learn moves and progress through an RPG-style story.,In Fighting Ground, train, play Arcade/Versus/Ranked/Team/Extreme battles as available; in Battle Hub, challenge players at cabinets.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified systems
+- **Three main modes — Verified:** World Tour, Battle Hub and Fighting Ground are the three official mode pillars. (Source: Capcom official manual). Separate distinct experience modes.
+- **Drive System — Verified:** One Drive Gauge provides multiple combat options and tactical resource decisions. (Source: Capcom/PlayStation feature pages). Build resource management with offense and defence.
+- **Classic Controls — Verified:** Six-button layout and familiar command inputs; usable across all three main modes. (Source: Capcom Support). Offer a precise input mode.
+- **Modern Controls — Verified:** Simplifies special attacks into easier button combinations and can be used in all three main modes. (Source: Capcom Support). Make accessible alternative input profiles.
+- **Dynamic Controls — Verified with restriction:** Simple dynamic actions for casual play; limited to offline play in certain Fighting Ground modes. (Source: Capcom Support (July 20, 2026)). Enforce mode restrictions clearly.
+- **World Tour — Verified:** Single-player story with avatar creator, Masters, missions and move learning. (Source: Capcom official manual / news). Combine action RPG progression and fighting tutorials.
+- **Battle Hub — Verified:** Online cabinet matches, avatar interactions and classic arcade games. (Source: Capcom manual / Showcase recap). Reference only; social features are not a GameWave requirement.
+- **Ranked / Team / Extreme Battle — Verified:** Fighting Ground includes arcade, training, ranked; showcase also names Team Battle and Extreme Battle. (Source: Capcom Showcase recap). Provide clear match variants.
+- **Controls / complete fighter move lists — Partial:** Control types verified; complete character commands, frame data and accessibility not captured. (Source: Capcom manual/support). Capture per character/platform and current patch.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Street%20Fighter%206%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Street%20Fighter%206%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls
+| Platform / control area | Verified controls or options | Evidence / limitation |
+| --- | --- | --- |
+| Classic | Six-button layout and established command inputs; available in all three main modes. | Capcom Support, updated July 20, 2026. |
+| Modern | Special attacks use simplified button combinations; available in World Tour, Battle Hub and Fighting Ground. | Capcom Support. |
+| Dynamic | Simple, context-sensitive actions for casual local play; only offline in certain Fighting Ground modes. | Capcom Support. |
+| PS4/PS5 | Official manual available; full button matrix not transcribed in this batch. | Capture console control diagrams. |
+| PC / Xbox | Full current keyboard/controller layouts not captured. | Capture each platform's input settings. |
+| Drive System actions | Drive gauge supports several mechanics; exact command mapping and frame data vary by character/input type. | Document per fighter and control type. |
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official source register
+- **Capcom — Street Fighter 6 official web manual** — https://game.capcom.com/manual/SF6/en/ps4/page/1/2
+  - Official manual describing World Tour, Battle Hub and Fighting Ground.
+- **Capcom Support — Street Fighter 6 control types** — https://www.capcom-support.com/hc/en-us/articles/7122030981660-What-are-the-control-types-in-Street-Fighter-6
+  - Official support updated July 20, 2026: Classic, Modern and Dynamic controls and Dynamic restrictions.
+- **Capcom News — Street Fighter 6 Showcase recap** — https://news.capcomusa.com/2023/04/20/street-fighter-6-showcase-recap/
+  - Official details on World Tour, Battle Hub, Fighting Ground, ranked, arcade, team and extreme battles.
+- **Capcom — Street Fighter 6 web manual** — https://game.capcom.com/manual/SF6/en/ps5/top
+  - Official PS5 web manual and gameplay/device tips.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation direction
+Use high-level genre mechanics and quality standards for research. Create original GameWave fighters, characters, moves, maps, arenas, environments, UI, models, animation, audio and code. Do not copy protected franchise identities or assets. Social/community/cabinet/chat features observed in reference games are not GameWave requirements; GameWave must not become a social-network product.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media and rights
+This entry links to official external references only. No publisher screenshots, game files, source code, models, textures, audio or character assets were copied or downloaded.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Open scope
+Capcom's official manual and support pages verify modes, control-type restrictions and the broad Drive System. Complete current fighter roster, character move commands, frame data, all ranked rules, regional/platform control differences, accessibility and live DLC availability remain open.
 
-## Required child folders
-```
-street-fighter-6/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial source-backed research, not a complete fighter/command/asset inventory or playable GameWave implementation.

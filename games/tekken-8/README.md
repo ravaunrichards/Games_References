@@ -1,77 +1,51 @@
 # Tekken 8
 
 - **Reference ID:** `tekken-8`
-- **Reference categories:** fighting
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Category:** fighting
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Checked:** 2026-12-25
+- **Media:** external references only
+- **Asset rights:** pending
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+A 3D fighting game continuing the Mishima/Kazama family saga, with Jin Kazama and Kazuya Mishima central to the current story. Bandai Namco describes Unreal Engine 5 visuals, highly detailed character models, destructible stages, the Heat System and returning Rage Arts. Arcade Quest provides a single-player avatar-led progression experience with rivals, tutorials and unlockable customization items. Character roster and DLC contents vary by edition/season.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core gameplay flow
+1. Choose a fighter and a mode such as Story, Arcade Quest, Versus, Training or online play.,Learn the selected fighter's movement, attacks, stance and combo routes.,Use Heat activation/actions to increase offensive pressure and access character-specific enhanced actions.,Manage spacing, defence, punishment, throws and Rage Arts as health conditions change.,Progress through Story or Arcade Quest, or play local/online matches and training drills.,Unlock or equip customization content and track DLC/season roster availability.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified systems
+- **Heat System — Verified:** New mechanic enhances aggression and gives characters special actions based on their features. (Source: Bandai Namco official site). Design a clear resource/pressure window.
+- **Rage Arts — Verified:** Cinematic comeback/super move system returns. (Source: Bandai Namco official site). Make high-impact actions readable and balanced.
+- **Destructible stages — Verified:** Stages include destructible environment elements. (Source: Bandai Namco feature page). Use controlled arena state changes.
+- **Story mode — Verified:** Continues the Mishima/Kazama rivalry, with Jin Kazama and Kazuya Mishima central. (Source: Bandai Namco official site). Create original narrative rivalry.
+- **Arcade Quest — Verified:** Create an avatar, visit arcades, challenge rivals and learn practical skills while progressing. (Source: Bandai Namco feature page). Combine tutorials and progression with original content.
+- **Unreal Engine 5 / visual fidelity — Verified:** Official site identifies Unreal Engine 5 and high-fidelity character models/animation. (Source: Bandai Namco official site). Reference target quality; build original high-quality assets.
+- **Current roster / DLC / frame data — Partial:** Official launch page lists 32 launch fighters; later DLC/patch matrix not captured. (Source: Bandai Namco news). Maintain a versioned roster.
+- **Controls / move lists — Not yet researched:** Complete fighter command lists, default control and accessibility settings not captured. (Source: Pending). Capture by fighter/platform/build.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Tekken%208%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Tekken%208%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls
+| Platform / control area | Verified controls or options | Evidence / limitation |
+| --- | --- | --- |
+| PlayStation 5 | Full control mapping not captured. | Capture in-game controller settings and per-fighter command list. |
+| Xbox Series X|S | Full mapping not captured. | Capture current Xbox settings. |
+| PC keyboard/controller | Complete keyboard/controller bindings not captured. | Capture PC input options and remapping. |
+| Heat / Rage Arts | Mechanic existence verified; exact trigger inputs and character differences not transcribed. | Capture command list and frame data by fighter/patch. |
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official source register
+- **Bandai Namco — Tekken 8 official site** — https://tekken.com/
+  - Official platform support, Heat System, Rage Arts, story and edition features.
+- **Bandai Namco — Tekken 8 feature page (Asia/SEA)** — https://www.bandainamcoent.asia/sea-en/games/tekken-8
+  - Official feature detail: 32 launch fighters, destructible stages, Heat and Arcade Quest.
+- **Bandai Namco — Tekken 8 news** — https://www.bandainamcoent.asia/sea-en/news
+  - Official patches, DLC characters and updates; current roster must be date-stamped.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation direction
+Use high-level genre mechanics and quality standards for research. Create original GameWave fighters, characters, moves, maps, arenas, environments, UI, models, animation, audio and code. Do not copy protected franchise identities or assets. Social/community/cabinet/chat features observed in reference games are not GameWave requirements; GameWave must not become a social-network product.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media and rights
+This entry links to official external references only. No publisher screenshots, game files, source code, models, textures, audio or character assets were copied or downloaded.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Open scope
+Official pages confirm core mechanics, visual target, story and Arcade Quest. Full current roster and DLC chronology, fighter move lists, frame data, control mapping, training features, online rank rules, accessibility and exact platform performance remain open.
 
-## Required child folders
-```
-tekken-8/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial source-backed research, not a complete fighter/command/asset inventory or playable GameWave implementation.

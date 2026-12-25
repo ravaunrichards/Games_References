@@ -1,22 +1,17 @@
-# Feature matrix — Rainbow Six Siege
+# Feature matrix — Tom Clancy's Rainbow Six Siege
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+**Status:** PARTIAL.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Status | Verified details | Evidence | GameWave implementation note |
+| --- | --- | --- | --- | --- |
+| 5v5 attack/defence | Verified | Tactical team format with close-quarters engagements. | Ubisoft Discover Siege / PlayStation | Make team roles and objective state authoritative. |
+| Operators | Verified | Specialized Operators have unique abilities and customizable loadouts. | Ubisoft Discover Siege | Build original characters and utility with counterplay. |
+| Destructible environments | Verified | Walls, floors and ceilings can be breached and used tactically. | Ubisoft/PlayStation | Use structural materials, damage states and server-authoritative destruction. |
+| Quick Match / Unranked | Verified | Ubisoft lists permanent free access to Quick Match and Unranked with selected Operators. | Ubisoft Discover Siege | Keep playlist access and monetization transparent. |
+| Ranked progression | Verified with eligibility context | Ubisoft says premium access unlocks Ranked as players progress to level 50. | Ubisoft Discover Siege | Do not fabricate rank access or player ratings. |
+| Seasonal content | Verified | Seasons add Operators, maps, balancing and player-comfort features. | Ubisoft Discover Siege | Version roster and map rotations by season/patch. |
+| Current Operators/maps/rules | Partial | Complete current roster, map pool and all playlist rule sets not captured. | Pending current roadmap/patch review | Do not hardcode stale live-service rotations. |
+| Controls/accessibility | Not yet researched | No complete platform control table was captured in this batch. | Pending | Capture by platform and input device. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Safeguards
+A reference feature is not a claim it has been built in GameWave. All gameplay mechanics must be original and validated in a real build with fairness, frame consistency, responsive input, accessibility, persistence and multiplayer testing.
