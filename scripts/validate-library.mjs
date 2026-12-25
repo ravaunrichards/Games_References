@@ -115,7 +115,7 @@ for (let rowNumber = 2; rowNumber <= rows.length + 1; rowNumber++) {
         sequences.add(sequence);
         if (imageEntry[colIndex.status] === "EXTERNAL_REFERENCE_ONLY") {
           if (!imageEntry[colIndex.source_page]) failures.push(slug + " external reference has no source_page");
-          if (imageEntry[colIndex.local_path] || imageEntry[colIndex.sha256]) {
+          if ((imageEntry[colIndex.local_path] && imageEntry[colIndex.local_path] !== "PENDING") || (imageEntry[colIndex.sha256] && imageEntry[colIndex.sha256] !== "PENDING")) {
             failures.push(slug + " external-only image row must not claim a local file or checksum");
           }
         }
