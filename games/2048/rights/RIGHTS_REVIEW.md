@@ -1,27 +1,11 @@
 # Rights review — 2048
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+**Decision: EXTERNAL_REFERENCE_ONLY / PENDING.**
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+The creator's classic page and source repository identify the game and its rules. That does not itself authorize use of the 2048 name, logo, tile artwork, exact UI, screenshots, or code in a commercial GameWave release.
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
-
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+- No proprietary image, audio, source code or binary has been copied into this repository.
+- The original source repository's current licence must be inspected at the exact commit and applicable files before any code reuse; no licence is assumed here.
+- GameWave should use an original title, visual system, tile design, layout and independently written merge logic.
+- Local asset approval requires explicit licence/permission, commercial-use and modification terms, attribution, source URL and SHA-256.
+- Trademark and title-use review remains open.

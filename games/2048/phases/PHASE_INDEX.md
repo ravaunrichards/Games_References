@@ -1,21 +1,14 @@
-# Phase and content index — 2048
+# Phase index — 2048
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+| Phase/state | What to capture | Evidence status |
+|---|---|---|
+| Initial board | Title, empty 4×4 grid, first tile | Official classic page |
+| Opening moves | Arrow/swipe input, tile movement, spawn | Core rule verified; exact spawn detail open |
+| First merges | Equal tile collision and value sum | Official rule verified |
+| Mid-game | Board density, chain merges, score growth | Gameplay state; detailed capture pending |
+| Target tile | 2048 tile and win feedback | Goal verified; exact animation pending |
+| Post-target | Keep-going state and continued play | Control/state visible on classic page |
+| Game over | No legal moves, final score, restart | State definition requires direct build capture |
+| Restart | New Game reset and best-score persistence | Button visible; persistence behavior pending |
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
-
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+This is a state coverage index, not a claim that every screenshot or interaction has been captured.

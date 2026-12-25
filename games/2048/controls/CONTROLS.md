@@ -1,24 +1,15 @@
-# Controls and configurations — 2048
+# Controls — 2048
 
-**Research status:** UNRESEARCHED
+**Verified scope:** classic browser game.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Action | Desktop | Touch |
+|---|---|---|
+| Move tiles | Arrow keys: up/down/left/right | Swipe in the desired direction |
+| Start/restart | Use the visible New Game control | Tap the visible New Game control |
+| Continue after target | Use the visible Keep going control when shown | Tap Keep going when shown |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
+## Rules affecting controls
+A directional move slides all tiles in that direction. Equal-valued tiles merge when they meet. A no-op move should not be counted as a board-changing turn. Exact key-repeat, swipe-distance threshold, diagonal gesture handling and focus behavior need direct build verification.
 
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Settings and accessibility
+No complete settings menu has been verified in the cited classic page. Do not claim remapping, sound, reduced motion, contrast themes, or accessibility settings without further evidence. Record unsupported vs not-investigated separately.

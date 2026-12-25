@@ -1,21 +1,20 @@
-# Phase and content index — 7 days to die
+# Phase index — 7 Days to Die
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+| Phase | Gameplay and capture scope | Evidence |
+|---|---|---|
+| Start / world setup | Main menu, world type, seed, difficulty, rules | Official feature page; exact fields open |
+| First survival | Spawn, tutorial, scavenging, shelter | Core genre loop |
+| Resource gathering | Harvesting, mining, hunting, farming | Official store feature listing |
+| Crafting and repair | Recipe discovery, schematics, workstations, durability | Official store feature listing |
+| Combat | Melee/ranged combat, zombie archetypes, status effects | Official store feature listing |
+| Exploration | Biomes, towns, POIs, caves, loot | Official store feature listing |
+| Progression | Attributes, perks, skill books, gear quality | Official store feature listing |
+| Base construction | Building blocks, support, traps, electricity, turrets | Official store feature listing |
+| Trader quests | NPC interaction, job types, reward loop | Official store feature listing |
+| Vehicles | Parts, recipes, vehicle classes, travel | Official store feature listing |
+| Horde defense | Defensive preparation and survival event | Exact current schedule pending |
+| Multiplayer | Co-op settlement and PvP base raids | Official store feature listing |
+| Late game | High-tier loot, advanced builds, long-term survival | Detailed phase evidence pending |
+| World/server management | Save, server rules, admin tools | Not yet verified |
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
-
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+This is a research index; it does not claim every quest, biome, POI, enemy, vehicle part or level has been catalogued.

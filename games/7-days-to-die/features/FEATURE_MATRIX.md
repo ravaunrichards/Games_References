@@ -1,22 +1,18 @@
-# Feature matrix — 7 Days To Die
+# Feature matrix — 7 Days to Die
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+| System | Verified reference feature | GameWave design takeaway |
+|---|---|---|
+| Genre loop | FPS + survival horror + tower defense + RPG | Interlock exploration, survival, construction and combat |
+| World | Multiple biomes; campaign and generated worlds | Distinct readable biomes and repeatable world seeds |
+| Resource loop | Scavenge, mine, farm, hunt | Clear resource provenance and balanced scarcity |
+| Crafting | Hundreds of recipes/schematics claimed by listing | Recipe discovery, dependency graph and repair economy |
+| Building | Destructible/buildable world; traps and power systems | Structural rules, placement feedback and defensive planning |
+| Progression | Attributes, perks, skill books | Build variety without hidden/unfair stat gates |
+| Enemies | Multiple zombie archetypes and escalating threats | Distinct enemy behavior, telegraphs and difficulty tuning |
+| Loot | Quality tiers and item mods | Readable rarity, stats and upgrade trade-offs |
+| Quests | Trader NPCs and jobs | Repeatable objectives tied to world locations |
+| Vehicles | Multiple craftable vehicle classes | Modular vehicle assembly and resource cost |
+| Multiplayer | Co-op building and PvP raiding | Server authority, permissions, anti-griefing and sync testing |
+| Structural simulation | Collapse from damage/poor support | Predictable support rules and clear structural feedback |
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+Counts and feature availability are edition/build dependent. See the source notes before using exact figures.

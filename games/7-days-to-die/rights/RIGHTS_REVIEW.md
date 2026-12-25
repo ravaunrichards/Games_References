@@ -1,27 +1,10 @@
-# Rights review — 7 Days To Die
+# Rights review — 7 Days to Die
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+**Decision: EXTERNAL_REFERENCE_ONLY / PENDING.**
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
-
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
-
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+- Steam and PlayStation product pages are official product information sources, not blanket licences to reuse screenshots, models, zombie designs, UI, audio or logos.
+- No game files, screenshots, models, textures, audio or code were copied.
+- No extraction from PC/console installs, application packages or protected services is authorized.
+- GameWave should create original survival systems, enemy designs, environments, UI, audio and models.
+- Any local asset requires exact commercial-use, modification, redistribution, attribution and storage rights; attach the licence/permission and SHA-256.
+- Modding permissions and third-party mod asset licences must be evaluated individually; mod availability does not mean commercial reuse is permitted.

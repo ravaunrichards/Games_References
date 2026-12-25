@@ -4,25 +4,24 @@ Last updated: 2026-12-25
 
 ## Catalogue status
 - Total titles: **487**
-- `RESEARCHED_PARTIAL`: **58**
+- `RESEARCHED_PARTIAL`: **61**
 - `SOURCES_FOUND`: **6**
-- `UNRESEARCHED`: **423**
+- `UNRESEARCHED`: **420**
 - Fully verified / complete: **0**
 
-## Newly researched in batch 14
-- Forza Horizon 5 — open-world Mexico, vehicle collection/customization, campaign, dynamic weather, playlists, EventLab and accessibility.
-- Gran Turismo 7 — GT Simulation, Quick Race, Driving School, Circuit Experience, Music Rally, Sport Mode, car collection/tuning and dynamic weather.
-- Assetto Corsa — vehicle simulation, tyre heat/wear, aerodynamics, hybrid systems, licensed cars, tracks, sound and customization.
-- BeamNG.drive — node-beam soft-body physics, deformation, vehicle customization, environments, World Editor and scenarios.
+## Newly researched in batch 15
+- **2048** — creator-identified classic game page and original source repository; 4×4 numbered-tile merge loop, arrow-key and swipe input, target and continue state.
+- **7 Days to Die** — official Steam and PlayStation product pages; survival/crafting/building/progression/loot/quests/vehicles/multiplayer feature families and edition boundaries.
+- **8 Ball Pool** — official Miniclip support articles; aiming, power, spin and conditional cue-ball placement on mobile and web.
 
 ## Remaining work
-- 423 titles have no title-specific research yet.
-- 6 titles have source leads awaiting stronger primary verification.
-- 58 titles have partial source-backed research; none is fully verified or complete.
-- Full edition/platform coverage, exact control/settings menus, vehicle/character rosters, maps/missions, patch histories, image/media provenance, commercial rights and independent review remain outstanding.
-- The repository is a research/reference archive; these records do not create playable GameWave titles or modify/deploy the GameWave application.
+- 420 titles remain without title-specific research.
+- 6 titles still have source leads awaiting stronger primary verification.
+- 61 titles have partial source-backed research; none is fully verified or complete.
+- Each partial record still requires full platform/build scope, settings and accessibility, controls, complete phase/mode/item catalogues, media provenance and rights review.
+- The reference archive does not itself create playable GameWave titles or modify/deploy the GameWave application.
 
 ## Media and rights policy
-Official publisher pages are external factual references, not asset licences. No proprietary screenshots, maps, cars, models, sounds, music, game packages or code were copied. Only assets with documented commercial rights may be acquired and integrated. GameWave must use original content or explicit licences. GameWave must not add social-network functionality.
+Official product/support pages are factual references, not blanket asset licences. No proprietary screenshots, maps, models, sounds, music, game packages or code were copied in this batch. Any local media requires explicit commercial-use rights, modification/redistribution permission, attribution and SHA-256 provenance. GameWave content should be original or expressly licensed.
 
-A title is complete only when its full agreed edition/platform/build scope, modes and phases, controls/settings, roster/assets, sources, rights, attribution, provenance and checksums are recorded and independently checked. Unknowns remain explicit.
+A title is complete only when its agreed edition/platform/build scope, gameplay phases, controls/settings, roster/assets, primary sources, rights, attribution, provenance and independent review are all recorded. Unknowns remain explicit.

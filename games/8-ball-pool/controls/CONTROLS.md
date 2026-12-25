@@ -1,24 +1,24 @@
-# Controls and configurations — 8 Ball Pool
+# Controls — 8 Ball Pool
 
-**Research status:** UNRESEARCHED
+**Verified source:** Miniclip official support articles listed in research notes.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Action | Mobile | Web |
+|---|---|---|
+| Aim | Tap/drag cue; optional Aiming Wheel | Click/drag cue |
+| Set shot power | Drag Power Bar downward | Hold left mouse and pull backward |
+| Shoot | Release power control | Release mouse button |
+| Place cue ball when permitted | Tap/drag cue ball | Hold left mouse and drag cue ball |
+| Select spin | Tap cue-ball control and choose contact point | Official web-specific exact gesture not fully documented in cited article |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
+## Spin behavior
+- Right spin: lateral movement toward the cue ball's right-hand side.
+- Left spin: lateral movement toward the cue ball's left-hand side.
+- Backspin: cue ball moves backward after contact.
+- Topspin: cue ball continues forward after contact.
+- Shot force and cue statistics affect spin response.
 
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
+## Rules/conditions
+Cue-ball placement is restricted to the break line for the first break and is available across the table after an opponent foul, as described in Miniclip's support article. Do not treat all turns as allowing ball-in-hand.
 
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Unverified controls and settings
+Keyboard shortcuts, gamepad support, remapping, aim sensitivity, power settings, vibration, accessibility, graphics/audio controls and exact web spin gesture need direct source verification. No undocumented key bindings should be invented.

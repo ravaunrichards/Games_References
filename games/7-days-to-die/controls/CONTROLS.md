@@ -1,24 +1,16 @@
-# Controls and configurations — 7 Days to Die
+# Controls — 7 Days to Die
 
-**Research status:** UNRESEARCHED
+**Status:** platform-specific defaults not yet verified. Do not infer key bindings from generic FPS conventions.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform/edition | Input | Verified defaults | Status |
+|---|---|---|---|
+| PC | Keyboard/mouse | Not recorded | PENDING |
+| PC | Gamepad | Not recorded | PENDING |
+| PlayStation console edition | DualSense/controller | Not recorded | PENDING |
+| Xbox console edition | Xbox controller | Not recorded | PENDING |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
+## Required control capture
+Movement/sprint/crouch/jump; look/aim/fire/reload; interact/use; inventory/hotbar; crafting; building/placement/rotation; map/quests; vehicle entry/exit and driving; chat/voice; pause/menu; controller vibration and remapping.
 
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Settings checklist
+World difficulty, zombie speed/behavior, day length, day/night cycle, blood-moon frequency and enemy count, loot abundance/respawn, XP multiplier, block damage, player damage, friendly fire, death penalty, drop-on-death, world generation, multiplayer privacy, server permissions, FOV, sensitivity, graphics, audio, subtitles, language and accessibility. Verify names and ranges against each edition/build; mark unavailable options explicitly.

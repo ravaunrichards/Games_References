@@ -1,27 +1,10 @@
 # Rights review — 8 Ball Pool
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+**Decision: EXTERNAL_REFERENCE_ONLY / PENDING.**
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
-
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
-
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+- Miniclip support pages are used as factual references for control concepts.
+- Support illustrations, game screenshots, logos, cue designs, tables, UI, sounds and branded content remain copyrighted unless licensed.
+- No proprietary assets or game binaries were copied.
+- GameWave should use original table art, ball/cue models, interface, animations, sounds and branding.
+- Any local media requires written permission or a licence expressly allowing the intended commercial use, modifications and redistribution, plus attribution and SHA-256.
+- Do not replicate Miniclip's branding, currency/economy presentation or trademarked identity.

@@ -1,21 +1,17 @@
-# Phase and content index — 8 ball pool
+# Phase index — 8 Ball Pool
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+| Phase | Capture and mechanics | Evidence |
+|---|---|---|
+| App/web entry | Launch, account and session flow | Not covered in cited control articles |
+| Lobby | Mode, room, opponent and currency UI | Pending official source |
+| Table entry | Table layout, ball placement and break turn | Cue-ball placement article |
+| Aim | Cue alignment and aiming wheel | Official Miniclip controls article |
+| Power | Power bar and force selection | Official Miniclip controls article |
+| Shot | Release, ball movement, collision and pocket outcome | Shot control described; physics detail pending |
+| Spin | Cue-ball contact point, topspin/backspin/side spin | Official Miniclip controls article |
+| Foul | Foul resolution and cue-ball placement | Official Miniclip placement article |
+| Match result | Win/loss, reward and rematch | Pending official source |
+| Equipment | Cue stats, cue selection and upgrades | Cue stats referenced; catalogue pending |
+| Competitive modes | Tournaments, leagues, events and matchmaking | Pending official source |
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
-
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+Do not mark the phase list complete until mode/rule variants and all applicable result flows are separately sourced.

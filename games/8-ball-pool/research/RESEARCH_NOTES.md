@@ -1,28 +1,36 @@
-# Research notes — 8 ball pool
+# Research notes — 8 Ball Pool
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Identity and source scope
+8 Ball Pool is a Miniclip pool game. This batch uses Miniclip's official support material for input behavior and cue-ball placement. The controls article was updated December 16, 2026. Sources:
+- https://support.miniclip.com/hc/en-us/articles/35451942766865-Basic-Controls-Improving-your-skills-8-Ball-Pool
+- https://support.miniclip.com/hc/en-us/articles/203747476-How-to-Move-the-Cue-Ball-8-Ball-Pool
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified control and shot mechanics
+- Aim by moving the cue in the desired direction.
+- Mobile: tap and drag the cue, or use the Aiming Wheel for more precise aiming.
+- Web: click and drag the cue to adjust the shot trajectory.
+- Mobile power: drag the Power Bar downward; longer pull increases shot strength.
+- Web power: hold the left mouse button, move the mouse backward to set power, then release to shoot.
+- Cue-ball placement is allowed on the break line for the player breaking first, and anywhere on the table after an opponent foul such as potting the cue ball.
+- Mobile cue-ball placement: tap and drag the cue ball to the target position. Web: hold the left mouse button and drag it.
+- Spin is selected by tapping the cue-ball control. Right/left spin changes lateral deflection; backspin and topspin alter post-contact movement. Cue stats and shot force affect spin behavior.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Rules and modes requiring separate verification
+The official help articles in this batch do not provide a complete 8-ball ruleset. Do not infer league/tournament rules, solids/stripes assignment, break legality, called-shot rules, foul list, win/loss conditions, match formats, matchmaking, ranking, cue stats, currencies, progression, or current event rotations. Obtain separate official rule/support articles for each.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Phase index
+1. App/web launch and account/session entry.
+2. Home/lobby and mode selection.
+3. Table/match entry and opponent presentation.
+4. Break setup and opening break.
+5. Aiming and trajectory preview.
+6. Power selection and shot release.
+7. Ball collision, pocketing and turn resolution.
+8. Foul handling and cue-ball placement.
+9. Spin application and cue-ball path.
+10. Match completion, result and reward screens.
+11. Cue/equipment selection and upgrades.
+12. Tournaments, events, matchmaking and progression (full details pending).
+
+## Open research
+Complete official rule set and all variants; exact current modes; tournament progression; ranking/league logic; cue statistics and economy; table/room visual inventory; full mobile/web feature parity; accessibility; account/security and anti-cheat systems; current store platform availability.

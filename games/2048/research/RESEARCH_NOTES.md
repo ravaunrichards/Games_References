@@ -1,28 +1,32 @@
 # Research notes — 2048
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Identity and scope
+The reference is the original browser puzzle created by Gabriele Cirulli in 2014, not every later mobile clone or derivative. The creator's classic page identifies the game and explains the core rule. Source: https://2048.erkhov.com/ and https://classic.play2048.co/. The original source repository is https://github.com/gabrielecirulli/2048. These sources identify the reference; they do not automatically license logos, branding, screenshots, or other artwork for GameWave.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified gameplay loop
+- A 4×4 board contains numbered tiles.
+- Player moves the board in one of four directions; tiles slide as far as possible.
+- Two tiles with the same value combine into one tile with their values added.
+- A move that changes the board can introduce a new tile; the game ends when no legal moves remain.
+- The stated goal is to create a 2048 tile; the classic page allows play to continue after reaching it.
+- Desktop input: arrow keys. Touch input: swipe. The exact implementation and input handling should be checked against the original build before copying any finer interaction detail.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Mechanics to inspect next
+Spawn probabilities and spawn-value distribution; merge ordering when multiple pairs align; invalid/no-op moves; undo/restart behavior; score and best-score persistence; win/loss state; continue-after-win behavior; animation timing; keyboard repeat handling; touch gesture thresholds; responsive board sizing; colour/contrast and number legibility; accessibility and reduced-motion behavior. Do not invent probabilities or timing values.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Phase index
+1. Landing/title and initial empty board.
+2. First tile spawn and first legal move.
+3. Basic merge tutorial/learning phase (if presented by the target build; otherwise mark not present).
+4. Mid-game board management and chain merges.
+5. Reaching the 2048 target tile.
+6. Continue-after-target play.
+7. No-legal-moves/game-over state.
+8. New game/restart and persisted best-score state.
+These are gameplay states, not publisher-defined story chapters.
+
+## Platform/version boundaries
+This research covers the classic browser implementation only. Native mobile ports, alternate board sizes, challenge modes, skins, and clones must be recorded as separate editions and not assumed to share identical rules.
+
+## Open questions
+Exact spawn probabilities; local-storage schema; browser compatibility; full accessibility behavior; current app-store publisher identity and feature parity; and a complete settings/menu inventory remain unverified.

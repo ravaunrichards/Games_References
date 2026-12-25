@@ -1,22 +1,16 @@
 # Feature matrix — 2048
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+| Area | Verified reference behavior | GameWave study / implementation note |
+|---|---|---|
+| Board | 4×4 grid | Responsive board with consistent cell geometry |
+| Tile system | Numeric values; equal values merge additively | Deterministic, unit-tested merge resolver |
+| Input | Arrow keys and touch swipes | Keyboard, touch, controller and accessible button alternatives |
+| Objective | Reach a 2048 tile | Clear win target and optional endless continuation |
+| Progression | Emergent difficulty from board occupancy | Adaptive challenge must remain fair and transparent |
+| Score | Score is visible in classic UI | Score updates and best-score persistence need testing |
+| End state | Continue after target; game-over when no legal moves | Distinct win, continue and loss states |
+| Visual language | Number tiles and colour progression | Original tile art, legible contrast and non-colour cues |
+| Audio/accessibility | Not established by cited sources | Do not infer; design optional sound, reduced motion and screen-reader support as original features |
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Non-goals
+Do not copy the original logo, exact tile artwork, CSS, source code or branded presentation. Implement an original GameWave puzzle using independently authored assets and code.
