@@ -1,28 +1,25 @@
-# Research notes — Asphalt 9 legends
+# Research notes — Asphalt 9: Legends
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Edition scope
+Legacy Asphalt 9: Legends (2018-era title identity); distinguish its historical build from the later Asphalt Legends live-service successor
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official primary sources
+- https://www.youtube.com/watch?v=ot63S91Ihwk
+- https://asphaltlegends.com/
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified summary
+Gameloft's official Asphalt 9 launch trailer describes an arcade racer featuring prestigious cars, real-world locations, a solo Career mode with hundreds of events, real-time multiplayer for up to eight players, and player-created Race Clubs. The current Asphalt Legends site represents the continuing/rebranded live-service lineage; current features should not automatically be back-projected onto the 2018 launch build.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Verified feature families
+- **Arcade racing:** High-speed racing with exotic/supercar presentation and stylized tracks.
+- **Career:** Official launch trailer describes hundreds of solo Career events; exact legacy progression map requires archival capture.
+- **Multiplayer:** Launch trailer states real-time races for up to seven opponents (eight total); confirm historical build and regional availability.
+- **Clubs:** Trailer describes creating Race Clubs and recruiting players for team competition.
+- **Vehicles and locations:** Official trailer describes prestigious cars and real-world locations; capture exact launch-era roster and track list separately.
+- **Successor relationship:** Current Asphalt Legends page advertises Manual and TouchDrive, cross-platform play, clubs, private lobbies and ongoing updates; these are successor-era features unless verified in a legacy build.
+
+## Evidence discipline
+Publisher/developer descriptions establish only the features stated in those sources, not exhaustive inventories or guaranteed present-day parity. Every count, mode, platform capability, control, DLC claim and live-service value must be dated and tied to a specific edition/build. Franchise folder names do not imply that every entry in a franchise has been researched.
+
+## Open questions
+Legacy build and delisting/transition history, event catalogue, car/track inventory, upgrade economy, control modes, multiplayer rules, club features, IAP and exact differences from current Asphalt Legends remain open.

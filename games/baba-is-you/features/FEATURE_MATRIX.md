@@ -1,22 +1,17 @@
 # Feature matrix — Baba Is You
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+| System | Verified reference | GameWave study |
+|---|---|---|
+| Rule manipulation | Word blocks form rules that determine how objects behave; moving them changes game logic. | Use as a design study only; implement original GameWave systems and assets. |
+| Grid movement and pushing | The developer describes a block-pushing puzzle; exact movement, push-chain and collision semantics require rule-by-rule capture. | Use as a design study only; implement original GameWave systems and assets. |
+| Object transformation | Official examples include changing the player/object identity and changing environmental properties or goals. | Use as a design study only; implement original GameWave systems and assets. |
+| Level progression | Steam listing describes 200+ levels; record level/world structure and unlock requirements from the exact build. | Use as a design study only; implement original GameWave systems and assets. |
+| Input support | Developer page lists keyboard, Xbox controller and PlayStation controller. | Use as a design study only; implement original GameWave systems and assets. |
+| Accessibility | Developer page lists color-blind-friendly presentation, configurable controls and high contrast. | Use as a design study only; implement original GameWave systems and assets. |
+| Creation/community | Steam tags mention a level editor; verify exact built-in editor, sharing and import/export behavior in the selected build. | Use as a design study only; implement original GameWave systems and assets. |
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## GameWave implementation guardrails
+- Build original mechanics, code, UI, characters, environments, models, animation and audio.
+- Keep feature claims tied to the exact reference edition.
+- Mark GameWave proposals separately from verified facts about the reference.
+- Do not copy protected names, logos, distinctive characters, maps, music or other franchise assets without permission.

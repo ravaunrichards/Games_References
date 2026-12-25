@@ -1,22 +1,15 @@
 # Feature matrix — Amnesia
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+| System | Verified reference | GameWave study |
+|---|---|---|
+| Perspective and atmosphere | First-person exploration in a hostile castle; psychological horror and environmental storytelling. | Use as a design study only; implement original GameWave systems and assets. |
+| Survival loop | Avoid threats through hiding, running and problem-solving; no conventional combat system is described on the official overview. | Use as a design study only; implement original GameWave systems and assets. |
+| World simulation | Official page highlights physical simulation and dynamic sound as immersion systems. | Use as a design study only; implement original GameWave systems and assets. |
+| Narrative delivery | Daniel's exploration is interwoven with fragmented memories; the official page emphasizes continuous first-hand experience without cut-scenes/time-jumps. | Use as a design study only; implement original GameWave systems and assets. |
+| Platforms | Official page lists Windows, Mac, Linux and PlayStation availability; exact current store/platform builds need separate verification. | Use as a design study only; implement original GameWave systems and assets. |
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## GameWave implementation guardrails
+- Build original mechanics, code, UI, characters, environments, models, animation and audio.
+- Keep feature claims tied to the exact reference edition.
+- Mark GameWave proposals separately from verified facts about the reference.
+- Do not copy protected names, logos, distinctive characters, maps, music or other franchise assets without permission.

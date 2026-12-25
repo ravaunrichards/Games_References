@@ -1,22 +1,16 @@
-# Feature matrix — Arena Of Valor
+# Feature matrix — Arena of Valor
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+| System | Verified reference | GameWave study |
+|---|---|---|
+| 5v5 team battle | Officially described as a 5v5 multiplayer online battle arena. | Use as a design study only; implement original GameWave systems and assets. |
+| Hero selection | Publisher page states more than 100 unique heroes; full roster and patch status require dated capture. | Use as a design study only; implement original GameWave systems and assets. |
+| Role and ability systems | Capture each hero's role, abilities, cooldowns, passive, ultimate and progression from current in-game sources. | Use as a design study only; implement original GameWave systems and assets. |
+| Arena and modes | Multiple modes and arena settings are confirmed; exact mode names and map variants need inventory. | Use as a design study only; implement original GameWave systems and assets. |
+| Team coordination | Official page describes playing with friends and creating a guild; full party, matchmaking and social feature behavior need separate verification. | Use as a design study only; implement original GameWave systems and assets. |
+| Platforms | Official page lists mobile and Nintendo Switch; parity must not be assumed. | Use as a design study only; implement original GameWave systems and assets. |
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## GameWave implementation guardrails
+- Build original mechanics, code, UI, characters, environments, models, animation and audio.
+- Keep feature claims tied to the exact reference edition.
+- Mark GameWave proposals separately from verified facts about the reference.
+- Do not copy protected names, logos, distinctive characters, maps, music or other franchise assets without permission.

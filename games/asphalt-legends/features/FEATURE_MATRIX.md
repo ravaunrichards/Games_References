@@ -1,22 +1,16 @@
 # Feature matrix — Asphalt Legends
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+| System | Verified reference | GameWave study |
+|---|---|---|
+| Arcade racing and nitro | High-speed arcade racing with timed nitro boost and a broad supercar garage. | Use as a design study only; implement original GameWave systems and assets. |
+| Driving options | Manual or TouchDrive controls; keyboard, controller and touchscreen input are advertised. | Use as a design study only; implement original GameWave systems and assets. |
+| Cross-platform | Official page advertises cross-platform play; supported platform matrix and account-link requirements need capture. | Use as a design study only; implement original GameWave systems and assets. |
+| Social competition | Clubs and private lobbies are advertised; exact membership, permissions and race formats remain open. | Use as a design study only; implement original GameWave systems and assets. |
+| Co-op and events | Official page describes co-op modes and competitive challenges; current event rotation needs dated inventory. | Use as a design study only; implement original GameWave systems and assets. |
+| Live service | Official site publishes updates, seasons, tracks and new-car announcements; maintain version/date stamps. | Use as a design study only; implement original GameWave systems and assets. |
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## GameWave implementation guardrails
+- Build original mechanics, code, UI, characters, environments, models, animation and audio.
+- Keep feature claims tied to the exact reference edition.
+- Mark GameWave proposals separately from verified facts about the reference.
+- Do not copy protected names, logos, distinctive characters, maps, music or other franchise assets without permission.

@@ -1,28 +1,23 @@
 # Research notes — Amnesia
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Edition scope
+Amnesia: The Dark Descent (original PC release; franchise folder anchored to this game only)
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official primary sources
+- https://www.amnesiagame.com/
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified summary
+Frictional Games describes The Dark Descent as first-person survival horror focused on immersion, discovery and psychological fear. The player controls Daniel as he explores a desolate castle, follows fragments of memory, and survives by hiding, running and using environmental awareness rather than conventional combat. The official page identifies a physically simulated world and dynamic sound system. The folder does not claim to cover every Amnesia sequel or DLC.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Verified feature families
+- **Perspective and atmosphere:** First-person exploration in a hostile castle; psychological horror and environmental storytelling.
+- **Survival loop:** Avoid threats through hiding, running and problem-solving; no conventional combat system is described on the official overview.
+- **World simulation:** Official page highlights physical simulation and dynamic sound as immersion systems.
+- **Narrative delivery:** Daniel's exploration is interwoven with fragmented memories; the official page emphasizes continuous first-hand experience without cut-scenes/time-jumps.
+- **Platforms:** Official page lists Windows, Mac, Linux and PlayStation availability; exact current store/platform builds need separate verification.
+
+## Evidence discipline
+Publisher/developer descriptions establish only the features stated in those sources, not exhaustive inventories or guaranteed present-day parity. Every count, mode, platform capability, control, DLC claim and live-service value must be dated and tied to a specific edition/build. Franchise folder names do not imply that every entry in a franchise has been researched.
+
+## Open questions
+Exact build, complete puzzle/area inventory, enemy behaviors, sanity/resource rules, save behavior, current platform parity, settings and full controls remain open.

@@ -1,28 +1,24 @@
-# Research notes — Arena of valor
+# Research notes — Arena of Valor
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Edition scope
+Arena of Valor mobile 5v5 edition; Nintendo Switch edition tracked separately
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official primary sources
+- https://www.levelinfinite.com/game/arena-of-valor/
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified summary
+Level Infinite's official game page identifies Arena of Valor as a 5v5 mobile MOBA developed by TiMi Studio Group and published by Level Infinite. It describes more than 100 heroes, multiple game modes and arena settings, and team/guild play. The source does not establish a complete current hero roster, map list, competitive rules or control layout.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Verified feature families
+- **5v5 team battle:** Officially described as a 5v5 multiplayer online battle arena.
+- **Hero selection:** Publisher page states more than 100 unique heroes; full roster and patch status require dated capture.
+- **Role and ability systems:** Capture each hero's role, abilities, cooldowns, passive, ultimate and progression from current in-game sources.
+- **Arena and modes:** Multiple modes and arena settings are confirmed; exact mode names and map variants need inventory.
+- **Team coordination:** Official page describes playing with friends and creating a guild; full party, matchmaking and social feature behavior need separate verification.
+- **Platforms:** Official page lists mobile and Nintendo Switch; parity must not be assumed.
+
+## Evidence discipline
+Publisher/developer descriptions establish only the features stated in those sources, not exhaustive inventories or guaranteed present-day parity. Every count, mode, platform capability, control, DLC claim and live-service value must be dated and tied to a specific edition/build. Franchise folder names do not imply that every entry in a franchise has been researched.
+
+## Open questions
+Current season/version, hero roster and balance, modes, maps, rank tiers/scoring, item shop, matchmaking, anti-cheat, account systems, settings and mobile/Switch parity remain incomplete.

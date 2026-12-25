@@ -1,28 +1,26 @@
-# Research notes — Angry birds
+# Research notes — Angry Birds
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Edition scope
+Rovio Classics: Angry Birds (recreated classic edition) as the primary mechanics reference; other Angry Birds games are separate sub-scopes
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official primary sources
+- https://www.angrybirds.com/games/rovio-classics-angry-birds/
+- https://www.angrybirds.com/
+- https://www.rovio.com/games/
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified summary
+Rovio's official page describes Rovio Classics: Angry Birds as a ground-up recreation of the 2012 classic. Core play uses a slingshot to launch birds at structures and pigs; individual birds have distinct powers, and the objective is to recover stolen eggs. The page references original chapters, levels, Easter eggs and Mighty Eagle. The wider Angry Birds brand includes distinct puzzle and spin-off games; this record does not conflate them.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Verified feature families
+- **Slingshot aiming:** Pull back and release to set launch direction and force; exact touch/drag response should be tested on target device.
+- **Physics destruction:** Birds strike structures and trigger collapses; record material interactions and scoring in the exact edition.
+- **Bird abilities:** Rovio identifies distinct bird powers and lists classic characters; catalogue each bird's actual ability from the chosen build.
+- **Level progression:** Classic edition includes chapters and levels; exact total and unlock sequence require version-specific verification.
+- **Scoring and replay:** Three-star objective is referenced on official Angry Birds pages; exact score thresholds and bonus rules remain to be captured.
+- **Special content:** Mighty Eagle is described as available in the Classics recreation; availability differs from historical original releases.
+
+## Evidence discipline
+Publisher/developer descriptions establish only the features stated in those sources, not exhaustive inventories or guaranteed present-day parity. Every count, mode, platform capability, control, DLC claim and live-service value must be dated and tied to a specific edition/build. Franchise folder names do not imply that every entry in a franchise has been researched.
+
+## Open questions
+Do not mix Rovio Classics, Angry Birds 2, Friends, Reloaded, Dream Blast and other variants. Exact current availability, level inventory, scoring, bird ability timings, controls and settings remain open.
