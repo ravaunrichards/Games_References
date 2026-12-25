@@ -1,27 +1,22 @@
-# Rights review — Grand Theft Auto
+# Rights review — Grand Theft Auto (1997)
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+**Decision:** `EXTERNAL_REFERENCE_ONLY`; commercial reuse and local redistribution are not approved.  
+**Review date:** 2026-12-25
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Sources reviewed
+- Rockstar — Grand Theft Auto official page: https://www.rockstargames.com/games/gta
+- Rockstar — Grand Theft Auto III-era franchise history (official page index): https://www.rockstargames.com/games/grandtheftauto3
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Rights assessment
+Rockstar Games/Take-Two control the GTA name, original artwork, distinctive characters, cities, maps, logos, UI, music, sound and code. Rockstar's product page is a factual reference only. No game images or files were downloaded. Gamewave should create original top-down city/action design and assets or obtain written commercial rights.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Asset clearance
+- [ ] Exact asset creator and copyright owner identified.
+- [ ] Full asset-specific licence or written permission saved.
+- [ ] Commercial use, modification, public display, distribution and sublicensing allowed.
+- [ ] Third-party vehicle, brand, music, voice, likeness and trademark rights cleared.
+- [ ] Attribution and restrictions recorded.
+- [ ] SHA-256 and source metadata recorded for every approved file.
+- [ ] Independent approval before GameWave integration.
+
+No proprietary publisher images or files were downloaded in this research batch.

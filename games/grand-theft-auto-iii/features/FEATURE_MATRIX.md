@@ -1,22 +1,15 @@
-# Feature matrix — Grand Theft Auto Iii
+# Feature matrix — Grand Theft Auto III
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+**Status:** PARTIAL. Verified means the official sources support the feature. Pending means it has not been fully researched.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Status | Verified detail | Source | GameWave design implication |
+| --- | --- | --- | --- | --- |
+| 3D open world | Verified | Liberty City is a fully 3D open world with freedom to explore. | Rockstar Trilogy announcement | Use original map/world design. |
+| Nonlinear progression | Verified | Rockstar describes nonlinear gameplay with cinematic storytelling. | Rockstar Trilogy announcement | Support mission selection and emergent world progression. |
+| Narrative / character presentation | Verified | Varied cast, voice acting and darkly comic storyline. | Rockstar official page | Create original cast/story and audio. |
+| Radio system | Verified | Signature radio stations with curated playlists and DJ hosts are documented. | Rockstar Trilogy announcement | Use original/licensed audio only. |
+| Definitive Edition enhancements | Verified | Modern GTAV-inspired controls, higher-resolution textures and enhanced lighting/weather. | Rockstar Trilogy announcement | Separate remaster features from original game. |
+| Mission / map / vehicle catalogues | Not yet researched | Full district, mission, vehicle and activity list not indexed. | Pending | Complete content index. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Guardrails
+Use original GameWave content and code. Do not copy Rockstar maps, vehicles, characters, music, missions or UI. Separate historical edition facts from current service status and verify actual deployment before claiming availability.

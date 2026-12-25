@@ -1,21 +1,16 @@
-# Phase and content index — Grand theft auto online
+# Phase and content index — Grand Theft Auto Online
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** PARTIAL. This is an overview of verified flows, not a full mission or map index.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase / activity | Description | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Character / session entry | Create or load an online character and enter a supported session | Rockstar current product page | Verified high-level; exact onboarding depends on account/build |
+| 02 | Career Builder / business setup | Choose business direction and establish assets | Rockstar store/product page | Verified |
+| 03 | Freemode and activities | Explore the map, use vehicles, complete missions/races and activities | Rockstar product page / guides | Verified broad flow |
+| 04 | Heist preparation | Complete prep missions before the finale | Kortz Center Heist announcement | Verified for 2026 Heist example |
+| 05 | Heist finale | Complete the Kortz Center finale with 1–4 players | Kortz Center Heist announcement | Verified specific example; older heists differ |
+| 06 | Businesses / vehicle ownership | Expand businesses, properties and vehicle collections | GTA Online Guides | Verified broad features |
+| 07 | Dated update progression | Track evolving content/updates across different platform builds | Rockstar update 1.73 notes / product page | Verified live-service nature |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirements
+Index all missions, districts, locations, side activities, story chapters, episodes, vehicles, businesses, heists, races, playlists, update-specific content and endings applicable to the exact edition. For live-service entries keep a dated historical/current content matrix and platform availability. Do not mark the title complete from this summary.

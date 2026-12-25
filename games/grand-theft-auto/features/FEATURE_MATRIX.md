@@ -1,22 +1,15 @@
-# Feature matrix — Grand Theft Auto
+# Feature matrix — Grand Theft Auto (1997)
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+**Status:** PARTIAL. Verified means the official sources support the feature. Pending means it has not been fully researched.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Status | Verified detail | Source | GameWave design implication |
+| --- | --- | --- | --- | --- |
+| Three-city setting | Verified | Rockstar's official page describes three American cities. | Rockstar official GTA page | Create original city environments and routes. |
+| Vehicle variety | Verified | Official page describes dozens of varied vehicles. | Rockstar official GTA page | Use original vehicle categories and licensed models where appropriate. |
+| Shortcuts / navigation | Verified | Finding shortcuts and vehicle locations is part of the official game description. | Rockstar official GTA page | Build alternate routes and readable traversal. |
+| Top-down presentation | Partial | The original game is the early top-down entry; full rendering/mission details not sourced in this batch. | Official original page and series distinction | Do not apply later 3D design to this entry. |
+| Mission and scoring rules | Not yet researched | Exact rules, mission list and scoring system not indexed. | Pending original manual | Research before implementation. |
+| Controls | Not yet researched | Exact original input mappings not captured. | Pending | Do not infer from later GTA games. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Guardrails
+Use original GameWave content and code. Do not copy Rockstar maps, vehicles, characters, music, missions or UI. Separate historical edition facts from current service status and verify actual deployment before claiming availability.

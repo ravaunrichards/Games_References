@@ -1,21 +1,13 @@
-# Phase and content index — Grand theft auto
+# Phase and content index — Grand Theft Auto (1997)
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** PARTIAL. This is an overview of verified flows, not a full mission or map index.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase / activity | Description | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | City selection / opening | Begin in one of the game's city environments | Rockstar official GTA page | Broad city premise verified |
+| 02 | Driving / exploration | Navigate city streets using varied vehicles and shortcuts | Rockstar official GTA page | Verified broad feature |
+| 03 | Mission / job progression | Take on jobs and objectives | Primary mission details not captured | Pending |
+| 04 | City progression | Advance through the original game's city-based structure | Primary manual needed | Pending |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirements
+Index all missions, districts, locations, side activities, story chapters, episodes, vehicles, businesses, heists, races, playlists, update-specific content and endings applicable to the exact edition. For live-service entries keep a dated historical/current content matrix and platform availability. Do not mark the title complete from this summary.

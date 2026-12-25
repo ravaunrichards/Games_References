@@ -1,75 +1,47 @@
 # Grand Theft Auto III
 
 - **Reference ID:** `grand-theft-auto-iii`
-- **Reference categories:** franchise-additions
-- **Research status:** SOURCES_FOUND
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** franchise-additions
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Grand Theft Auto III is a major transition point for the series: Rockstar describes Liberty City as a fully 3D open world with a varied cast, freedom to explore, nonlinear gameplay and cinematic storytelling. It released in October 2001 and established the template for later 3D entries. The Definitive Edition applies modern control and environmental/graphics enhancements; original and remastered versions must be researched separately.
 
-## Source register
-**Verified starting source:** [Rockstar Games — Grand Theft Auto III](https://www.rockstargames.com/games/grandtheftauto3)
+## Core gameplay flow
+1. Explore Liberty City and take on missions as the story progresses.
+2. Move between districts using vehicles and on-foot traversal.
+3. Complete mission objectives while interacting with the city's characters and systems.
+4. Discover optional activities, routes and city spaces.
+5. For the Definitive Edition, use its modernized control/visual option set without assuming it is identical to the original 2001 release.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Grand%20Theft%20Auto%20III%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Grand%20Theft%20Auto%20III%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Verified mechanics
+- Rockstar identifies the game setting as Liberty City.
+- The official page emphasizes a large open world, diverse characters, voice acting, darkly comic storyline and soundtrack.
+- The Trilogy announcement identifies the original game's fully 3D open world, freedom, nonlinear gameplay and cinematic storytelling.
+- The original release date is October 22, 2001; the official page lists multiple historical platforms.
+- The Definitive Edition has modern GTA V-inspired controls, higher-resolution textures, enhanced lighting/weather and other visual/environmental changes, according to Rockstar's Trilogy announcement.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Controls and settings
+This batch confirms the remaster has modern GTA V-inspired controls, but does not provide full button mappings. The original 2001 and Definitive Edition control schemes must be stored separately. Capture PC, PlayStation, Xbox, mobile and legacy-console controls from the relevant in-game settings/manuals before claiming complete.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## Official source register
+- **Rockstar — Grand Theft Auto III** — https://www.rockstargames.com/games/grandtheftauto3
+  - Type: Official product page
+  - Evidence: Liberty City 3D open world, exploration, cast, voice acting, dark-comedy story and soundtrack.
+- **Rockstar — Grand Theft Auto: The Trilogy Definitive Edition announcement** — https://www.rockstargames.com/newswire/article/25ak3481oa1384/grand-theft-auto-the-trilogy-the-definitive-edition-now-available
+  - Type: Official remaster announcement
+  - Evidence: GTA III's 2001 3D open-world structure, nonlinear gameplay, cinematic storytelling, radio stations and remaster changes.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## GameWave implementation direction
+Use the title as a research source for high-level game design, pacing, world structure and gameplay systems. GameWave must have original characters, locations, mission scripts, maps, vehicles, UI, sound, music, art and code. Do not copy protected content or use real vehicle marks/likenesses without required commercial rights. GTA Online's social/community mechanics are reference-only and must not become social-network functionality in GameWave.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Media status
+The image manifest links only to official external pages. No game screenshots, footage, logos, audio, models, textures, game files or code were downloaded.
 
-## Required child folders
-```
-grand-theft-auto-iii/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
+## Remaining work
+Official Liberty City 3D world, nonlinear/cinematic structure, radio presentation, 2001 release context and Definitive Edition enhancement categories verified. Full missions, locations, vehicles, side activities, exact original/remaster controls, settings, platform differences and rights remain incomplete.
 
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`SOURCES_FOUND` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial research, not a complete content index or an implemented GameWave game.

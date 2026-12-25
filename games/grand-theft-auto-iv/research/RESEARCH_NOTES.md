@@ -1,28 +1,23 @@
-# Research notes — Grand theft auto iv
+# Research notes — Grand Theft Auto IV
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+**Status:** RESEARCHED_PARTIAL  
+**Checked:** 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official sources reviewed
+| Source | URL | Type | Evidence |
+| --- | --- | --- | --- |
+| Rockstar — Grand Theft Auto IV | [official source](https://www.rockstargames.com/games/IV) | Official product page | Niko Bellic story premise, Liberty City, developer/platform and 2008 release date. |
+| Rockstar — GTA IV: Complete Edition available | [official source](https://www.rockstargames.com/newswire/article/4k412882a9a9o2/gta-iv-complete-edition-now-available) | Official edition news | Complete Edition and downloadable episodes context; availability/edition structure. |
+| Rockstar — GTA IV official videos and screenshots | [official source](https://www.rockstargames.com/games/IV) | Official media gallery | Officially hosted visual reference list; no rehosting rights implied. |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified findings
+- Protagonist Niko Bellic arrives from Europe seeking to escape his past and pursue the American Dream with his cousin Roman.
+- The story moves through debt and the criminal underworld in Liberty City.
+- Rockstar's official page lists Rockstar North and Rockstar Toronto as developers and April 29, 2008 as release date.
+- Historical platforms listed include PS3, Xbox 360, PC and Xbox One via backwards compatibility/store contexts.
+- GTA IV: Complete Edition provides base game and Episodes from Liberty City; each episode needs separate mission/story indexing.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open tasks
+Official Niko Bellic premise, Liberty City setting, developer/release/platform context and Complete Edition/episodes scope verified. Full mission list, city districts, vehicle roster, side activities, controls per platform, Complete Edition regional details, accessibility and asset rights remain incomplete.
+
+Keep separate research for original/re-master/Complete/online editions. Every follow-up entry should record exact platform, release/version, build, region and checked date. Do not transfer control mappings or feature claims between editions without evidence.

@@ -1,77 +1,46 @@
-# Grand Theft Auto
+# Grand Theft Auto (1997)
 
 - **Reference ID:** `grand-theft-auto`
-- **Reference categories:** franchise-additions
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** franchise-additions
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+The original Grand Theft Auto is a top-down, mission-driven open-world driving/action game. Rockstar's official product page describes driving varied vehicles around three American cities, learning shortcuts and taking on jobs. This entry is deliberately scoped to the 1997 original and not the 3D systems introduced in Grand Theft Auto III.
 
-## Source register
-**Publisher/source lead:** Rockstar Games official game pages and Newswire.
+## Core gameplay flow
+1. Choose a city and begin the game's mission/job progression.
+2. Drive through the city using route knowledge, shortcuts and vehicle handling.
+3. Complete objectives and earn points/rewards under the original game's rules.
+4. Use different vehicle types suited to routes and mission requirements.
+5. Advance through the original game's city/missions; complete city-specific progression where applicable.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified mechanics
+- Rockstar's official page describes three cities in the original game.
+- The page emphasizes varied vehicles, shortcuts and urban navigation.
+- The game uses a top-down presentation, unlike Grand Theft Auto III's later full 3D world; this distinction should be preserved when comparing the entries.
+- The exact mission structure, scoring rules, vehicle inventory and city details have not yet been fully transcribed from a primary manual in this batch.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Grand%20Theft%20Auto%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Grand%20Theft%20Auto%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls and settings
+No official full controls manual was captured in this batch. The original 1997 title's control scheme differs from later 3D Grand Theft Auto games and varies between PC/PlayStation versions. Do not copy GTA III, Vice City, San Andreas or GTA V bindings. Locate and review the original platform manual before declaring controls researched.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official source register
+- **Rockstar — Grand Theft Auto official page** — https://www.rockstargames.com/games/gta
+  - Type: Official product page
+  - Evidence: Three-city setting, driving many vehicle types, shortcuts and city-based mission objectives.
+- **Rockstar — Grand Theft Auto III-era franchise history (official page index)** — https://www.rockstargames.com/games/grandtheftauto3
+  - Type: Official franchise product page
+  - Evidence: Used only to distinguish the transition to GTA III's fully 3D open-world format; not evidence for the 1997 title's detailed mechanics.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation direction
+Use the title as a research source for high-level game design, pacing, world structure and gameplay systems. GameWave must have original characters, locations, mission scripts, maps, vehicles, UI, sound, music, art and code. Do not copy protected content or use real vehicle marks/likenesses without required commercial rights. GTA Online's social/community mechanics are reference-only and must not become social-network functionality in GameWave.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media status
+The image manifest links only to official external pages. No game screenshots, footage, logos, audio, models, textures, game files or code were downloaded.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Remaining work
+Official original title, three-city scope, varied vehicle/shortcut concept verified. Full city names, mission index, scoring rules, complete vehicles, controls/platform differences, soundtrack/media and rights remain incomplete.
 
-## Required child folders
-```
-grand-theft-auto/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial research, not a complete content index or an implemented GameWave game.

@@ -1,28 +1,25 @@
-# Research notes — Grand theft auto online
+# Research notes — Grand Theft Auto Online
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+**Status:** RESEARCHED_PARTIAL  
+**Checked:** 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official sources reviewed
+| Source | URL | Type | Evidence |
+| --- | --- | --- | --- |
+| Rockstar — GTA Online official page | [official source](https://www.rockstargames.com/gta-online) | Official current product/content page | Current updates including 2026 Kortz Center Heist, Safehouse in the Hills, Money Fronts and other expansions. |
+| Rockstar — GTA Online Guides | [official source](https://www.rockstargames.com/gta-online/guides/) | Official game guide | Criminal career paths, vehicles, properties and Freemode guide structure. |
+| Rockstar Support — GTA Online update 1.73 notes | [official source](https://support.rockstargames.com/articles/4vRqEDvjUs9h7nqRUgc8YO/gtav-title-update-1-73-notes-ps5-ps4-xbox-series-x-or-s-xbox-one-pc-enhanced-legacy) | Official current support notes | Oct 2026 update context, 2026 features, platform/version-specific content and update history. |
+| Rockstar Newswire — Kortz Center Heist now available | [official source](https://www.rockstargames.com/newswire/article/2525o93834o413/the-kortz-center-heist-now-available-in-gta-online) | Official 2026 update announcement | 2026 heist setup/preparations/finale and 1–4 player team size. |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified findings
+- Rockstar's current store page describes GTA Online as an online universe for up to 30 players; player caps and session rules should be verified by platform/build.
+- Career Builder offers choices among Biker, Executive, Nightclub Owner and Gunrunner business directions in the current store/product description.
+- The official guide groups criminal careers and documents hundreds of personal vehicles across ground, air and water categories.
+- The 2026 Kortz Center Heist includes preparation missions and a finale, and Rockstar states it can be completed by one to four players.
+- The official update notes list different platform builds (PS5, PS4, Xbox Series X|S, Xbox One, PC Enhanced/Legacy) and dated content changes.
+- Online service availability, playlists, vehicles, economy and progression change over time; the 2026 page is a snapshot checked on 2026-12-25.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open tasks
+Official Online world, up-to-30-player product claim, business paths, vehicle categories, current 2026 heist example, current update history and guide structure verified. Full current mode/map/vehicle/item lists, control mappings, account and service requirements, economy, matchmaking/security, all heists/expansions, platform matrix and rights remain incomplete.
+
+Keep separate research for original/re-master/Complete/online editions. Every follow-up entry should record exact platform, release/version, build, region and checked date. Do not transfer control mappings or feature claims between editions without evidence.

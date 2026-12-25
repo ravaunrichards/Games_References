@@ -5,57 +5,60 @@ Last updated: 2026-12-25
 ## Catalogue status
 
 - Total catalogue entries: **487**
-- `RESEARCHED_PARTIAL`: **26**
-- `SOURCES_FOUND`: **3**
-- `UNRESEARCHED`: **458**
+- `RESEARCHED_PARTIAL`: **30**
+- `SOURCES_FOUND`: **2**
+- `UNRESEARCHED`: **455**
 - `RESEARCHED_VERIFIED` or `RESEARCHED_COMPLETE`: **0**
 
-These are source/research states, not playable-game or GameWave implementation counts. Every game folder starts with reference scaffolding; that is not evidence of complete research, media acquisition or a playable game.
+These are source/research states, not playable-game or GameWave implementation counts. Reference folder scaffolding is not evidence of complete research, media acquisition or a playable title.
 
 ## Titles with partial primary-source research
 
-- Grand Theft Auto: Vice City
-- Plants vs. Zombies (Original)
+- Grand Theft Auto (1997)
+- Grand Theft Auto III
+- Grand Theft Auto IV
+- Grand Theft Auto V
 - Grand Theft Auto: San Andreas
-- Need for Speed Heat
-- Need for Speed Unbound
-- EA SPORTS FC 26
+- Grand Theft Auto: Vice City
+- Grand Theft Auto Online
+- Red Dead Redemption 2
+- Cyberpunk 2077
+- Elden Ring
+- The Witcher 3: Wild Hunt
+- Fallout 4
+- Minecraft
 - Fortnite
 - PUBG: Battlegrounds
-- Minecraft
-- Cyberpunk 2077
-- Grand Theft Auto V
-- Red Dead Redemption 2
-- VALORANT
-- Counter-Strike 2
 - Apex Legends
 - Call of Duty: Warzone
-- League of Legends
-- Elden Ring
+- Call of Duty: Black Ops (Black Ops 6 Multiplayer sample only)
+- VALORANT
+- Counter-Strike 2
 - Overwatch 2
-- Fallout 4
-- The Witcher 3: Wild Hunt
-- Call of Duty: Black Ops (current evidence sample: Black Ops 6 Multiplayer)
+- League of Legends
+- Plants vs. Zombies (Original)
 - Plants vs. Zombies 2
-- EA SPORTS FC 25
-- FIFA 23
+- Need for Speed Heat
+- Need for Speed Unbound
 - Need for Speed: Most Wanted (2012)
+- EA SPORTS FC 25
+- EA SPORTS FC 26
+- FIFA 23
 
 ## Latest batch
 
-The fifth batch adds official source-backed records for Plants vs. Zombies 2, EA SPORTS FC 25, FIFA 23 and Need for Speed: Most Wanted (2012). Edition distinctions are preserved: FIFA 23 is not FC 25; Most Wanted (2012) is not Most Wanted (2005); launch counts are not represented as current counts; and live-service playlist/online status must be checked against date and platform.
+The sixth batch adds individual official-source records for Grand Theft Auto (1997), Grand Theft Auto III, Grand Theft Auto IV and Grand Theft Auto Online. The records distinguish the original top-down game, GTA III's 3D design, GTA IV's Niko Bellic narrative/Complete Edition and GTA Online's changing 2026 live-service content.
 
 ## Rights and media status
 
-- Official publisher/product/support pages are linked for research only.
-- No proprietary publisher screenshots, game footage, logos, UI art, models, textures, music, voice, effects, game packages or source code were acquired for this batch.
-- Public availability does not grant commercial redistribution rights.
-- GameWave requires original characters, environments, maps, vehicles, equipment, teams, sound, UI and code or explicit commercial licences.
-- Real teams, leagues, club identities, player likenesses and car brands need their own relevant rights.
-- GameWave remains a game feature inside TIKORA, not a social-network product. A reference title's social/friend features are not an instruction to add social networking to GameWave.
+- Official publisher pages, support manuals and update pages are linked for research only.
+- No copyrighted publisher media, game packages, source code, models, textures, audio, maps or UI assets were acquired for this batch.
+- Public sources are not permission to commercially reproduce or redistribute game content.
+- GameWave must use original art, characters, locations, missions, vehicles, sound, UI and code or obtain explicit commercial licences.
+- GameWave is a feature inside TIKORA and is not a social-network product. Social/community mechanics observed in commercial reference titles are not authorization to add social networking to GameWave.
 
-## Definition of completion
+## Completion definition
 
-A title is complete only when every applicable edition/platform/version is identified; all menus, modes, settings and controls are documented; every applicable mission/map/phase/progression path is indexed; key characters/entities/vehicles/items/mechanics are catalogued; local media/assets have exact source, licence, attribution, restrictions, acquisition date and SHA-256; and the result has been reviewed. Unknowns remain explicitly unknown.
+A title is complete only after its editions/platforms/versions are identified; all relevant menus, modes, settings and controls are recorded; every applicable mission/map/phase/progression path is indexed; key entities and mechanics are catalogued; local media/asset provenance, licence, attribution, restrictions, acquisition date and SHA-256 are recorded; and the research has been reviewed. Unknown information remains unknown.
 
-This repository is not a completed GameWave implementation. The GameWave applications and playable game builds have not been modified by these reference-library commits.
+GameWave's application and playable builds are not changed by this reference-repository work.

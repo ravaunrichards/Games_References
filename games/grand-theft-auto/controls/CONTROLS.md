@@ -1,24 +1,12 @@
-# Controls and configurations — Grand Theft Auto
+# Controls and settings — Grand Theft Auto (1997)
 
-**Research status:** UNRESEARCHED
+**Status:** PARTIAL / NOT COMPLETE.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / context | Verified controls or settings | Evidence / limitation |
+| --- | --- | --- |
+| PC original | Full keyboard controls not captured in this batch. | Pending original PC manual and version check. |
+| PlayStation original | Full PlayStation mappings not captured in this batch. | Pending platform manual. |
+| Vehicle / on-foot modes | Original mode transitions and input differences require manual-level verification. | Pending. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Required capture
+Record on-foot movement/combat, driving, aircraft/boats, camera, aim/fire, interact, mission actions, weapons/inventory, map, menus, communication, accessibility, sensitivity, remapping and hold/toggle behavior. Specify the exact edition, platform and build. The original 2D game, 3D entries, Definitive editions and GTA Online must not share undocumented assumptions.

@@ -1,21 +1,14 @@
-# Phase and content index — Grand theft auto iv
+# Phase and content index — Grand Theft Auto IV
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** PARTIAL. This is an overview of verified flows, not a full mission or map index.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase / activity | Description | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Arrival in Liberty City | Niko arrives from Europe and reunites with Roman | Rockstar official product page | Verified synopsis |
+| 02 | Story mission progression | Niko becomes involved in city criminal underworld | Rockstar official product page | Verified high-level; complete mission list pending |
+| 03 | Liberty City exploration | Move through the urban setting and its characters | Rockstar official product page | Verified broad setting |
+| 04 | Episodes from Liberty City | The Lost and Damned and The Ballad of Gay Tony story episodes | Rockstar Complete Edition announcement | Separate phase indexes pending |
+| 05 | Complete Edition comparison | Review base story + episodes and distribution/platform differences | Rockstar Complete Edition news | Verified broad edition packaging |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirements
+Index all missions, districts, locations, side activities, story chapters, episodes, vehicles, businesses, heists, races, playlists, update-specific content and endings applicable to the exact edition. For live-service entries keep a dated historical/current content matrix and platform availability. Do not mark the title complete from this summary.

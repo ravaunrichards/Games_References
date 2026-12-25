@@ -1,77 +1,50 @@
 # Grand Theft Auto IV
 
 - **Reference ID:** `grand-theft-auto-iv`
-- **Reference categories:** action-adventure
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** action-adventure
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Grand Theft Auto IV follows Niko Bellic, a European immigrant arriving in Liberty City in search of a new life, who becomes entangled in debt and the criminal underworld alongside his cousin Roman. Rockstar's official product page identifies Rockstar North and Rockstar Toronto as developers and lists the 2008 release and historical platforms. The Complete Edition includes the base game plus Episodes from Liberty City; exact content and platform differences must be checked.
 
-## Source register
-**Publisher/source lead:** Rockstar Games official game pages and Newswire.
+## Core gameplay flow
+1. Follow Niko's story and explore Liberty City.
+2. Accept missions and interact with characters connected to Niko and Roman.
+3. Travel through the city on foot and in vehicles, using the urban environment to reach objectives.
+4. Complete story missions and optional city activities.
+5. For Complete Edition, document the two story episodes separately from the base campaign.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified mechanics
+- Protagonist Niko Bellic arrives from Europe seeking to escape his past and pursue the American Dream with his cousin Roman.
+- The story moves through debt and the criminal underworld in Liberty City.
+- Rockstar's official page lists Rockstar North and Rockstar Toronto as developers and April 29, 2008 as release date.
+- Historical platforms listed include PS3, Xbox 360, PC and Xbox One via backwards compatibility/store contexts.
+- GTA IV: Complete Edition provides base game and Episodes from Liberty City; each episode needs separate mission/story indexing.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Grand%20Theft%20Auto%20IV%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Grand%20Theft%20Auto%20IV%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls and settings
+The official product page reviewed in this batch does not provide a full control manual. Capture PC keyboard/mouse, PlayStation 3, Xbox 360 and current backward-compatible platform controls from exact manuals/in-game settings. Do not copy GTA V controls or Definitive Edition controls. Document on-foot, driving, aiming, cover, phone, map, mission, radio and accessibility settings.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official source register
+- **Rockstar — Grand Theft Auto IV** — https://www.rockstargames.com/games/IV
+  - Type: Official product page
+  - Evidence: Niko Bellic story premise, Liberty City, developer/platform and 2008 release date.
+- **Rockstar — GTA IV: Complete Edition available** — https://www.rockstargames.com/newswire/article/4k412882a9a9o2/gta-iv-complete-edition-now-available
+  - Type: Official edition news
+  - Evidence: Complete Edition and downloadable episodes context; availability/edition structure.
+- **Rockstar — GTA IV official videos and screenshots** — https://www.rockstargames.com/games/IV
+  - Type: Official media gallery
+  - Evidence: Officially hosted visual reference list; no rehosting rights implied.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation direction
+Use the title as a research source for high-level game design, pacing, world structure and gameplay systems. GameWave must have original characters, locations, mission scripts, maps, vehicles, UI, sound, music, art and code. Do not copy protected content or use real vehicle marks/likenesses without required commercial rights. GTA Online's social/community mechanics are reference-only and must not become social-network functionality in GameWave.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media status
+The image manifest links only to official external pages. No game screenshots, footage, logos, audio, models, textures, game files or code were downloaded.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Remaining work
+Official Niko Bellic premise, Liberty City setting, developer/release/platform context and Complete Edition/episodes scope verified. Full mission list, city districts, vehicle roster, side activities, controls per platform, Complete Edition regional details, accessibility and asset rights remain incomplete.
 
-## Required child folders
-```
-grand-theft-auto-iv/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial research, not a complete content index or an implemented GameWave game.

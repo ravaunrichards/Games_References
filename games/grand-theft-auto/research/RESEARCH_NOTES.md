@@ -1,28 +1,21 @@
-# Research notes — Grand theft auto
+# Research notes — Grand Theft Auto (1997)
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+**Status:** RESEARCHED_PARTIAL  
+**Checked:** 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official sources reviewed
+| Source | URL | Type | Evidence |
+| --- | --- | --- | --- |
+| Rockstar — Grand Theft Auto official page | [official source](https://www.rockstargames.com/games/gta) | Official product page | Three-city setting, driving many vehicle types, shortcuts and city-based mission objectives. |
+| Rockstar — Grand Theft Auto III-era franchise history (official page index) | [official source](https://www.rockstargames.com/games/grandtheftauto3) | Official franchise product page | Used only to distinguish the transition to GTA III's fully 3D open-world format; not evidence for the 1997 title's detailed mechanics. |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified findings
+- Rockstar's official page describes three cities in the original game.
+- The page emphasizes varied vehicles, shortcuts and urban navigation.
+- The game uses a top-down presentation, unlike Grand Theft Auto III's later full 3D world; this distinction should be preserved when comparing the entries.
+- The exact mission structure, scoring rules, vehicle inventory and city details have not yet been fully transcribed from a primary manual in this batch.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open tasks
+Official original title, three-city scope, varied vehicle/shortcut concept verified. Full city names, mission index, scoring rules, complete vehicles, controls/platform differences, soundtrack/media and rights remain incomplete.
+
+Keep separate research for original/re-master/Complete/online editions. Every follow-up entry should record exact platform, release/version, build, region and checked date. Do not transfer control mappings or feature claims between editions without evidence.

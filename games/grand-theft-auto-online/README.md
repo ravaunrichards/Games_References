@@ -1,77 +1,55 @@
 # Grand Theft Auto Online
 
 - **Reference ID:** `grand-theft-auto-online`
-- **Reference categories:** franchise-additions
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** franchise-additions
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Grand Theft Auto Online is a persistent online action experience set in Southern San Andreas and connected to the GTA V world. Rockstar's current product pages list businesses, properties, vehicles, missions, races, adversary modes, heists and continuing updates. The current dated material includes a 2026 Kortz Center Heist that uses preparation missions and a finale for one to four players. The online feature set is live-service and must be recorded against dated platform/version notes.
 
-## Source register
-**Publisher/source lead:** Rockstar Games official game pages and Newswire.
+## Core gameplay flow
+1. Create or load an online character and enter a supported session.
+2. Choose a criminal career/business direction and establish properties, vehicles and equipment.
+3. Explore Freemode, complete missions, races, activities and update-specific content.
+4. Organize or join a heist with the required team size and complete preparation steps before its finale.
+5. Use vehicle and business systems to earn in-game currency and advance career progress.
+6. Check current update notes for new content and platform-specific availability.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified mechanics
+- Rockstar's current store page describes GTA Online as an online universe for up to 30 players; player caps and session rules should be verified by platform/build.
+- Career Builder offers choices among Biker, Executive, Nightclub Owner and Gunrunner business directions in the current store/product description.
+- The official guide groups criminal careers and documents hundreds of personal vehicles across ground, air and water categories.
+- The 2026 Kortz Center Heist includes preparation missions and a finale, and Rockstar states it can be completed by one to four players.
+- The official update notes list different platform builds (PS5, PS4, Xbox Series X|S, Xbox One, PC Enhanced/Legacy) and dated content changes.
+- Online service availability, playlists, vehicles, economy and progression change over time; the 2026 page is a snapshot checked on 2026-12-25.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Grand%20Theft%20Auto%20Online%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Grand%20Theft%20Auto%20Online%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls and settings
+The sources reviewed focus on guides, vehicles and update content rather than a complete control table. Capture PC keyboard/mouse and each console controller layout in current GTA Online settings. Verify on-foot movement/combat, driving/flight, Interaction Menu, phone, map, weapon wheel, vehicle request, business management, heist role interactions, chat/voice/ping, accessibility and remapping. Keep controls and behavior separate between GTA Online editions/builds.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official source register
+- **Rockstar — GTA Online official page** — https://www.rockstargames.com/gta-online
+  - Type: Official current product/content page
+  - Evidence: Current updates including 2026 Kortz Center Heist, Safehouse in the Hills, Money Fronts and other expansions.
+- **Rockstar — GTA Online Guides** — https://www.rockstargames.com/gta-online/guides/
+  - Type: Official game guide
+  - Evidence: Criminal career paths, vehicles, properties and Freemode guide structure.
+- **Rockstar Support — GTA Online update 1.73 notes** — https://support.rockstargames.com/articles/4vRqEDvjUs9h7nqRUgc8YO/gtav-title-update-1-73-notes-ps5-ps4-xbox-series-x-or-s-xbox-one-pc-enhanced-legacy
+  - Type: Official current support notes
+  - Evidence: Oct 2026 update context, 2026 features, platform/version-specific content and update history.
+- **Rockstar Newswire — Kortz Center Heist now available** — https://www.rockstargames.com/newswire/article/2525o93834o413/the-kortz-center-heist-now-available-in-gta-online
+  - Type: Official 2026 update announcement
+  - Evidence: 2026 heist setup/preparations/finale and 1–4 player team size.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation direction
+Use the title as a research source for high-level game design, pacing, world structure and gameplay systems. GameWave must have original characters, locations, mission scripts, maps, vehicles, UI, sound, music, art and code. Do not copy protected content or use real vehicle marks/likenesses without required commercial rights. GTA Online's social/community mechanics are reference-only and must not become social-network functionality in GameWave.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media status
+The image manifest links only to official external pages. No game screenshots, footage, logos, audio, models, textures, game files or code were downloaded.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Remaining work
+Official Online world, up-to-30-player product claim, business paths, vehicle categories, current 2026 heist example, current update history and guide structure verified. Full current mode/map/vehicle/item lists, control mappings, account and service requirements, economy, matchmaking/security, all heists/expansions, platform matrix and rights remain incomplete.
 
-## Required child folders
-```
-grand-theft-auto-online/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial research, not a complete content index or an implemented GameWave game.

@@ -1,24 +1,13 @@
-# Controls and configurations — Grand Theft Auto Online
+# Controls and settings — Grand Theft Auto Online
 
-**Research status:** UNRESEARCHED
+**Status:** PARTIAL / NOT COMPLETE.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / context | Verified controls or settings | Evidence / limitation |
+| --- | --- | --- |
+| PC keyboard/mouse | Complete current control mapping not captured in this research batch. | Use the current in-game Controls menu by Enhanced/Legacy edition. |
+| PlayStation | Complete current controller mapping not captured. | Capture PS4 and PS5 editions separately. |
+| Xbox | Complete current controller mapping not captured. | Capture Xbox One and Series X|S separately. |
+| Heist planning / Interaction Menu | Official guides describe planning and menu-based services, but the full control map is not documented here. | Capture context-specific controls. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Required capture
+Record on-foot movement/combat, driving, aircraft/boats, camera, aim/fire, interact, mission actions, weapons/inventory, map, menus, communication, accessibility, sensitivity, remapping and hold/toggle behavior. Specify the exact edition, platform and build. The original 2D game, 3D entries, Definitive editions and GTA Online must not share undocumented assumptions.
