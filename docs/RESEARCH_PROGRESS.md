@@ -26,3 +26,7 @@ No proprietary media downloaded. Rights pending. GameWave remains part of TIKORA
 - Dragon's Dogma 2
 
 Batch 32 adds five title-specific reference sets (45 files). All five remain RESEARCHED_PARTIAL. Media is external-reference-only, rights remain pending, and no image binaries or game assets are claimed as downloaded. Full controls, exhaustive phase inventories, licensing and runtime QA remain open.
+
+## Batch 32/33 recovery and Batch 33
+
+A coverage-register defect in the prior Batch 32 commit left its five entries marked UNRESEARCHED despite the added files. This commit corrects those five statuses and adds the next five catalogue entries: Dreams, Dying Light, Dying Light 2, EA SPORTS FC (franchise umbrella), and EA SPORTS FC 24. Ten title records are now marked RESEARCHED_PARTIAL. This is not full completion: licensed media acquisition, exhaustive content/controls and runtime QA remain open.

@@ -1,28 +1,13 @@
-# Research notes — Ea sports fc 24
+# Research notes — EA SPORTS FC 24
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+EA's official launch materials list PS5, Xbox Series X|S, PC, PS4, Xbox One and Switch. Key features include HyperMotionV on supported platforms, PlayStyles, women players in Ultimate Team, Evolutions, separate Manager/Player Career experiences, Clubs, VOLTA and expanded cross-play with generation-specific groupings. Feature parity differs by platform.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Research standard
+Prefer official developer/publisher product pages, manuals, patch notes and platform documentation. Record URL, access date, edition/build, platform and exact supported claims. Separate community observations from first-party facts.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
-
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open verification
+- Exact edition, region, platform and current build.
+- Complete missions, modes, DLC and postgame inventory.
+- Settings, accessibility, language, save and network behavior.
+- Full roster/item/achievement/unlock tables where relevant.
+- Runtime verification against target builds.

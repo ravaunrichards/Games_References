@@ -1,13 +1,13 @@
 # Feature matrix — Dragon's Dogma 2
 
-| Feature area | Current evidence | Status |
+| Area | Evidence | Status |
 |---|---|---|
-| Core gameplay | open-world single-player action RPG; see research notes | PARTIAL |
-| Modes / chapters | High-level outline in phase index | PARTIAL |
-| Controls | Platform mappings not fully verified | NOT VERIFIED |
-| Progression / unlocks | Broad loop identified; full tables outstanding | PARTIAL |
-| Multiplayer / online | Only where explicitly stated in official source; platform/build validation pending | PARTIAL |
-| Accessibility / settings | Not exhaustively inspected | NOT VERIFIED |
-| Media / artwork | External reference URLs only | NOT ACQUIRED |
-| Rights / licensing | No redistribution grant established | PENDING |
-| Runtime QA | No target build tested in this repository task | NOT TESTED |
+| Core loop | See README/research | PARTIAL |
+| Modes/content | Provisional phase outline | PARTIAL |
+| Controls | Platform-specific capture incomplete | NOT VERIFIED |
+| Progression | Broad loop identified | PARTIAL |
+| Online/service | Edition/build and live status need validation | PARTIAL |
+| Accessibility/settings | Not exhaustively inspected | NOT VERIFIED |
+| Media | External references only | NOT ACQUIRED |
+| Rights | Commercial reuse not established | PENDING |
+| Runtime QA | No target build tested | NOT TESTED |

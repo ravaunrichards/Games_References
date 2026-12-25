@@ -1,6 +1,6 @@
-# Image reference manifest — Dragon Quest Builders 2
+# Image manifest — Dragon Quest Builders 2
 
-No image binaries were downloaded or added in this research pass. Add one row per candidate only after confirming source URL and permitted use.
+No image binaries downloaded in this batch. Populate only after source and rights validation.
 
 ```csv
 asset_id,description,source_page_url,original_filename,format,license,commercial_use,modification,redistribution,attribution,sha256,status

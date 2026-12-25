@@ -1,15 +1,10 @@
 # Dragon Quest
 
-## Identity and scope
-- Catalogue title: Dragon Quest
-- Reference category: JRPG franchise reference entry
-- Scope rule: Franchise umbrella only; child games/remakes/ports require separate edition-specific records.
+## Scope
+This is a franchise umbrella, not one executable product. Square Enix lists multiple separate mainline entries and spin-offs. The original Dragon Quest, modern ports/remakes and Dragon Quest I & II HD-2D Remake must be separate child records. Do not merge controls, platform lists or story phases.
 
-## Verified research notes
-This catalogue label names a franchise rather than one executable game. Square Enix identifies many mainline and spin-off titles as standalone adventures sharing recurring themes and monsters. The original Dragon Quest has distinct modern ports/remakes; the 2025 Dragon Quest I & II HD-2D Remake is a separate edition/product. Never merge franchise-wide mechanics, controls or platform lists into one game build.
-
-## Core gameplay loop
-Franchise-level workflow only: resolve exact title, edition, region, platform and build; then document that product's exploration, party/combat, quests, progression, save and endgame loops independently. For the original game specifically, official material describes solo world exploration, towns/dungeons, treasure, turn-based menu combat and a quest against the Dragonlord.
+## Core loop
+No single franchise-wide loop. Resolve exact game/edition first. For the original title, document exploration, towns/dungeons, treasure, turn-based menu combat and Dragonlord quest only as its own product.
 
 ## Completion gate
-This is a research reference, not a playable game build. Do not mark complete until exact build, all modes/chapters, verified controls, licensed assets, provenance, checksums, accessibility, and QA evidence are attached.
+Research reference only. Do not mark complete until exact edition/build, exhaustive modes and phases, verified controls, accessibility, licensed media, provenance, checksums and runtime QA are evidenced.

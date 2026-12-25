@@ -1,17 +1,14 @@
 # Rights review — Dragon Quest Builders 2
 
-## Current disposition
-Square Enix product images and media are copyrighted reference material. No redistribution or modification permission established; keep external source URLs and pending rights review.
+Official product pages, trailers and storefront galleries are discovery references, not blanket licences. Do not rip or rehost proprietary artwork, logos, screenshots, character likenesses, music or game files.
 
 - Media status: EXTERNAL_REFERENCE_ONLY
 - Asset rights: PENDING
 - Commercial use: NOT VERIFIED
 - Modification: NOT VERIFIED
 - Redistribution: NOT VERIFIED
-- Downloaded original files: NONE VERIFIED IN THIS BATCH
-- SHA-256: NOT APPLICABLE until a permitted file is acquired
+- Downloaded originals: NONE VERIFIED IN THIS batch
+- SHA-256: pending lawful acquisition
 
-## Required per-asset provenance
-Original filename; source page URL; source website; description; format; licence name/version; copyright owner; required attribution; commercial-use permission; modification permission; redistribution permission; restrictions; acquisition date; SHA-256; review decision; reviewer; evidence snapshot.
-
-Do not scrape, rip or rehost proprietary game art, screenshots, logos, character likenesses, music, audio or extracted game files. Publisher/store pages are discovery references, not licences.
+## Required provenance
+Original filename; source page; source website; description; format; licence name/version; copyright owner; attribution; commercial permission; modification permission; redistribution permission; restrictions; download date; SHA-256; review status.

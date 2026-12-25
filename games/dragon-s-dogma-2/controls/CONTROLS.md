@@ -1,6 +1,6 @@
 # Controls — Dragon's Dogma 2
 
-Do not assume mappings. Verify per platform: movement, camera, interact, weapon attacks, vocation skills, guard/evade where available, item use, Pawn commands, vocation/equipment menus, map, quest log and accessibility settings.
+Map platform-specific movement, camera, interact, weapon attacks, vocation skills, defensive actions, item use, Pawn commands, equipment/vocation menus, map and quest log. Verify in-game.
 
-## Required capture matrix
-Record each platform separately: input device, default bindings, remapping, camera sensitivity, aim/assist settings where applicable, vibration, accessibility, UI navigation, pause/menu behavior, multiplayer input and known conflicts. Attach a dated capture or official manual citation for every binding. No unverified bindings are asserted in this file.
+## Capture checklist
+Record device, default bindings, remapping, sensitivity, assist options, accessibility, menus, pause, multiplayer input and known conflicts. Do not publish guessed bindings.

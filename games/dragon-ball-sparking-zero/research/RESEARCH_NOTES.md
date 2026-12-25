@@ -1,14 +1,13 @@
 # Research notes — Dragon Ball: Sparking! ZERO
 
-## Scope
-Bandai Namco and developer Spike Chunsoft describe high-speed 3D battles, a large playable roster, signature abilities and transformations, destructible/reactive arenas, story battles with perspectives for eight characters, custom battle creation/sharing, online play, offline play and tournament modes. Official pages list PS5, Xbox Series X|S and PC; later Switch/Switch 2 editions also appear in publisher materials.
+Bandai Namco/Spike Chunsoft describe 3D arena combat, large roster, character transformations, story perspectives, custom battle creation/sharing, online/offline versus and tournament modes. Edition and DLC roster must be separated.
 
-## Research method
-Prioritize publisher/developer product pages, official manuals, patch notes and platform-specific documentation. Store dated source URLs and distinguish first-party facts from community observations. The franchise umbrella entry must not be treated as a single product.
+## Research standard
+Prefer official developer/publisher product pages, manuals, patch notes and platform documentation. Record URL, access date, edition/build, platform and exact supported claims. Separate community observations from first-party facts.
 
-## Open verification questions
-- Exact supported platforms, regional editions and current build/version.
-- Complete story chapter/quest/mode inventory and optional/postgame content.
-- Current balance/system changes and online service availability.
-- Accessibility, language, save and cross-play behavior by platform.
-- Hands-on confirmation of all controls and UI flows.
+## Open verification
+- Exact edition, region, platform and current build.
+- Complete missions, modes, DLC and postgame inventory.
+- Settings, accessibility, language, save and network behavior.
+- Full roster/item/achievement/unlock tables where relevant.
+- Runtime verification against target builds.

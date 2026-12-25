@@ -1,6 +1,6 @@
-# Phase and mode index — Dragon Ball: Sparking! ZERO
+# Phase index — Dragon Ball: Sparking! ZERO
 
-Episode Battle/story perspectives; Custom Battle creation and sharing; online versus; offline versus; tournament modes and victory conditions; training/practice; character and customization progression. Exact episode branches and mode requirements remain edition/build-dependent.
+Episode Battle; Custom Battle creator and sharing; online versus; offline versus; tournament; training/practice; unlocks and customization. Exact episode branches and mode requirements require validation.
 
-## Phase evidence required
-For every phase record: stable phase ID, entry conditions, objectives, dependencies, branching outcomes, unlocks/rewards, fail/retry behavior, checkpoints, completion criteria, optional content, platform/build, and evidence source. Current outline is provisional and not exhaustive.
+## Required evidence per phase
+Stable ID; entry conditions; objectives; dependencies; branching outcomes; unlocks; fail/retry; checkpoints; completion criteria; optional content; edition/build; evidence source. Current outline is not exhaustive.

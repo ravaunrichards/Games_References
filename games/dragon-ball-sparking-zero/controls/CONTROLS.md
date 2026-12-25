@@ -1,6 +1,6 @@
 # Controls — Dragon Ball: Sparking! ZERO
 
-Platform-specific controller layout must be verified from the current in-game controls menu. Document movement, dash/step, guard, perception/counter mechanics, rush chain, ki blast, charge, skill, transformation, ultimate, target switching and menu navigation only after hands-on confirmation.
+Capture each platform's current controls menu for movement, dash/step, guard, perception/counters, rush chains, ki blasts/charge, skills, transformation, ultimate, target switching and UI.
 
-## Required capture matrix
-Record each platform separately: input device, default bindings, remapping, camera sensitivity, aim/assist settings where applicable, vibration, accessibility, UI navigation, pause/menu behavior, multiplayer input and known conflicts. Attach a dated capture or official manual citation for every binding. No unverified bindings are asserted in this file.
+## Capture checklist
+Record device, default bindings, remapping, sensitivity, assist options, accessibility, menus, pause, multiplayer input and known conflicts. Do not publish guessed bindings.

@@ -1,6 +1,6 @@
 # Asset manifest — Dragon Ball FighterZ
 
-No assets are approved for bundling yet. Keep original and processed assets in separate directories after lawful acquisition. Store metadata, licence, attribution, checksums, rejected files and version history. Reject files without verifiable provenance or explicit required permissions.
+No assets approved for bundling. Keep original and processed assets separate; retain metadata, licences, attribution, checksums, rejected files and version history.
 
 ```csv
 asset_id,asset_type,original_filename,source_page_url,source_website,description,format,license_name,license_version,copyright_owner,attribution,commercial_use,modification,redistribution,restrictions,download_date,sha256,review_status

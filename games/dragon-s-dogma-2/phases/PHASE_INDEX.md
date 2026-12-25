@@ -1,6 +1,6 @@
-# Phase and mode index — Dragon's Dogma 2
+# Phase index — Dragon's Dogma 2
 
-Character creation; early exploration and vocation onboarding; Vermund quest progression; Battahl progression; main story convergence; postgame/endgame state; vocation mastery and optional quests. This is a provisional high-level structure; exact quest order and alternate outcomes need in-game verification.
+Character creation; vocation onboarding; Vermund; Battahl; converging main story; postgame/endgame; vocation progression and optional quests. Exact quest order, endings and postgame branches require direct playthrough verification.
 
-## Phase evidence required
-For every phase record: stable phase ID, entry conditions, objectives, dependencies, branching outcomes, unlocks/rewards, fail/retry behavior, checkpoints, completion criteria, optional content, platform/build, and evidence source. Current outline is provisional and not exhaustive.
+## Required evidence per phase
+Stable ID; entry conditions; objectives; dependencies; branching outcomes; unlocks; fail/retry; checkpoints; completion criteria; optional content; edition/build; evidence source. Current outline is not exhaustive.

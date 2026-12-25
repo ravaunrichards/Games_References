@@ -1,6 +1,6 @@
-# Phase and mode index — Dragon Ball FighterZ
+# Phase index — Dragon Ball FighterZ
 
-Training/tutorial; Story Mode chapters and route encounters; Arcade; Ranked Match; Casual Match; Party Match; Arena/Lobby activities; local versus; tournament/online events. Exact submenus and current matchmaking availability require build verification.
+Training/tutorial; Story mode; Arcade; Ranked; Casual; Party Match; Arena/lobby activities; local versus; online events. Exact chapter and unlock details need build-level capture.
 
-## Phase evidence required
-For every phase record: stable phase ID, entry conditions, objectives, dependencies, branching outcomes, unlocks/rewards, fail/retry behavior, checkpoints, completion criteria, optional content, platform/build, and evidence source. Current outline is provisional and not exhaustive.
+## Required evidence per phase
+Stable ID; entry conditions; objectives; dependencies; branching outcomes; unlocks; fail/retry; checkpoints; completion criteria; optional content; edition/build; evidence source. Current outline is not exhaustive.

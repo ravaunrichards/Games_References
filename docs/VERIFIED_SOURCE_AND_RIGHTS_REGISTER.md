@@ -31,3 +31,18 @@ Do not treat a public press page, official gallery, Steam store page or fan poli
 - Dragon's Dogma 2 — source verification not completed to the required first-party standard in this batch; record remains conservative. Capcom assets not cleared.
 
 All Batch 32 media: EXTERNAL_REFERENCE_ONLY. Asset rights: PENDING. Commercial use, modification and redistribution are NOT VERIFIED. No proprietary assets downloaded.
+
+## Batch 32/33 source and rights notes
+
+- Dragon Ball FighterZ — Bandai Namco official product materials; Arc System Works and 3v3 team fighting features. No asset reuse licence established.
+- Dragon Ball: Sparking! ZERO — Bandai Namco/Spike Chunsoft official product materials; arena combat, story and custom battle features. No asset reuse licence established.
+- Dragon Quest — Square Enix franchise index; franchise umbrella only. Each entry/remake/port needs separate source and rights review.
+- Dragon Quest Builders 2 — Square Enix official product information; building, campaign and multiplayer reference. No asset reuse licence established.
+- Dragon's Dogma 2 — PlayStation and Steam official store product pages; CAPCOM, single-player action RPG, Arisen/Pawn/vocation and kingdom features. Store art remains copyrighted.
+- Dreams — PlayStation official product page; Media Molecule, DreamShaping, DreamSurfing and Art's Dream. No media reuse licence established.
+- Dying Light — Techland official support page; first-person survival, parkour, day/night, crafting, co-op and asymmetric mode. No asset reuse licence established.
+- Dying Light 2 — Techland official site/support; parkour, city choices, day/night, co-op and edition boundaries. No asset reuse licence established.
+- EA SPORTS FC — EA franchise/brand umbrella; not one game build. No blanket media reuse rights.
+- EA SPORTS FC 24 — EA official press release and Pitch Notes; modes, platform scope, HyperMotionV, PlayStyles, Ultimate Team Evolutions, Career and Clubs. No asset reuse licence established.
+
+All entries: media external-reference-only; commercial use, modification and redistribution remain unverified. No proprietary game images were downloaded.

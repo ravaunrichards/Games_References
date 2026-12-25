@@ -1,14 +1,13 @@
 # Research notes — Dragon Ball FighterZ
 
-## Scope
-Bandai Namco identifies Arc System Works as developer; official feature set includes 3v3 tag/support combat, aerial combos, destructible stages, a dedicated Android 21 story scenario, ranked matches, interactive lobbies and six-player Party Match. Edition and DLC inventory must be treated separately from base game.
+Bandai Namco's official materials identify Arc System Works as developer and describe 3v3 team battles, assists, aerial combos, dramatic stage effects, Story, ranked/casual online play and Party Match. Distinguish base roster from separately sold DLC.
 
-## Research method
-Prioritize publisher/developer product pages, official manuals, patch notes and platform-specific documentation. Store dated source URLs and distinguish first-party facts from community observations. The franchise umbrella entry must not be treated as a single product.
+## Research standard
+Prefer official developer/publisher product pages, manuals, patch notes and platform documentation. Record URL, access date, edition/build, platform and exact supported claims. Separate community observations from first-party facts.
 
-## Open verification questions
-- Exact supported platforms, regional editions and current build/version.
-- Complete story chapter/quest/mode inventory and optional/postgame content.
-- Current balance/system changes and online service availability.
-- Accessibility, language, save and cross-play behavior by platform.
-- Hands-on confirmation of all controls and UI flows.
+## Open verification
+- Exact edition, region, platform and current build.
+- Complete missions, modes, DLC and postgame inventory.
+- Settings, accessibility, language, save and network behavior.
+- Full roster/item/achievement/unlock tables where relevant.
+- Runtime verification against target builds.
