@@ -5,9 +5,9 @@ Last updated: 2026-12-25
 ## Catalogue status
 
 - Total catalogue entries: **487**
-- `RESEARCHED_PARTIAL`: **18**
+- `RESEARCHED_PARTIAL`: **22**
 - `SOURCES_FOUND`: **4**
-- `UNRESEARCHED`: **465**
+- `UNRESEARCHED`: **461**
 - `RESEARCHED_VERIFIED` or `RESEARCHED_COMPLETE`: **0**
 
 These are research counts, not implementation counts. The 487 folders contain reference scaffolding; a folder does not mean a full game inspection, a complete asset collection or a playable GameWave implementation.
