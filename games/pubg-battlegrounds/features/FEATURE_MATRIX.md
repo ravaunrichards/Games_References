@@ -1,22 +1,20 @@
-# Feature matrix — Pubg Battlegrounds
+# Feature matrix — PUBG: Battlegrounds
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+**Status:** PARTIAL. `Verified` means supported by a cited primary source; `Not yet researched` is intentionally not a negative claim.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature area | Status | Verified description | Evidence | Gamewave research implication |
+| --- | --- | --- | --- | --- |
+| Player count / objective | Verified | Up to 100 players; last survivor/team wins. | Official PUBG overview | Use server-authoritative match state and explicit player limits. |
+| Match teams | Verified | Solo, Duo and Squad are listed. | Official PUBG overview | Make party size and matchmaking rules explicit. |
+| Looting / equipment | Verified | Scavenge map-spawned weapons, armour and other items; supply boxes contain higher-level items. | Official PUBG overview | Create a balanced original loot economy. |
+| Safe-area pressure | Verified | Blue Zone shrinks and damages players outside the zone. | Official PUBG overview | Server-authoritative zone timing and damage. |
+| Vehicles | Verified | Cars, boats and gliders provide strategic traversal options. | Official PUBG overview | Use original vehicles and validated vehicle physics. |
+| Training | Verified | Practice includes weapon/equipment use, parachuting and driving. | Official PUBG overview | Add a safe practice range and vehicle training. |
+| Controls | Partial | PC keyboard/mouse basics published; complete controller and console bindings not researched. | PUBG Support | Implement remapping and preserve input-device context. |
+| Ranked / esports / progression | Not yet researched | Not established by the pages reviewed. | Pending official sources | Do not infer progression structure. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Research and implementation safeguards
+- Separate verified public facts from implementation assumptions.
+- Do not attempt to reproduce closed-source backend or anti-cheat internals from black-box observations.
+- Translate genre-level design patterns into original Gamewave mechanics.
+- Validate performance, online fairness, accessibility, abuse resistance, persistence and recovery in the actual Gamewave build.

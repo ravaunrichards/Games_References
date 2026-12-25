@@ -1,21 +1,15 @@
-# Phase and content index — Fortnite
+# Phase and gameplay index — Fortnite
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** PARTIAL. Rows below are high-level phases supported by official sources; this is not a full mission/map/level index.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase / mode / progression | Observed scope | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Lobby and mode selection | Select Battle Royale / Zero Build / Ranked where available | Official mode page and in-game settings | Verified at mode-description level |
+| 02 | Match entry and drop | Enter the live island and select landing position | Official Battle Royale page | Core loop; exact current transport/phase details need build capture |
+| 03 | Loot and loadout | Find and manage match equipment | Official Battle Royale description | Core loop; specific weapon/item roster not catalogued |
+| 04 | Storm and rotations | Move and reposition as the Storm closes the safe area | Official Battle Royale page | Verified |
+| 05 | Combat and endgame | Outmaneuver opponents and survive to last player/team | Official Battle Royale page | Verified |
+| 06 | Results and ranked progress | Record match placement and eliminations in Ranked | Official Battle Royale page | Verified at mode-description level |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirements
+List every applicable story mission, quest, chapter, map, region, biome, arena, track, match variant, level, mode, ranked tier, expansion, boss, finale and ending. Where no linear campaign exists, index sandbox loops, mode variants, world states and player progression instead. Keep separate indexes for remasters, expansions, editions and platforms when they differ. Each entry must have a primary source, edition/build, review date and factual description. Do not mark complete based on this summary table.

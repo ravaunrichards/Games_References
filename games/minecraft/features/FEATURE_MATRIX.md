@@ -1,22 +1,20 @@
 # Feature matrix — Minecraft
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+**Status:** PARTIAL. `Verified` means supported by a cited primary source; `Not yet researched` is intentionally not a negative claim.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature area | Status | Verified description | Evidence | Gamewave research implication |
+| --- | --- | --- | --- | --- |
+| Sandbox world | Verified | Open-ended world with no required single objective; exploration and building are player-directed. | Official Minecraft guide | Design emergent goals and saveable player-created worlds. |
+| Blocks / gathering | Verified | Break, collect, place and use blocks to reshape the environment. | Official Minecraft guide | Use original block sets and world-generation logic. |
+| Crafting / tools | Verified | Combine resources to create tools and structures. | Official guide | Implement recipes, resource dependencies and readable crafting UI. |
+| Survival mode | Verified | Health/hunger/resource management and hostile mob threat. | Official game modes help | Balance survival systems transparently. |
+| Creative mode | Verified | Unlimited resources, flight, immunity to damage and instant block destruction. | Official game modes help | Offer a separate creative sandbox with safe permissions. |
+| Hardcore / Adventure / Spectator | Verified | Official help documents one-life, creator-controlled interaction and observation-only modes. | Official game modes help | Do not assume all modes available identically across every edition. |
+| Multiplayer / cross-play | Partial | Official pages state multiplayer/community worlds and cross-play; edition compatibility specifics not mapped. | Official About Minecraft page | Research server types, cross-play boundaries and account requirements per edition. |
+| Controls / platform variants | Not yet researched | No unified binding table included in this source batch. | Pending platform-specific sources | Build per-platform input abstraction and custom remapping. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Research and implementation safeguards
+- Separate verified public facts from implementation assumptions.
+- Do not attempt to reproduce closed-source backend or anti-cheat internals from black-box observations.
+- Translate genre-level design patterns into original Gamewave mechanics.
+- Validate performance, online fairness, accessibility, abuse resistance, persistence and recovery in the actual Gamewave build.

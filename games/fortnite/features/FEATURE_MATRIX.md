@@ -1,22 +1,19 @@
 # Feature matrix — Fortnite
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+**Status:** PARTIAL. `Verified` means supported by a cited primary source; `Not yet researched` is intentionally not a negative claim.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature area | Status | Verified description | Evidence | Gamewave research implication |
+| --- | --- | --- | --- | --- |
+| Core loop | Verified | Drop into an evolving Battle Royale island, loot, fight/reposition and survive the Storm. | Official Battle Royale page | Create an original match loop; do not copy island design or weapon assets. |
+| Zero Build | Verified | A Battle Royale variant without building mechanics. | Official Battle Royale page | Offer an original no-build ruleset only if independently designed. |
+| Ranked | Verified | Competitive mode rewards eliminations and strong placement through rank progression. | Official Battle Royale page | Build transparent rank rules and anti-cheat. |
+| Controls | Partial | Settings are input-device-specific; keyboard binds can be changed; mode changes available options. | Epic support pages | Use per-device mappings with remapping and conflict validation. |
+| Maps / seasonal content | Partial | Official mode describes an evolving island; full current map/POI inventory not catalogued. | Official Battle Royale page | Do not present a season map list as complete. |
+| Characters / cosmetics / inventory | Not yet researched | Current catalogue and item rules not captured. | Pending official sources | Original Gamewave characters and cosmetic items unless licensed. |
+| Matchmaking / network / anti-cheat | Not yet researched | Public pages reviewed do not document implementation details. | Pending technical sources | Use authenticated authoritative servers; do not infer Epic backend design. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Research and implementation safeguards
+- Separate verified public facts from implementation assumptions.
+- Do not attempt to reproduce closed-source backend or anti-cheat internals from black-box observations.
+- Translate genre-level design patterns into original Gamewave mechanics.
+- Validate performance, online fairness, accessibility, abuse resistance, persistence and recovery in the actual Gamewave build.

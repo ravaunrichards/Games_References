@@ -1,27 +1,27 @@
-# Rights review — Pubg Battlegrounds
+# Rights review — PUBG: Battlegrounds
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+**Decision:** `EXTERNAL_REFERENCE_ONLY`; local copying and commercial redistribution are not approved.
+**Review date:** 2026-12-25
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
+## Rights-holder and material review
+The title and its product identity are associated with the publisher/developer named in the official source register. Protected content may include title logos, trademarks, characters, environments, maps, UI, distinctive art direction, animations, models, textures, vehicles/equipment depictions, cinematics, voice, music, sound effects, and code. The absence of a clear rights statement on a public page is not permission.
+
+## Evidence reviewed
+- PUBG — Game Overview: https://www.pubg.com/en/game-info/overview
+- PUBG Support — What are the basic game commands?: https://support.pubg.com/hc/en-us/articles/360002074913-What-are-the-basic-game-commands
+
+## Current decision
+PUBG/KRAFTON protected game identity, maps, weapons, character designs, UI, imagery, audio and other content remain publisher-owned or controlled. Official overview and support pages are factual references only. No commercial-game files or publisher media have been downloaded. Obtain explicit commercial rights before reproducing protected assets; otherwise create original Gamewave content.
+
+## Acquisition checklist
+- [ ] Exact rights holder identified for each proposed asset.
+- [ ] Exact file/page and creator identified.
+- [ ] Licence name/version and full terms saved.
+- [ ] Commercial-use, modification, display, distribution and sublicensing rights checked.
+- [ ] Third-party trademarks, likenesses, music and embedded material separately cleared.
 - [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+- [ ] Written permission attached where the licence does not clearly grant the intended use.
+- [ ] SHA-256 and original filename recorded for every approved local file.
+- [ ] Independent rights review completed before public release.
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
-
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+No image, audio, model, texture, executable, source-code or other proprietary game asset was acquired for this title in this research batch.

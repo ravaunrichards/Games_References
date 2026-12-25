@@ -1,77 +1,54 @@
 # Fortnite
 
 - **Reference ID:** `fortnite`
-- **Reference categories:** battle-royale
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** battle-royale
+- **Research status:** `RESEARCHED_PARTIAL` (verified primary sources; full scope not complete)
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY` — no publisher-owned images downloaded
+- **Asset rights:** `PENDING` — no commercial asset reuse permission established
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Fortnite's Battle Royale experience is a session-based last-player-standing competition. The official Epic mode page describes an evolving island, 99 other players, the Storm, and variants including Zero Build and Ranked. Fortnite also has a broader creator ecosystem; this record focuses on Battle Royale evidence and does not claim a complete catalogue of every Fortnite experience.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Verified gameplay loop
+1. Select a mode and queue from the lobby.
+2. Enter a match and choose a landing approach.
+3. Loot equipment and manage positioning as the safe area changes under Storm pressure.
+4. Engage, evade or reposition while the playable area contracts.
+5. Survive to the final players and reach the match result screen.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified features
+- Battle Royale: last-player-standing survival loop.
+- Zero Build: official variant removes building mechanics; combat and positioning still matter.
+- Ranked: placement and eliminations contribute to competitive progression as described on the official mode page.
+- Control configuration is separated by input device and can vary by selected mode.
+- PC/console and mobile have different routes to the in-game controls help.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Fortnite%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Fortnite%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls and settings evidence
+Epic's current support guidance says PC/Mac uses Esc to open the in-match menu, PlayStation uses Options, Xbox uses Menu, and Switch uses +. Open Settings and choose the tab matching the input device (keyboard/mouse or controller). The available settings can depend on the active game mode. Keyboard keybinds are found under the Keyboard Controls tab; mobile users can open Controls Help from the profile/menu UI. Exact default bindings should be captured from the current game build and must not be guessed from third-party layouts.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official primary-source register
+- **Epic Games — Battle Royale** — https://www.fortnite.com/@epic/battle-royale
+  - Type: Official mode/product page
+  - Evidence: Battle Royale loop, 99 opponents, Storm, last-player-standing objective, Zero Build and Ranked variants.
+- **Epic Games Support — How can I change my Fortnite controls on PC or console?** — https://www.epicgames.com/help/c-1/a10326284
+  - Type: Official support
+  - Evidence: Control settings path, input-device-specific tabs, platform menu access and mode-dependent options.
+- **Epic Games Support — How Do I Change My Keybinds in Fortnite?** — https://www.epicgames.com/help/c-34254770/c-33726977/a12569045?lang=en-US
+  - Type: Official support
+  - Evidence: Keyboard Controls tab and editable keybinds.
+- **Epic Games Support — What are the controls on Fortnite for iOS/Android?** — https://www.epicgames.com/help/c-34254770/c-5719350646299/a11024038
+  - Type: Official support
+  - Evidence: Mobile Controls Help location.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## Research limitations
+Official core mode and control-navigation sources verified; exact current key mapping, full experience inventory, full maps/items/cosmetics, multiplayer technical design, media rights and full phase capture remain incomplete.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Gamewave implementation direction
+Use this title to study the genre-level experience, interaction patterns, quality bar, pacing, game loop and systems. Gamewave must have original names, scripts, maps, environments, characters, vehicles, creatures, models, textures, audio, animation, UI and code. Do not copy the title's distinctive expression, content files or brand assets. Any reuse of protected identity or assets requires a specific commercial licence or written permission that covers Gamewave's intended use and distribution.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Media and asset status
+Official pages are linked as external references. This repository does not contain downloaded publisher imagery, gameplay footage, models, textures, music, voice, sound effects or executable game content for this title. See the image manifest and rights review before considering any acquisition.
 
-## Required child folders
-```
-fortnite/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+## Completion gate
+This title is **not complete**. The partial research status means that a limited set of primary sources has been reviewed. The following remain open: complete title/edition/platform coverage; complete menu and settings capture; all game phases/maps/missions/levels; complete controls per device; complete entity/asset inventories; version history; approved images/media; verified asset licences; and independent review.

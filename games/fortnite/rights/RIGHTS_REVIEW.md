@@ -1,27 +1,29 @@
 # Rights review — Fortnite
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+**Decision:** `EXTERNAL_REFERENCE_ONLY`; local copying and commercial redistribution are not approved.
+**Review date:** 2026-12-25
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
+## Rights-holder and material review
+The title and its product identity are associated with the publisher/developer named in the official source register. Protected content may include title logos, trademarks, characters, environments, maps, UI, distinctive art direction, animations, models, textures, vehicles/equipment depictions, cinematics, voice, music, sound effects, and code. The absence of a clear rights statement on a public page is not permission.
+
+## Evidence reviewed
+- Epic Games — Battle Royale: https://www.fortnite.com/@epic/battle-royale
+- Epic Games Support — How can I change my Fortnite controls on PC or console?: https://www.epicgames.com/help/c-1/a10326284
+- Epic Games Support — How Do I Change My Keybinds in Fortnite?: https://www.epicgames.com/help/c-34254770/c-33726977/a12569045?lang=en-US
+- Epic Games Support — What are the controls on Fortnite for iOS/Android?: https://www.epicgames.com/help/c-34254770/c-5719350646299/a11024038
+
+## Current decision
+Epic Games owns or controls the Fortnite game identity and protected assets. The public product/support pages are used as factual research sources only. No publisher screenshot, map, character, skin, logo, UI, audio, model, animation or code has been copied into this repository. Commercial reuse or redistribution requires a separate licence/permission; Gamewave implementation must use original content.
+
+## Acquisition checklist
+- [ ] Exact rights holder identified for each proposed asset.
+- [ ] Exact file/page and creator identified.
+- [ ] Licence name/version and full terms saved.
+- [ ] Commercial-use, modification, display, distribution and sublicensing rights checked.
+- [ ] Third-party trademarks, likenesses, music and embedded material separately cleared.
 - [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+- [ ] Written permission attached where the licence does not clearly grant the intended use.
+- [ ] SHA-256 and original filename recorded for every approved local file.
+- [ ] Independent rights review completed before public release.
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
-
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+No image, audio, model, texture, executable, source-code or other proprietary game asset was acquired for this title in this research batch.

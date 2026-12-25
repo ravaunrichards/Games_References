@@ -1,21 +1,16 @@
-# Phase and content index — Cyberpunk 2077
+# Phase and gameplay index — Cyberpunk 2077
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** PARTIAL. Rows below are high-level phases supported by official sources; this is not a full mission/map/level index.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase / mode / progression | Observed scope | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Character / story introduction | Establish V, the implant job and key narrative premise | Official product page | Synopsis verified; exact opening sequence/quest list not mapped |
+| 02 | Night City exploration | Explore districts, city spaces and Badlands | Official product page | Verified broad world structure |
+| 03 | Gigs and story activities | Take gigs and pursue story objectives | Official product page | Verified broad activity types |
+| 04 | Character build progression | Develop playstyle through attributes, perks, weapons, hacking and cyberware | Official product page and Update 2.0 planner | Verified broad systems; full skill trees not transcribed |
+| 05 | Combat approaches | Gunplay, ranged attacks, stealth and hacking | Official product page | Verified |
+| 06 | Phantom Liberty / Dogtown | Spy-thriller expansion missions, new skill tree and gear | Official Phantom Liberty page | Verified expansion-level scope |
+| 07 | Story outcomes / endings | Player choices affect story and people around V | Official product page | Outcome catalogue and ending variants not mapped |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirements
+List every applicable story mission, quest, chapter, map, region, biome, arena, track, match variant, level, mode, ranked tier, expansion, boss, finale and ending. Where no linear campaign exists, index sandbox loops, mode variants, world states and player progression instead. Keep separate indexes for remasters, expansions, editions and platforms when they differ. Each entry must have a primary source, edition/build, review date and factual description. Do not mark complete based on this summary table.

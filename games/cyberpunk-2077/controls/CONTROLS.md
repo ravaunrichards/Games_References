@@ -1,24 +1,24 @@
-# Controls and configurations — Cyberpunk 2077
+# Controls and settings — Cyberpunk 2077
 
-**Research status:** UNRESEARCHED
+**Status:** PARTIAL. Only entries supported by the official source register are marked verified.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / input | Verified information | Evidence / limitation |
+| --- | --- | --- |
+| PC keyboard/mouse | No binding table captured in this batch; verify directly in the current game's Controls menu. | Pending official patch-specific capture. |
+| PlayStation controller | No full verified mapping captured. | Pending controller mapping capture. |
+| Xbox controller | No full verified mapping captured. | Pending controller mapping capture. |
+| Driving / combat / hacking | Separate contextual mappings and settings must be captured; do not infer from generic FPS defaults. | Pending. |
+| Accessibility / remapping | Not yet comprehensively sourced. | Record current patch's accessibility and input options. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
+## Required capture for completion
+- Movement and camera.
+- Primary/secondary interaction and action buttons.
+- Combat, aiming, defence, abilities or genre-specific actions.
+- Vehicle, mount or traversal actions where present.
+- Menu, map, inventory, objective, pause and communication controls.
+- Hotbar, quick slots, shortcuts and contextual interactions where present.
+- Sensitivity, inversion, dead zones, hold/toggle behavior and accessibility.
+- Full remapping, duplicate-binding validation and reset-to-default behavior.
+- Exact platform, edition, patch/build and input-device model.
 
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+Do not copy a control table from a different edition or platform. Capture and verify all remaining mappings from the exact current build before declaring the controls reference complete.

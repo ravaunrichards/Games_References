@@ -1,77 +1,53 @@
 # Cyberpunk 2077
 
 - **Reference ID:** `cyberpunk-2077`
-- **Reference categories:** open-world
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** open-world
+- **Research status:** `RESEARCHED_PARTIAL` (verified primary sources; full scope not complete)
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY` — no publisher-owned images downloaded
+- **Asset rights:** `PENDING` — no commercial asset reuse permission established
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Cyberpunk 2077 is a first-person open-world role-playing action game set in Night City. The official product page describes V's mercenary story, gigs, a world with player-directed exploration, and different combat approaches built around weapons, hacking and cyberware. Phantom Liberty adds a spy-thriller storyline in Dogtown with missions, equipment and a Relic skill tree.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Verified gameplay loop
+1. Create/define V and progress through the story and open-world activities.
+2. Explore Night City districts and the Badlands, take gigs and pursue main/side objectives.
+3. Develop a build through attributes, perks, weapons, hacking skills and cyberware.
+4. Approach encounters through direct gunplay, ranged attacks, stealth or hacking combinations.
+5. Drive/traverse the city, interact with characters and make choices that influence story outcomes.
+6. With Phantom Liberty, enter Dogtown and undertake the expansion's espionage storyline and dynamic missions.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified features
+- First-person open-world city with districts and surrounding Badlands.
+- Main character V pursues a high-stakes implant job; choices affect story and relationships.
+- Combat approaches include direct gunplay, ranged engagement, stealth and hacking.
+- Character build progression uses skills/perks, weapons and cyberware implants.
+- Update 2.0 redesigned perks and skill trees to emphasize more impactful playstyle changes.
+- Phantom Liberty adds Dogtown, a spy-thriller campaign, dynamic missions/gigs and a Relic skill tree.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Cyberpunk%202077%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Cyberpunk%202077%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls and settings evidence
+The current official pages consulted describe gameplay systems but do not expose a reliable full control table. No PC, controller or console binding is asserted here. Capture the live in-game Controls menu separately for PC keyboard/mouse, PlayStation and Xbox; verify driving, combat, quickhacking, inventory, dialogue, photo mode, accessibility and remapping in the exact patch.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official primary-source register
+- **Cyberpunk 2077 — Official game page** — https://www.cyberpunk.net/us/en/cyberpunk-2077
+  - Type: Official product page
+  - Evidence: V's story premise, open-world Night City, gigs, combat paths, hacking, implants and Phantom Liberty expansion.
+- **Cyberpunk 2077 — Build Planner / Update 2.0 overview** — https://www.cyberpunk.net/en/news/48958/build-planner-craft-your-cyberpunk-2077-and-phantom-liberty-builds
+  - Type: Official news / gameplay design
+  - Evidence: Update 2.0 perk/skill-tree redesign, build flexibility, attribute/perk respec details.
+- **Cyberpunk 2077 — Phantom Liberty** — https://www.cyberpunk.net/es/en/phantom-liberty
+  - Type: Official expansion page
+  - Evidence: Dogtown setting, espionage premise, missions, new skill tree, weapons and cyberware.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## Research limitations
+Official story premise, city structure, gigs, combat alternatives, hacking/cyberware, Update 2.0 build-system changes and Phantom Liberty/Dogtown scope verified. Exact quest/ending index, full perk trees, gear/vehicle lists, current controls, UI settings, accessibility, performance and patch-level differences remain incomplete.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Gamewave implementation direction
+Use this title to study the genre-level experience, interaction patterns, quality bar, pacing, game loop and systems. Gamewave must have original names, scripts, maps, environments, characters, vehicles, creatures, models, textures, audio, animation, UI and code. Do not copy the title's distinctive expression, content files or brand assets. Any reuse of protected identity or assets requires a specific commercial licence or written permission that covers Gamewave's intended use and distribution.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Media and asset status
+Official pages are linked as external references. This repository does not contain downloaded publisher imagery, gameplay footage, models, textures, music, voice, sound effects or executable game content for this title. See the image manifest and rights review before considering any acquisition.
 
-## Required child folders
-```
-cyberpunk-2077/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+## Completion gate
+This title is **not complete**. The partial research status means that a limited set of primary sources has been reviewed. The following remain open: complete title/edition/platform coverage; complete menu and settings capture; all game phases/maps/missions/levels; complete controls per device; complete entity/asset inventories; version history; approved images/media; verified asset licences; and independent review.
