@@ -1,28 +1,27 @@
-# Research notes — Doom
+# DOOM — research notes
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Identity
+- Developer: id Software
+- Publisher: Bethesda Softworks
+- Category: First-person shooter; action
+- Edition boundary: Catalogue entry is the DOOM (2016) reboot unless the user selects another edition; keep 1993 DOOM, DOOM II, DOOM 3 and later releases separate.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Research synthesis
+The 2016 DOOM reboot is a fast-paced first-person shooter set around a demonic invasion of the Union Aerospace Corporation facility on Mars. The player fights through a single-player campaign using firearms, movement and close-range finishing attacks. The Steam listing also identifies multiplayer modes and SnapMap user-created content in its release feature set.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay loop
+Move through combat arenas → locate weapons, ammunition, armor and health → engage demon groups using weapon selection, movement and melee finishers → complete combat and exploration objectives → unlock upgrades and progress through campaign missions → replay missions or use supported arcade/multiplayer/editor modes.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Mechanics and limits
+The official store description identifies the Mars UAC setting, campaign, weapon arsenal, fast movement, advanced melee, Ultra-Nightmare permadeath, Arcade Mode, Photo Mode, multiplayer and SnapMap. The Nintendo listing is a separate port and confirms its own campaign/multiplayer feature set. Exact map list, weapon upgrades, rune challenges, multiplayer playlists and SnapMap availability vary by patch/platform and require direct build inventory.
+
+## Primary source
+- https://store.steampowered.com/app/379720/DOOM/
+- Search evidence: turn964912search8; turn964912search2
+
+## Open research
+- Exact build and platform target.
+- Exhaustive content/mode/quest/stage inventory.
+- Full controls, settings and accessibility.
+- Multiplayer, save, progression and entitlement behavior where relevant.
+- Hands-on runtime validation and evidence.

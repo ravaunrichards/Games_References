@@ -1,22 +1,15 @@
-# Feature matrix — Dota 2
+# Dota 2 — feature matrix
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+| Area | Evidence / scope | Status |
+|---|---|---|
+| Core experience | A free-to-play 5v5 multiplayer action strategy game. Two teams compete on a shared battlefield, selecting heroes with distinct abilities and roles, collecting resources, purchasing items and coordinating to destroy the opposing Ancient. Valve's official site identifies a large hero pool and ongoing gameplay updates; its current patch/event information changes over time. | PARTIAL |
+| Main mechanics | Core systems include 5v5 teams, hero abilities, roles, lanes, creeps, towers, neutral objectives, gold/XP, item builds, vision, drafting and matchmaking. Valve's official site includes current patch notes and hero listings; do not hardcode a supposedly permanent hero count, map state, item list, neutral objective, or event feature without patch-tagged evidence. Heroes are free to play; cosmetics are collectible purchases. | PARTIAL |
+| Content/progression | Pre-match queue and matchmaking; draft/pick/ban; laning; mid-game rotations and objective control; late-game team fights and high-ground siege; Ancient destruction; post-match results. Alternate modes, events, ranked/unranked and tournament features must be separately recorded with patch/version and region. | PARTIAL |
+| Controls/settings | PC keyboard/mouse baseline. Record camera pan/edge scroll, select hero, unit control, move/attack/stop/hold, ability hotkeys, item hotkeys, quick-buy, courier, shop, scoreboard, chat/pings, map and spectator controls. Verify keybind customization, unit-specific bindings, accessibility and input options from current client settings. | NOT VERIFIED |
+| Accessibility | Must be inspected on selected build | NOT VERIFIED |
+| Online/multiplayer | Edition/patch dependent | PARTIAL |
+| Platform/performance | Requires target-device testing | NOT TESTED |
+| Media and rights | Valve owns Dota 2 code, branding, characters, art and game content; community workshop submissions have their own terms. Do not copy hero portraits, models, voice lines, music, UI or maps without appropriate permission. Store links and official hero pages do not grant commercial reuse. | PENDING |
+| GameWave runtime QA | Not performed by this reference research | NOT TESTED |
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+Do not claim complete parity with the commercial game without implementation and runtime QA.

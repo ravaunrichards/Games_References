@@ -1,28 +1,27 @@
-# Research notes — Donkey kong
+# Donkey Kong — research notes
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Identity
+- Developer: Nintendo (series; individual titles have distinct development teams)
+- Publisher: Nintendo (title-specific exceptions must be checked)
+- Category: Nintendo; platform; arcade
+- Edition boundary: Catalogue entry is a franchise/family label, not a single game. This reference defines the franchise boundary and uses Donkey Kong Country: Tropical Freeze only as an official example; individual games need separate edition records.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Research synthesis
+Donkey Kong is a Nintendo game franchise spanning arcade-style platform games and side genres. The series includes distinct eras and subseries, so level structure, playable characters, mechanics and multiplayer features vary by title. Nintendo's official Tropical Freeze manual describes an island-based platform adventure with traps and puzzles, and optional local cooperative characters.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay loop
+Select a specific Donkey Kong title and mode → choose character or profile where supported → traverse stages/boards/races or other title-specific playfields → collect items and complete objectives → defeat stage hazards/enemies or achieve the mode's win condition → unlock subsequent content and track progress.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Mechanics and limits
+Do not flatten Donkey Kong arcade, Donkey Kong Country, Donkey Kong Land, Mario vs. Donkey Kong, rhythm/racing/party spin-offs into one mechanics sheet. Tropical Freeze includes island/world progression, platforming, hazards, puzzles and character-specific movement helpers; other titles differ. The exact GameWave target must be named before exact level counts, moves, modes or controls are asserted.
+
+## Primary source
+- https://www.nintendo.com/
+- Search evidence: turn428393search18
+
+## Open research
+- Exact build and platform target.
+- Exhaustive content/mode/quest/stage inventory.
+- Full controls, settings and accessibility.
+- Multiplayer, save, progression and entitlement behavior where relevant.
+- Hands-on runtime validation and evidence.

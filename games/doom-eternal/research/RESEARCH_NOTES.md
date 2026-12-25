@@ -1,28 +1,27 @@
-# Research notes — Doom eternal
+# DOOM Eternal — research notes
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Identity
+- Developer: id Software
+- Publisher: Bethesda Softworks
+- Category: First-person shooter; action
+- Edition boundary: 2020 sequel. Keep base campaign, The Ancient Gods Part One/Two, platform ports, Battlemode and later updates explicitly versioned.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Research synthesis
+A fast, aggressive first-person shooter in which the Slayer fights Hell's invasion across Earth and other dimensions. Combat is built around forward pressure, weapon switching, movement and resource recovery through specific enemy interactions. The official description identifies the Praetor Suit equipment, chainsaw ammunition recovery, flame belch armor recovery, Glory Kill health recovery and 2v1 Battlemode.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay loop
+Traverse combat spaces → identify enemy threats and weaknesses → switch weapons/mods and manage ammunition → use Glory Kills, flame belch and chainsaw to replenish health, armor and ammo → complete traversal and combat challenges → upgrade suit/weapons/runes → advance through campaign and expansion missions.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Mechanics and limits
+Bethesda confirms the Slayer's shoulder-mounted flamethrower, wrist blade, Meat Hook attachment, Double Dash, destructible demons and the resource loop. Battlemode is a 2v1 multiplayer mode with one Slayer against two player-controlled demons. The Year One Pass includes The Ancient Gods Part One and Part Two. Platform-specific content and post-launch modes must be separated.
+
+## Primary source
+- https://bethesda.net/en/game/doom
+- Search evidence: turn964912search0; turn964912search1; turn964912search7
+
+## Open research
+- Exact build and platform target.
+- Exhaustive content/mode/quest/stage inventory.
+- Full controls, settings and accessibility.
+- Multiplayer, save, progression and entitlement behavior where relevant.
+- Hands-on runtime validation and evidence.

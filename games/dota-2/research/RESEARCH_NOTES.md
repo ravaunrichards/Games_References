@@ -1,28 +1,27 @@
-# Research notes — Dota 2
+# Dota 2 — research notes
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Identity
+- Developer: Valve
+- Publisher: Valve
+- Category: MOBA; strategy; competitive multiplayer
+- Edition boundary: Current Dota 2 live-service PC version; patch, event, mode and hero data are time-sensitive and must be captured with retrieval date and patch identifier.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Research synthesis
+A free-to-play 5v5 multiplayer action strategy game. Two teams compete on a shared battlefield, selecting heroes with distinct abilities and roles, collecting resources, purchasing items and coordinating to destroy the opposing Ancient. Valve's official site identifies a large hero pool and ongoing gameplay updates; its current patch/event information changes over time.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay loop
+Queue or create lobby → select role and hero during draft → purchase starting items → lane, jungle and contest objectives → earn gold and experience → level abilities and buy items → coordinate team fights and map objectives → destroy structures and the enemy Ancient or concede → review match and return to queue.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Mechanics and limits
+Core systems include 5v5 teams, hero abilities, roles, lanes, creeps, towers, neutral objectives, gold/XP, item builds, vision, drafting and matchmaking. Valve's official site includes current patch notes and hero listings; do not hardcode a supposedly permanent hero count, map state, item list, neutral objective, or event feature without patch-tagged evidence. Heroes are free to play; cosmetics are collectible purchases.
+
+## Primary source
+- https://www.dota2.com/home
+- Search evidence: turn964912search3; turn964912search5
+
+## Open research
+- Exact build and platform target.
+- Exhaustive content/mode/quest/stage inventory.
+- Full controls, settings and accessibility.
+- Multiplayer, save, progression and entitlement behavior where relevant.
+- Hands-on runtime validation and evidence.

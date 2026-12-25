@@ -1,22 +1,15 @@
-# Feature matrix — Donkey Kong
+# Donkey Kong — feature matrix
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+| Area | Evidence / scope | Status |
+|---|---|---|
+| Core experience | Donkey Kong is a Nintendo game franchise spanning arcade-style platform games and side genres. The series includes distinct eras and subseries, so level structure, playable characters, mechanics and multiplayer features vary by title. Nintendo's official Tropical Freeze manual describes an island-based platform adventure with traps and puzzles, and optional local cooperative characters. | PARTIAL |
+| Main mechanics | Do not flatten Donkey Kong arcade, Donkey Kong Country, Donkey Kong Land, Mario vs. Donkey Kong, rhythm/racing/party spin-offs into one mechanics sheet. Tropical Freeze includes island/world progression, platforming, hazards, puzzles and character-specific movement helpers; other titles differ. The exact GameWave target must be named before exact level counts, moves, modes or controls are asserted. | PARTIAL |
+| Content/progression | Franchise-level only: arcade stages; platform-game worlds and levels; boss encounters; optional time trials/collectibles; and spin-off-specific tournaments or puzzles. Tropical Freeze has multiple islands and stages, but the exhaustive level list must be built from its own manual/build. Do not mark a franchise-wide phase list complete. | PARTIAL |
+| Controls/settings | Controls are title-specific. For a selected platformer, map movement, jump, roll/attack, grab/throw, character ability, interact, pause and co-op player actions from its official manual. For arcade/other subseries, record their distinct controls separately. No single universal Donkey Kong control map is valid. | NOT VERIFIED |
+| Accessibility | Must be inspected on selected build | NOT VERIFIED |
+| Online/multiplayer | Edition/patch dependent | PARTIAL |
+| Platform/performance | Requires target-device testing | NOT TESTED |
+| Media and rights | Nintendo and relevant co-developers own title-specific characters, artwork, music, code, level design and trademarks. The Donkey Kong label is not a licence. Nintendo manuals and store media are evidence only. Use original GameWave art and code or obtain explicit written commercial reuse rights. | PENDING |
+| GameWave runtime QA | Not performed by this reference research | NOT TESTED |
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+Do not claim complete parity with the commercial game without implementation and runtime QA.

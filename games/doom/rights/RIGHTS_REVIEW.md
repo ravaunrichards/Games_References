@@ -1,27 +1,19 @@
-# Rights review — Doom
+# DOOM — rights review
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+## Rights assessment
+DOOM and id Software assets are controlled by id Software/Bethesda; soundtrack and third-party contributions have separate rights. Steam/Nintendo product pages are not redistribution licences. Do not extract game data, textures, models, music, maps or logos for commercial GameWave use.
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Per-asset clearance checklist
+- [ ] Original filename and original download page.
+- [ ] Source website and asset description.
+- [ ] File format and technical metadata.
+- [ ] Licence name/version and copyright owner.
+- [ ] Required attribution.
+- [ ] Explicit commercial-use permission.
+- [ ] Explicit modification permission.
+- [ ] Explicit redistribution/sublicensing permission.
+- [ ] Restrictions, territory, duration and platform.
+- [ ] Download date and SHA-256.
+- [ ] Legal approval recorded.
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
-
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+**Current status: PENDING.** Do not bundle proprietary game assets without explicit rights.
