@@ -1,24 +1,27 @@
-# Controls and configurations — Call of Duty: Modern Warfare
+# Controls and settings — Call of Duty: Modern Warfare
 
-**Research status:** UNRESEARCHED
+Status: partial; exact platform-specific mappings are not asserted without direct evidence.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+## Verified interaction model
+First-person shooter input model: movement, aim, fire, reload, weapon swap, tactical/lethal equipment, interact, stance and sprint. PC keyboard/mouse and console controller layouts are distinct and customizable. Use the 2019 game's own in-game controls for exact mappings; do not substitute controls from later Modern Warfare releases.
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
+## Platform verification matrix
+| Platform/input | Current evidence | Still required |
+|---|---|---|
+| Mobile touch | Not established as universal; verify if supported for this exact title/edition. | Gestures, HUD layout, remapping, supported devices |
+| PC keyboard/mouse | PC is within scope; exact default mapping not verified. | Default bindings, remapping, sensitivity, menu navigation |
+| Controller/console | Platform-dependent; exact mappings not verified. | Button map, vibration, dead zones and supported platforms |
+| Accessibility | Not fully inventoried | Subtitles, text scaling, color options, motion/comfort and assist options |
 
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
+## Settings audit
+- [ ] Graphics/display/performance
+- [ ] Audio/music/effects/voice
+- [ ] Input mapping/sensitivity/HUD
+- [ ] Camera and interface
+- [ ] Difficulty/rules/gameplay options
+- [ ] Accessibility/comfort
+- [ ] Language/subtitles
+- [ ] Network/account/privacy
+- [ ] Save/cloud/cross-progression
 
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+Record only observed settings for the exact build and platform.

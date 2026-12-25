@@ -1,21 +1,18 @@
-# Phase and content index — Burnout paradise
+# Phase index — Burnout Paradise
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: partial; sequence is a research framework, not a claim that every phase is confirmed in every edition.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Sequence | Phase | Mechanics/content | Evidence | Verified |
+|---|---|---|---|---|
+| 01 | First launch, driver profile and tutorial | Open-world arcade driving in Paradise City. Players explore streets and mountain roads, discover jumps and shortcuts, initiate events at junctions, race rivals, perform stunts and cause vehicle takedowns/crashes. The rem | https://www.ea.com/games/burnout | Partial |
+| 02 | Paradise City free-roam exploration | Open-world arcade driving in Paradise City. Players explore streets and mountain roads, discover jumps and shortcuts, initiate events at junctions, race rivals, perform stunts and cause vehicle takedowns/crashes. The rem | https://www.ea.com/games/burnout | Partial |
+| 03 | Discover roads, shortcuts, jumps and billboards | Open-world arcade driving in Paradise City. Players explore streets and mountain roads, discover jumps and shortcuts, initiate events at junctions, race rivals, perform stunts and cause vehicle takedowns/crashes. The rem | https://www.ea.com/games/burnout | Partial |
+| 04 | Road Rage and takedown events | Open-world arcade driving in Paradise City. Players explore streets and mountain roads, discover jumps and shortcuts, initiate events at junctions, race rivals, perform stunts and cause vehicle takedowns/crashes. The rem | https://www.ea.com/games/burnout | Partial |
+| 05 | Race and marked-man style event progression (verify exact event list) | Open-world arcade driving in Paradise City. Players explore streets and mountain roads, discover jumps and shortcuts, initiate events at junctions, race rivals, perform stunts and cause vehicle takedowns/crashes. The rem | https://www.ea.com/games/burnout | Partial |
+| 06 | Stunt Run and Showtime/crash scoring | Open-world arcade driving in Paradise City. Players explore streets and mountain roads, discover jumps and shortcuts, initiate events at junctions, race rivals, perform stunts and cause vehicle takedowns/crashes. The rem | https://www.ea.com/games/burnout | Partial |
+| 07 | Vehicle unlocks and licence progression | Open-world arcade driving in Paradise City. Players explore streets and mountain roads, discover jumps and shortcuts, initiate events at junctions, race rivals, perform stunts and cause vehicle takedowns/crashes. The rem | https://www.ea.com/games/burnout | Partial |
+| 08 | Burnout Bikes and add-on content (edition dependent) | Open-world arcade driving in Paradise City. Players explore streets and mountain roads, discover jumps and shortcuts, initiate events at junctions, race rivals, perform stunts and cause vehicle takedowns/crashes. The rem | https://www.ea.com/games/burnout | Partial |
+| 09 | Big Surf Island exploration (included in Remastered) | Open-world arcade driving in Paradise City. Players explore streets and mountain roads, discover jumps and shortcuts, initiate events at junctions, race rivals, perform stunts and cause vehicle takedowns/crashes. The rem | https://www.ea.com/games/burnout | Partial |
+| 10 | Online challenges and multiplayer (service/platform dependent) | Open-world arcade driving in Paradise City. Players explore streets and mountain roads, discover jumps and shortcuts, initiate events at junctions, race rivals, perform stunts and cause vehicle takedowns/crashes. The rem | https://www.ea.com/games/burnout | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+Full inventory of all applicable levels, missions, maps, challenges, vehicles, weapons, characters, modes, expansions, events and endings remains required. Add primary-source evidence and permitted media references for each verified phase.

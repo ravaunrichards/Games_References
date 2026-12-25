@@ -1,28 +1,27 @@
-# Research notes — Call of duty modern warfare
+# Research notes — Call of Duty: Modern Warfare
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+2019 reimagining/reboot titled Call of Duty: Modern Warfare, released October 25, 2019 for PS4, Xbox One and PC. Do not merge with 2007 Modern Warfare, 2022 Modern Warfare II, 2023 Modern Warfare III or the original trilogy.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+Activision identifies the 2019 Call of Duty: Modern Warfare as an Infinity Ward-developed reimagining, released October 25, 2019 on Xbox One, PlayStation 4 and PC. Activision's launch material documents three play pillars: single-player Campaign, classic Multiplayer and cooperative Special Ops. The announcement describes crossplay and cross progression. Campaign and multiplayer mission/mode details should be recorded separately; availability and online features can change.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay model
+First-person shooter combining a cinematic single-player campaign, competitive online multiplayer and cooperative Special Ops operations. Activision's getting-started guide identifies campaign mission styles including close-quarter, stealth and long-range combat, with difficulty options. Multiplayer includes free-for-all and tactical objective modes, maps and customization. Special Ops features cooperative strike-team missions. Exact weapon balance, playlists, maps and content depend on update/platform.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Primary-source bibliography
+| # | Source | Source type | What it supports |
+|---|---|---|---|
+| 1 | https://www.activision.com/games/call-of-duty/call-of-duty-modern-warfare | Official publisher/developer/platform | Product identity, edition scope and/or documented features |
+| 2 | https://blog.activision.com/en/call-of-duty/2019-10/Welcome-to-Call-of-Duty-Modern-Warfare.html | Official publisher/developer/platform | Product identity, edition scope and/or documented features |
+| 3 | https://blog.activision.com/call-of-duty/2019-10/Getting-Started-in-Modern-Warfare-The-Basics | Official publisher/developer/platform | Product identity, edition scope and/or documented features |
+| 4 | https://www.callofduty.com/modernwarfare | Official publisher/developer/platform | Product identity, edition scope and/or documented features |
+
+## Evidence discipline
+- Official publisher/developer and official platform/storefront pages support only the claims visible on those pages.
+- Storefront descriptions, online-service status and numeric content counts can change; record date, edition and platform.
+- Community guides may help identify open research questions but do not override official documentation.
+- No unsupported exact control mapping, complete roster, feature parity or licensing claim is made.
+
+## Open research
+Complete platform/build scope, exhaustive content and phase inventory, settings and controls, media permissions, asset provenance and independent review. Distinguish verified facts from inference.

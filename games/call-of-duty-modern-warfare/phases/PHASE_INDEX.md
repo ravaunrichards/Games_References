@@ -1,21 +1,17 @@
-# Phase and content index — Call of duty modern warfare
+# Phase index — Call of Duty: Modern Warfare
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: partial; sequence is a research framework, not a claim that every phase is confirmed in every edition.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Sequence | Phase | Mechanics/content | Evidence | Verified |
+|---|---|---|---|---|
+| 01 | First launch, platform account and graphics/input setup | First-person shooter combining a cinematic single-player campaign, competitive online multiplayer and cooperative Special Ops operations. Activision's getting-started guide identifies campaign mission styles including cl | https://www.activision.com/games/call-of-duty/call-of-duty-modern-warfare | Partial |
+| 02 | Campaign briefing and difficulty selection | First-person shooter combining a cinematic single-player campaign, competitive online multiplayer and cooperative Special Ops operations. Activision's getting-started guide identifies campaign mission styles including cl | https://www.activision.com/games/call-of-duty/call-of-duty-modern-warfare | Partial |
+| 03 | Campaign missions with stealth, close-quarter and long-range scenarios | First-person shooter combining a cinematic single-player campaign, competitive online multiplayer and cooperative Special Ops operations. Activision's getting-started guide identifies campaign mission styles including cl | https://www.activision.com/games/call-of-duty/call-of-duty-modern-warfare | Partial |
+| 04 | Campaign mission completion and story progression | First-person shooter combining a cinematic single-player campaign, competitive online multiplayer and cooperative Special Ops operations. Activision's getting-started guide identifies campaign mission styles including cl | https://www.activision.com/games/call-of-duty/call-of-duty-modern-warfare | Partial |
+| 05 | Multiplayer onboarding and loadout customization | First-person shooter combining a cinematic single-player campaign, competitive online multiplayer and cooperative Special Ops operations. Activision's getting-started guide identifies campaign mission styles including cl | https://www.activision.com/games/call-of-duty/call-of-duty-modern-warfare | Partial |
+| 06 | Core competitive playlists and objective modes | First-person shooter combining a cinematic single-player campaign, competitive online multiplayer and cooperative Special Ops operations. Activision's getting-started guide identifies campaign mission styles including cl | https://www.activision.com/games/call-of-duty/call-of-duty-modern-warfare | Partial |
+| 07 | Special Ops cooperative operations | First-person shooter combining a cinematic single-player campaign, competitive online multiplayer and cooperative Special Ops operations. Activision's getting-started guide identifies campaign mission styles including cl | https://www.activision.com/games/call-of-duty/call-of-duty-modern-warfare | Partial |
+| 08 | Crossplay/cross-progression setup and platform checks | First-person shooter combining a cinematic single-player campaign, competitive online multiplayer and cooperative Special Ops operations. Activision's getting-started guide identifies campaign mission styles including cl | https://www.activision.com/games/call-of-duty/call-of-duty-modern-warfare | Partial |
+| 09 | Seasonal updates, playlists and service-status review | First-person shooter combining a cinematic single-player campaign, competitive online multiplayer and cooperative Special Ops operations. Activision's getting-started guide identifies campaign mission styles including cl | https://www.activision.com/games/call-of-duty/call-of-duty-modern-warfare | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+Full inventory of all applicable levels, missions, maps, challenges, vehicles, weapons, characters, modes, expansions, events and endings remains required. Add primary-source evidence and permitted media references for each verified phase.

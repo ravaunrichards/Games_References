@@ -3,17 +3,17 @@
 Last updated: 2026-12-25
 
 - Total catalogue: **487**
-- RESEARCHED_PARTIAL: **92**
+- RESEARCHED_PARTIAL: **97**
 - SOURCES_FOUND: **6**
-- UNRESEARCHED: **389**
+- UNRESEARCHED: **384**
 - Fully verified/complete: **0**
 
-## Batch 21
-- **Block Blast!** — official source-backed identity and core gameplay research recorded; controls/settings, exhaustive content, media rights and platform/version verification remain open.
-- **Blood Strike** — official source-backed identity and core gameplay research recorded; controls/settings, exhaustive content, media rights and platform/version verification remain open.
-- **Bloodborne** — official source-backed identity and core gameplay research recorded; controls/settings, exhaustive content, media rights and platform/version verification remain open.
-- **Bloons TD 6** — official source-backed identity and core gameplay research recorded; controls/settings, exhaustive content, media rights and platform/version verification remain open.
-- **Brain Out** — official source-backed identity and core gameplay research recorded; controls/settings, exhaustive content, media rights and platform/version verification remain open.
+## Batch 22
+- **Brain Test** — official source-backed identity, edition scope and core gameplay research recorded; controls/settings, exhaustive content, media rights and platform/version verification remain open.
+- **Brawlhalla** — official source-backed identity, edition scope and core gameplay research recorded; controls/settings, exhaustive content, media rights and platform/version verification remain open.
+- **Burnout Paradise** — official source-backed identity, edition scope and core gameplay research recorded; controls/settings, exhaustive content, media rights and platform/version verification remain open.
+- **Call of Duty** — official source-backed identity, edition scope and core gameplay research recorded; controls/settings, exhaustive content, media rights and platform/version verification remain open.
+- **Call of Duty: Modern Warfare** — official source-backed identity, edition scope and core gameplay research recorded; controls/settings, exhaustive content, media rights and platform/version verification remain open.
 
 No proprietary media or game binaries were copied. External links are research references only. GameWave remains a feature inside TIKORA; this batch does not modify or deploy the app. Partial entries are not complete.
 

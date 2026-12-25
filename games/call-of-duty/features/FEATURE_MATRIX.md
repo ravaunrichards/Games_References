@@ -1,22 +1,13 @@
-# Feature matrix — Call Of Duty
+# Feature matrix — Call of Duty
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: partial.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+| Area | Verified summary | Source | Status |
+|---|---|---|---|
+| Core gameplay | A World War II first-person shooter built around squad-based combat and multiple Allied perspectives. The campaign follows American, British and Russian soldiers through missions, while multiplayer provides team-based competitive play. Specific campaign sequence, weapons, vehicles, mission objectives, map roster, class/loadout systems and supported multiplayer modes must be checked against the original PC build and manual. | https://investor.activision.com/news-releases/news-release-details/activision-introduces-call-duty-new-brand-first-person-action | Partial |
+| Phases/modes | PC installation, first-run and graphics/audio setup; Training/tutorial and basic infantry controls; American campaign missions; British campaign missions; Russian campaign missions; Squad-based objectives and scripted combat sequences; Mission completion and campaign progression; PC multiplayer setup and team-based matches; Options, controls and network compatibility review | https://investor.activision.com/news-releases/news-release-details/activision-introduces-call-duty-new-brand-first-person-action | Partial |
+| Controls | PC keyboard/mouse baseline. Verify exact default bindings from the original manual or in-game options for movement, aim/fire, reload, weapon selection, use/interact, stance, sprint and squad/mission actions. Do not reuse bindings from later Call of Duty releases. | https://investor.activision.com/news-releases/news-release-details/activision-introduces-call-duty-new-brand-first-person-action | Partial |
+| Settings/accessibility | Incomplete inventory; verify exact platform/build | Pending | Open |
+| Progression/content | Core loop documented; exhaustive roster pending | https://investor.activision.com/news-releases/news-release-details/activision-introduces-call-duty-new-brand-first-person-action | Partial |
+| Audio/visual/media | External links only; no reuse rights established | https://investor.activision.com/news-releases/news-release-details/activision-introduces-call-duty-new-brand-first-person-action | Open |
+| Platform/version differences | Separate platform and edition verification required | https://investor.activision.com/news-releases/news-release-details/activision-introduces-call-duty-new-brand-first-person-action; https://investor.activision.com/news-releases/news-release-details/activision-release-call-duty-october-29; https://blog.activision.com/call-of-duty/archives/call-of-duty-and-world-war-ii-a-brief-history | Open |

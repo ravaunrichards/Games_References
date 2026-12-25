@@ -1,77 +1,34 @@
 # Burnout Paradise
 
-- **Reference ID:** `burnout-paradise`
-- **Reference categories:** racing
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- Reference ID: `burnout-paradise`
+- Developer/publisher: Electronic Arts; Criterion Games (developer)
+- Scope: Original 2008 Burnout Paradise open-world arcade racer, with The Ultimate Box and Burnout Paradise Remastered tracked as distinct editions. Remastered includes the base game and eight Year of Paradise add-on packs according to EA's 2018 announcement.
+- Status: RESEARCHED_PARTIAL
+- Media: EXTERNAL_REFERENCE_ONLY; no binaries downloaded.
+- Rights: PENDING; public pages are not redistribution licences.
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+EA describes Burnout Paradise as an arcade driving game focused on high-speed stunts, crashes and Paradise City. EA's 2018 Remastered announcement says the remaster includes the original base game and eight Year of Paradise add-on packs, including the Big Surf Island world extension. EA lists Remastered on PC, PlayStation, Xbox One and Nintendo Switch. EA's service-update list states online services for the 2008 original and associated DLC on PC, PS3 and Xbox 360 were retired August 1, 2019; do not conflate that with Remastered service status.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core gameplay
+Open-world arcade driving in Paradise City. Players explore streets and mountain roads, discover jumps and shortcuts, initiate events at junctions, race rivals, perform stunts and cause vehicle takedowns/crashes. The remaster includes the base game and Year of Paradise add-ons; cars, bikes, events, challenges and online features vary by edition and platform.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Primary sources
+1. https://www.ea.com/games/burnout
+2. https://news.ea.com/press-releases/press-releases-details/2009/EA-Announces-that-Burnout-Paradise-The-Ultimate-Box-is-Coming-in-February/default.aspx
+3. https://www.ea.com/games/burnout/burnout-paradise-remastered
+4. https://news.ea.com/press-releases/press-releases-details/2018/Burnout-Paradise-Remastered-Is-Coming-to-PlayStation-4-and-Xbox-One-on-March-16/default.aspx
+5. https://www.ea.com/legal/service-updates/a-h
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Burnout%20Paradise%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Burnout%20Paradise%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## GameWave application boundary
+Use this entry as a research reference for genre, interaction, progression and quality expectations. GameWave must use original code, interface, art, audio, characters, maps and other expressive assets unless an explicit licence grants the required commercial use, modification and redistribution rights. Do not copy proprietary game files or scrape protected media.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Completion gaps
+- Exact platform, region, edition, build/version and date-stamped feature parity.
+- Exhaustive modes, levels, maps, entities, units, weapons, vehicles, missions, puzzles and progression as applicable.
+- Verified control mappings, menus, settings, accessibility and input remapping per platform.
+- Complete phase-by-phase evidence and representative UI captures.
+- Licensed media and asset provenance, including commercial use, modification and redistribution.
+- Independent review and automated library validation.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
-
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
-
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
-
-## Required child folders
-```
-burnout-paradise/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+Not complete until applicable gaps are resolved.
