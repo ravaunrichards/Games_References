@@ -1,28 +1,27 @@
-# Research notes — Age of mythology
+# Research notes — Age of Mythology
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Edition scope
+Age of Mythology: Retold (2024 remake)
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official primary sources
+- https://www.xbox.com/en-US/games/age-of-mythology-retold
+- https://www.xbox.com/en-US/games/store/game/9NPKGVXPFRSX
+- https://play.xbox.com/en-us/products/9NPKGVXPFRSX/age-of-mythology-retold
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified summary
+Xbox's official pages describe a modern RTS across Greek, Norse, Egyptian and Atlantean pantheons; god selection and god powers; myth units; a multi-campaign 50-mission story; random maps and scenarios against AI or friends; and Arena of the Gods with 35 mythic skirmishes, solo or co-op. The Xbox listing notes online multiplayer, Xbox Play Anywhere and controller-oriented console controls. Scope is Retold, not the original 2002 game or every expansion.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Feature families
+- **Pantheons:** Greek, Norse, Egyptian and Atlantean gods.
+- **God powers:** Lightning, earthquakes, rain, protective Dryads and other powers.
+- **Myth units:** Centaurs, Trolls, Mummies, Cyclops and others.
+- **Campaign:** Multiple campaigns spanning 50 missions.
+- **Skirmish:** Randomly generated maps and advanced AI.
+- **Arena of the Gods:** 35 mythic skirmishes; solo or co-op.
+- **Console controls:** Streamlined controller RTS controls noted by Xbox.
+
+## Version and evidence discipline
+Publisher descriptions establish broad product features, not exhaustive inventories or guaranteed present-day parity. Every count, mode, player limit, platform capability and DLC claim must be dated and tied to the specific edition/build. Franchise folder names do not imply that every entry in the franchise has been researched.
+
+## Open questions
+Complete controls and settings; platform parity; accessibility; full campaign/map/roster/item/vehicle catalogues; patch and DLC history; AI/network behavior; performance requirements; and rights for any media intended for local storage remain open.

@@ -1,28 +1,27 @@
-# Research notes — Advance wars
+# Research notes — Advance Wars
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Edition scope
+Advance Wars 1+2: Re-Boot Camp (Nintendo Switch, 2023 remake)
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official primary sources
+- https://www.nintendo.com/us/store/products/advance-wars-1-plus-2-re-boot-camp-switch/
+- https://www.nintendo.com/en-ca/whatsnew/advance-wars-1-2-re-boot-camp-launch-announcement/
+- https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Advance-Wars-1-2-Re-Boot-Camp-1987406.html
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified summary
+Nintendo's official listing confirms two campaigns based on Advance Wars and Advance Wars 2: Black Hole Rising; turn-based land/air/naval battles; Commanding Officers with distinct strengths and powers; terrain and weather; infantry capture of properties to generate income; unit production; victory by defeating enemy forces or capturing HQ; Versus, online 1v1, War Room, Design Room and Hachi's Shop. The Switch remake supports up to four on one system/local wireless and online 1v1; distinguish these from older GBA link modes.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Feature families
+- **Campaigns:** Two campaigns covering Advance Wars and Advance Wars 2: Black Hole Rising.
+- **Turn-based tactics:** Move land, air and naval units; terrain/weather affect plans.
+- **Economy:** Infantry capture properties to increase income; spend on units.
+- **Commanding Officers:** Unique strengths and CO Powers.
+- **Victory:** Destroy enemy forces or capture HQ.
+- **Modes:** Versus, online 1v1, War Room and map Design Room.
+- **Convenience:** Turn rewind and fast-forward battle animations documented in Nintendo UK page.
+
+## Version and evidence discipline
+Publisher descriptions establish broad product features, not exhaustive inventories or guaranteed present-day parity. Every count, mode, player limit, platform capability and DLC claim must be dated and tied to the specific edition/build. Franchise folder names do not imply that every entry in the franchise has been researched.
+
+## Open questions
+Complete controls and settings; platform parity; accessibility; full campaign/map/roster/item/vehicle catalogues; patch and DLC history; AI/network behavior; performance requirements; and rights for any media intended for local storage remain open.

@@ -1,28 +1,10 @@
 # Media index — Advance Wars
 
-**Status:** NOT DOWNLOADED  
-**Rights:** PENDING. Public visibility is not redistribution permission.
+No publisher-owned images or videos were downloaded into this repository.
 
-## Required image/video evidence
-| Sequence | Required reference | Source URL | Rights verified? | Local file | Checksum |
-|---|---|---|---|---|---|
-| 00 | Key art / cover | Pending | No | None | None |
-| 01 | Title screen / main menu | Pending | No | None | None |
-| 02 | Tutorials / onboarding | Pending | No | None | None |
-| 03 | Early gameplay phases | Pending | No | None | None |
-| 04 | Mid-game phases | Pending | No | None | None |
-| 05 | Late-game / endgame phases | Pending | No | None | None |
-| 06 | Characters / vehicles / plants / zombies / units | Pending | No | None | None |
-| 07 | Environments / maps / tracks / arenas | Pending | No | None | None |
-| 08 | HUD / menus / inventory / settings | Pending | No | None | None |
-| 09 | Cutscenes / story beats / endings | Pending | No | None | None |
-| 10 | Multiplayer / match results / tournament screens | Pending | No | None | None |
-| 11 | Expansions / DLC / version differences | Pending | No | None | None |
+## Official reference sources
+- https://www.nintendo.com/us/store/products/advance-wars-1-plus-2-re-boot-camp-switch/
+- https://www.nintendo.com/en-ca/whatsnew/advance-wars-1-2-re-boot-camp-launch-announcement/
+- https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Advance-Wars-1-2-Re-Boot-Camp-1987406.html
 
-## Rules
-1. Prefer publisher/developer media galleries, official press kits and authorized storefront media.
-2. Store a binary image/video only if the precise licence or written permission allows repository redistribution and intended use.
-3. Otherwise record the source page and direct media page URL as an external reference; do not mirror it.
-4. Keep original file name, author, copyright holder, capture/source date, licence, attribution, restrictions and SHA-256.
-5. No asset extraction from game installs, archives, application bundles or protected sites.
-6. Do not use screenshots from fan sites as if they were official or openly licensed.
+Each future media record must contain exact media URL, owner, date accessed, platform/build, licence and version, commercial-use permission, modification and redistribution rights, attribution and SHA-256. Public availability is not a reuse licence.

@@ -1,21 +1,20 @@
-# Phase and content index — Age of mythology
+# Phase index — Age of Mythology
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+| Phase/state | Capture scope | Evidence status |
+|---|---|---|
+| 1. Title/menu and profile | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 2. Pantheon/god selection | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 3. Campaign or skirmish mode selection | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 4. Mission briefing and map start | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 5. Villager economy and resource gathering | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 6. Town/base construction | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 7. Age advancement and technology | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 8. Army training and myth-unit production | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 9. God power selection and activation | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 10. Battle and counter-unit tactics | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 11. Campaign objective or skirmish victory | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 12. Arena of the Gods challenge progression | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 13. Co-op session flow | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 14. Settings, controller and accessibility | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
-
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+The index is a research checklist, not proof of full phase capture. Add screenshots/video only where their source and reuse rights are established.

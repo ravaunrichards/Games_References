@@ -1,22 +1,16 @@
-# Feature matrix — Age Of Empires
+# Feature matrix — Age of Empires
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+| System | Verified reference | GameWave study |
+|---|---|---|
+| RTS economy | Explore, gather resources, build, produce units and expand | Make economy/resource flows visible and strategically meaningful. |
+| Civilizations | Distinct civilization choices and rosters | Use asymmetrical factions with clear identity and balance. |
+| Ages/progression | Campaign and empire progression through historical eras | Stage tech advancement with meaningful trade-offs. |
+| Combat | Defend against raids and launch coordinated attacks | Support scouting, counter-units, formations and tactical timing. |
+| Campaigns | Norman, Hundred Years War, Rise of Moscow and Mongol Empire | Narrative missions teach mechanics and historical context. |
+| Multiplayer/skirmish | Not fully detailed in cited source page | Verify exact current modes, player caps and ranked rules separately. |
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## GameWave implementation guardrails
+- Build original mechanics, code, UI, characters, environments, models, animation and audio.
+- Keep feature claims tied to the exact reference edition.
+- Mark GameWave proposals separately from verified facts about the reference.
+- Do not copy protected names, logos, distinctive characters, maps, music or other franchise assets without permission.

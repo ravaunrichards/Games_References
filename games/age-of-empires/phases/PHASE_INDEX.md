@@ -1,21 +1,20 @@
-# Phase and content index — Age of empires
+# Phase index — Age of Empires
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+| Phase/state | Capture scope | Evidence status |
+|---|---|---|
+| 1. Main menu and mode selection | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 2. Civilization selection | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 3. Campaign mission briefing or skirmish setup | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 4. Scout and reveal starting territory | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 5. Villager/economy opening | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 6. Resource gathering and drop-off | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 7. Building placement and base expansion | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 8. Unit production and technology progression | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 9. Defensive response to raids | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 10. Army composition and scouting | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 11. Siege / coordinated attack | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 12. Victory condition and results | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 13. Post-match statistics and replay | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
+| 14. Settings, controls and accessibility | Record UI, controls, transitions, success/failure and build version | Index derived from official product descriptions; capture pending |
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
-
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+The index is a research checklist, not proof of full phase capture. Add screenshots/video only where their source and reuse rights are established.

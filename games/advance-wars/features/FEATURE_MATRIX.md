@@ -1,22 +1,17 @@
 # Feature matrix — Advance Wars
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+| System | Verified reference | GameWave study |
+|---|---|---|
+| Campaigns | Two campaigns covering Advance Wars and Advance Wars 2: Black Hole Rising | Separate campaign progression and mission goals. |
+| Turn-based tactics | Move land, air and naval units; terrain/weather affect plans | Readable tactical grid, movement previews and terrain modifiers. |
+| Economy | Infantry capture properties to increase income; spend on units | Clear capture progress, income tick and production costs. |
+| Commanding Officers | Unique strengths and CO Powers | Asymmetric leaders with transparent tactical trade-offs. |
+| Victory | Destroy enemy forces or capture HQ | Multiple win conditions with explicit state feedback. |
+| Modes | Versus, online 1v1, War Room and map Design Room | Separate campaign, skirmish, challenge and map-creation flows. |
+| Convenience | Turn rewind and fast-forward battle animations documented in Nintendo UK page | Optional pacing controls and undo boundaries. |
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## GameWave implementation guardrails
+- Build original mechanics, code, UI, characters, environments, models, animation and audio.
+- Keep feature claims tied to the exact reference edition.
+- Mark GameWave proposals separately from verified facts about the reference.
+- Do not copy protected names, logos, distinctive characters, maps, music or other franchise assets without permission.

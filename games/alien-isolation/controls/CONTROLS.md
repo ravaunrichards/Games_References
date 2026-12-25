@@ -1,24 +1,16 @@
-# Controls and configurations — Alien: Isolation
+# Controls and settings — Alien: Isolation
 
-**Research status:** UNRESEARCHED
+**Status:** Exact platform-specific bindings have not been verified in this batch.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform | Input scheme | Verified bindings | Remapping status |
+|---|---|---|---|
+| Primary edition platform | Platform-specific | Not recorded | Not verified |
+| Other editions/platforms | Edition-specific | Not recorded | Not verified |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
+## Required capture
+Movement/navigation; camera; selection/targeting; primary/secondary actions; interaction; menus; inventory/equipment; combat/vehicle/strategy commands as applicable; multiplayer/chat; pause/save; accessibility alternatives.
 
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
+## Settings inventory
+Graphics/performance, resolution/display, camera, sensitivity, key/controller mapping, vibration/feedback, audio mix, music, effects, dialogue, subtitles, language, difficulty, accessibility, network/privacy, save behavior and DLC-specific settings.
 
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+Record exact menu labels, available values and default values only after checking the target build. Do not infer key bindings from genre conventions.
