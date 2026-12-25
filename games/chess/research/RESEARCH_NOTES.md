@@ -1,28 +1,24 @@
 # Research notes — Chess
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Standard orthodox chess under FIDE Laws of Chess effective 1 January 2023. Chess960, variants, online platform-specific rules and engine modes are distinct configurations.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+FIDE's Laws define standard chess on an 8×8 board with 16 pieces per side. White moves first; players alternate legal moves, with checkmate as the normal win condition. The rules define piece movement, castling, en passant, promotion, check, stalemate, draw conditions, clocks, notation and competitive procedures. The cited FIDE law set applies from 1 January 2023 and is specifically for over-the-board play.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay model
+Choose a time control and opponent; begin from the standard initial position; alternate legal moves while developing pieces, contesting the centre and protecting the king; capture material and create tactical/strategic threats; finish by checkmate, resignation, draw agreement or another FIDE-defined result.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Primary-source bibliography
+| # | Source | Type | Supports |
+|---|---|---|---|
+| 1 | https://handbook.fide.com/chapter/E012023 | Official developer/publisher/rules authority | Product identity, ruleset or documented features |
+| 2 | https://www.fide.com/2023-fide-laws-of-chess-published/ | Official developer/publisher/rules authority | Supplementary rules, manual or feature detail |
+
+## Evidence discipline
+- The source supports only claims visible in the cited official page or rules document.
+- Edition, ruleset, platform, DLC and feature parity must remain explicit.
+- No unsupported exact controls, exhaustive roster or licensing claims are made.
+
+## Open research
+Complete version/build scope, exhaustive content and phases, controls/settings, media permissions, provenance and independent review.

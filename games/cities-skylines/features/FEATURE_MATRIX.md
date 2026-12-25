@@ -1,22 +1,13 @@
-# Feature matrix — Cities Skylines
+# Feature matrix — Cities: Skylines
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: partial.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+| Area | Verified summary | Source | Status |
+|---|---|---|---|
+| Core gameplay | Choose a map and start a city; zone land and lay roads; provide water, electricity and essential services; manage budgets, taxes, traffic, pollution and citizen needs; expand districts and policies; respond to demand and city problems; unlock milestones and grow sustainably. | https://www.paradoxinteractive.com/games/cities-skylines/about | Partial |
+| Phases/modes | Map selection, scenario and city start; Road layout, zoning and initial services; Water, sewage, electricity and waste; Residential, commercial and industrial demand; Education, healthcare, fire and police; Traffic simulation, transit and road hierarchy; Districts, policies and specialized areas; Economy, budgets, taxes and milestones; Public transport, parks and city services; Disasters, environmental constraints and resilience; Mods, assets and workshop compatibility; Late-game optimization and city performance | https://www.paradoxinteractive.com/games/cities-skylines/about | Partial |
+| Controls | Original PC edition uses keyboard and mouse for camera navigation, road placement, zoning, service placement, menus and simulation speed. Exact key bindings and UI can differ by platform, remaster and console release; inspect in-game settings. Verify controller layouts separately for console. | https://store.steampowered.com/app/255710/CitiesSkylines/ | Partial |
+| Settings/accessibility | Incomplete; exact build inspection required. | Pending | Open |
+| Progression/content | Paradox describes Cities: Skylines as a modern city simulation with a transport system, service and infrastructure management, district policies, day/night cycles and modding support. Its official overview identifies education, water, electricity, police, fire, healthcare and economic balancing as core municipal responsibilities. Steam identifies Colossal Order as developer and Paradox Interactive as publisher, with the original release dated 10 March 2015. | https://www.paradoxinteractive.com/games/cities-skylines/about | Partial |
+| Audio/visual/media | External references only; no reuse rights established. | https://www.paradoxinteractive.com/games/cities-skylines/about | Open |
+| Edition/platform differences | Explicit parity review required. | https://www.paradoxinteractive.com/games/cities-skylines/about; https://store.steampowered.com/app/255710/CitiesSkylines/ | Open |

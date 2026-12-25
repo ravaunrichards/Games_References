@@ -1,22 +1,13 @@
 # Feature matrix — Catan
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: partial.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+| Area | Verified summary | Source | Status |
+|---|---|---|---|
+| Core gameplay | Set up the variable hex island; place initial settlements and roads; roll dice to produce resources; trade with players or ports; spend resource combinations on roads, settlements, cities and development cards; use the robber and strategic placement to contest production; reach the victory-point target. | https://www.catan.com/catan | Partial |
+| Phases/modes | Edition selection and rulebook/tutorial; Modular island and starting placement; Dice roll and resource production; Player-to-player and maritime trading; Road building and settlement expansion; City upgrades and development cards; Robber, discard and resource denial; Longest Road and Largest Army awards; Expansion-specific scenarios and components; Endgame victory-point check | https://www.catan.com/catan | Partial |
+| Controls | Physical board-game reference: dice roll, card/road/settlement/city placement and player negotiation are tabletop actions, not digital key bindings. Digital adaptations require separate input maps for touch, mouse, keyboard and controller; do not assume identical UI or rule implementation. | https://www.catan.com/understand-catan/game-rules | Partial |
+| Settings/accessibility | Incomplete; exact build inspection required. | Pending | Open |
+| Progression/content | Official CATAN materials describe a modular island built from 19 terrain hexes, with five productive terrain types and a desert. Players collect lumber, brick, wool, grain and ore, trade resources, and build roads, settlements and cities. The base game uses dice-driven resource production, development cards, special awards and a race to 10 victory points. Official rules are separately published for expansions and player-count variants. | https://www.catan.com/catan | Partial |
+| Audio/visual/media | External references only; no reuse rights established. | https://www.catan.com/catan | Open |
+| Edition/platform differences | Explicit parity review required. | https://www.catan.com/catan; https://www.catan.com/understand-catan/game-rules | Open |

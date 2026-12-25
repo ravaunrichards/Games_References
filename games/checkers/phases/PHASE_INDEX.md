@@ -1,21 +1,18 @@
-# Phase and content index — Checkers
+# Phase index — Checkers
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: partial; framework, not a claim every phase exists in every edition.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Sequence | Phase | Research focus | Evidence | Status |
+|---|---|---|---|---|
+| 01 | Ruleset selection: English/American 8×8 | WCDF English rules describe an 8×8 board with 32 playable dark squares and 12 pieces per player. Players move men diagonally, capture by jumping opposing pieces, and promote to kin | https://wcdf.net/rules/rules_of_checkers_english.pdf | Partial |
+| 02 | Board orientation and initial setup | WCDF English rules describe an 8×8 board with 32 playable dark squares and 12 pieces per player. Players move men diagonally, capture by jumping opposing pieces, and promote to kin | https://wcdf.net/rules/rules_of_checkers_english.pdf | Partial |
+| 03 | Opening diagonal moves | WCDF English rules describe an 8×8 board with 32 playable dark squares and 12 pieces per player. Players move men diagonally, capture by jumping opposing pieces, and promote to kin | https://wcdf.net/rules/rules_of_checkers_english.pdf | Partial |
+| 04 | Single captures and multi-jumps | WCDF English rules describe an 8×8 board with 32 playable dark squares and 12 pieces per player. Players move men diagonally, capture by jumping opposing pieces, and promote to kin | https://wcdf.net/rules/rules_of_checkers_english.pdf | Partial |
+| 05 | Forced-capture and choice rules | WCDF English rules describe an 8×8 board with 32 playable dark squares and 12 pieces per player. Players move men diagonally, capture by jumping opposing pieces, and promote to kin | https://wcdf.net/rules/rules_of_checkers_english.pdf | Partial |
+| 06 | King promotion and king movement | WCDF English rules describe an 8×8 board with 32 playable dark squares and 12 pieces per player. Players move men diagonally, capture by jumping opposing pieces, and promote to kin | https://wcdf.net/rules/rules_of_checkers_english.pdf | Partial |
+| 07 | Endgame material and blocking | WCDF English rules describe an 8×8 board with 32 playable dark squares and 12 pieces per player. Players move men diagonally, capture by jumping opposing pieces, and promote to kin | https://wcdf.net/rules/rules_of_checkers_english.pdf | Partial |
+| 08 | Draw, repetition and adjudication rules | WCDF English rules describe an 8×8 board with 32 playable dark squares and 12 pieces per player. Players move men diagonally, capture by jumping opposing pieces, and promote to kin | https://wcdf.net/rules/rules_of_checkers_english.pdf | Partial |
+| 09 | Timed and tournament play | WCDF English rules describe an 8×8 board with 32 playable dark squares and 12 pieces per player. Players move men diagonally, capture by jumping opposing pieces, and promote to kin | https://wcdf.net/rules/rules_of_checkers_english.pdf | Partial |
+| 10 | Notation, replay and analysis | WCDF English rules describe an 8×8 board with 32 playable dark squares and 12 pieces per player. Players move men diagonally, capture by jumping opposing pieces, and promote to kin | https://wcdf.net/rules/rules_of_checkers_english.pdf | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+Exhaustive content and version-specific evidence remain required.

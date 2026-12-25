@@ -1,28 +1,24 @@
-# Research notes — Civilization vi
+# Research notes — Civilization VI
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Sid Meier's Civilization VI base game as the core reference. Gathering Storm, Rise and Fall, New Frontier Pass, Leader Pass, Anthology and platform-specific editions must be tracked as expansions/bundles with explicit feature parity.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+2K identifies Civilization VI as a turn-based strategy game developed by Firaxis Games. Players lead a civilization from the ancient era toward the modern era through exploration, city growth, technology and civic research, diplomacy, culture and warfare. Cities physically expand across map tiles; leaders have distinct agendas; victory paths include military/domination, culture, religion, science and score/diplomatic options depending on ruleset and expansions. The official manual documents turn structure, units, civilizations, multiplayer and advanced rules.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay model
+Select a civilization, leader, map and ruleset; found cities; explore the map; improve terrain and manage citizens; research technologies and civics; build districts, wonders and units; trade and negotiate; compete or cooperate with other civilizations; pursue a valid victory condition.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Primary-source bibliography
+| # | Source | Type | Supports |
+|---|---|---|---|
+| 1 | https://store.2k.com/game/buy-civilization-6 | Official developer/publisher/rules authority | Product identity, ruleset or documented features |
+| 2 | https://downloads.2kgames.com/civilization/vi/manuals/eu/CIV_VI_25TH_ONLINE_MANUAL_ENG.pdf | Official developer/publisher/rules authority | Supplementary rules, manual or feature detail |
+
+## Evidence discipline
+- The source supports only claims visible in the cited official page or rules document.
+- Edition, ruleset, platform, DLC and feature parity must remain explicit.
+- No unsupported exact controls, exhaustive roster or licensing claims are made.
+
+## Open research
+Complete version/build scope, exhaustive content and phases, controls/settings, media permissions, provenance and independent review.

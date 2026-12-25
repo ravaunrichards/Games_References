@@ -1,13 +1,13 @@
 sequence,subject,source_page,direct_media_url,creator_or_owner,license,redistribution_allowed,attribution,restrictions,capture_date,sha256,local_path,status
-00,"Official cover / key art",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-01,"Title screen and main menu",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-02,"First-run setup and tutorial",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-03,"Early gameplay / first phase",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-04,"Mid-game / intermediate phase",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-05,"Advanced gameplay / endgame",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-06,"Characters, vehicles, plants, zombies, units or equipment",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-07,"Maps, routes, arenas and environments",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-08,"HUD, inventory, menus and UI",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-09,"Controls, graphics, audio and accessibility settings",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-10,"Cutscenes, story beats and endings",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-11,"Multiplayer, results, DLC and version differences",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
+00,Official cover/key art,https://store.2k.com/game/buy-civilization-6,PENDING,Firaxis Games; published by 2K,PENDING,NO,PENDING,External reference only,2026-12-25,PENDING,PENDING,NOT_DOWNLOADED
+01,Title/menu and first-run,https://store.2k.com/game/buy-civilization-6,PENDING,Firaxis Games; published by 2K,PENDING,NO,PENDING,External reference only,2026-12-25,PENDING,PENDING,NOT_DOWNLOADED
+02,Tutorial/rules,https://store.2k.com/game/buy-civilization-6,PENDING,Firaxis Games; published by 2K,PENDING,NO,PENDING,External reference only,2026-12-25,PENDING,PENDING,NOT_DOWNLOADED
+03,Opening/early gameplay,https://store.2k.com/game/buy-civilization-6,PENDING,Firaxis Games; published by 2K,PENDING,NO,PENDING,External reference only,2026-12-25,PENDING,PENDING,NOT_DOWNLOADED
+04,Mid-game,https://store.2k.com/game/buy-civilization-6,PENDING,Firaxis Games; published by 2K,PENDING,NO,PENDING,External reference only,2026-12-25,PENDING,PENDING,NOT_DOWNLOADED
+05,Advanced/endgame,https://store.2k.com/game/buy-civilization-6,PENDING,Firaxis Games; published by 2K,PENDING,NO,PENDING,External reference only,2026-12-25,PENDING,PENDING,NOT_DOWNLOADED
+06,Characters/units/pieces/entities,https://store.2k.com/game/buy-civilization-6,PENDING,Firaxis Games; published by 2K,PENDING,NO,PENDING,External reference only,2026-12-25,PENDING,PENDING,NOT_DOWNLOADED
+07,Maps/boards/environments,https://store.2k.com/game/buy-civilization-6,PENDING,Firaxis Games; published by 2K,PENDING,NO,PENDING,External reference only,2026-12-25,PENDING,PENDING,NOT_DOWNLOADED
+08,HUD/settings,https://store.2k.com/game/buy-civilization-6,PENDING,Firaxis Games; published by 2K,PENDING,NO,PENDING,External reference only,2026-12-25,PENDING,PENDING,NOT_DOWNLOADED
+09,Controls/accessibility,https://store.2k.com/game/buy-civilization-6,PENDING,Firaxis Games; published by 2K,PENDING,NO,PENDING,External reference only,2026-12-25,PENDING,PENDING,NOT_DOWNLOADED
+10,Results/progression,https://store.2k.com/game/buy-civilization-6,PENDING,Firaxis Games; published by 2K,PENDING,NO,PENDING,External reference only,2026-12-25,PENDING,PENDING,NOT_DOWNLOADED
+11,Modes/platform differences,https://store.2k.com/game/buy-civilization-6,PENDING,Firaxis Games; published by 2K,PENDING,NO,PENDING,External reference only,2026-12-25,PENDING,PENDING,NOT_DOWNLOADED

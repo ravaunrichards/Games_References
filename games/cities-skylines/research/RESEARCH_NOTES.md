@@ -1,28 +1,24 @@
-# Research notes — Cities skylines
+# Research notes — Cities: Skylines
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Original Cities: Skylines (2015) PC edition as the baseline reference. Cities: Skylines Remastered, console editions, Cities: Skylines II and DLC are distinct and require separate parity records.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+Paradox describes Cities: Skylines as a modern city simulation with a transport system, service and infrastructure management, district policies, day/night cycles and modding support. Its official overview identifies education, water, electricity, police, fire, healthcare and economic balancing as core municipal responsibilities. Steam identifies Colossal Order as developer and Paradox Interactive as publisher, with the original release dated 10 March 2015.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay model
+Choose a map and start a city; zone land and lay roads; provide water, electricity and essential services; manage budgets, taxes, traffic, pollution and citizen needs; expand districts and policies; respond to demand and city problems; unlock milestones and grow sustainably.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Primary-source bibliography
+| # | Source | Type | Supports |
+|---|---|---|---|
+| 1 | https://www.paradoxinteractive.com/games/cities-skylines/about | Official developer/publisher/rules authority | Product identity, ruleset or documented features |
+| 2 | https://store.steampowered.com/app/255710/CitiesSkylines/ | Official developer/publisher/rules authority | Supplementary rules, manual or feature detail |
+
+## Evidence discipline
+- The source supports only claims visible in the cited official page or rules document.
+- Edition, ruleset, platform, DLC and feature parity must remain explicit.
+- No unsupported exact controls, exhaustive roster or licensing claims are made.
+
+## Open research
+Complete version/build scope, exhaustive content and phases, controls/settings, media permissions, provenance and independent review.

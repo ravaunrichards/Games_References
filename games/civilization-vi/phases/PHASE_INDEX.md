@@ -1,21 +1,20 @@
-# Phase and content index — Civilization vi
+# Phase index — Civilization VI
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: partial; framework, not a claim every phase exists in every edition.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Sequence | Phase | Research focus | Evidence | Status |
+|---|---|---|---|---|
+| 01 | Ruleset, map, leader and game setup | 2K identifies Civilization VI as a turn-based strategy game developed by Firaxis Games. Players lead a civilization from the ancient era toward the modern era through exploration,  | https://store.2k.com/game/buy-civilization-6 | Partial |
+| 02 | Ancient-era founding and exploration | 2K identifies Civilization VI as a turn-based strategy game developed by Firaxis Games. Players lead a civilization from the ancient era toward the modern era through exploration,  | https://store.2k.com/game/buy-civilization-6 | Partial |
+| 03 | City growth, yields and citizen management | 2K identifies Civilization VI as a turn-based strategy game developed by Firaxis Games. Players lead a civilization from the ancient era toward the modern era through exploration,  | https://store.2k.com/game/buy-civilization-6 | Partial |
+| 04 | Technology tree and civic progression | 2K identifies Civilization VI as a turn-based strategy game developed by Firaxis Games. Players lead a civilization from the ancient era toward the modern era through exploration,  | https://store.2k.com/game/buy-civilization-6 | Partial |
+| 05 | District placement, buildings and wonders | 2K identifies Civilization VI as a turn-based strategy game developed by Firaxis Games. Players lead a civilization from the ancient era toward the modern era through exploration,  | https://store.2k.com/game/buy-civilization-6 | Partial |
+| 06 | Military units, combat and territory | 2K identifies Civilization VI as a turn-based strategy game developed by Firaxis Games. Players lead a civilization from the ancient era toward the modern era through exploration,  | https://store.2k.com/game/buy-civilization-6 | Partial |
+| 07 | Diplomacy, trade and city-states | 2K identifies Civilization VI as a turn-based strategy game developed by Firaxis Games. Players lead a civilization from the ancient era toward the modern era through exploration,  | https://store.2k.com/game/buy-civilization-6 | Partial |
+| 08 | Religion, faith and religious competition | 2K identifies Civilization VI as a turn-based strategy game developed by Firaxis Games. Players lead a civilization from the ancient era toward the modern era through exploration,  | https://store.2k.com/game/buy-civilization-6 | Partial |
+| 09 | Culture, tourism and great people | 2K identifies Civilization VI as a turn-based strategy game developed by Firaxis Games. Players lead a civilization from the ancient era toward the modern era through exploration,  | https://store.2k.com/game/buy-civilization-6 | Partial |
+| 10 | Industrial/modern era systems and victory pursuit | 2K identifies Civilization VI as a turn-based strategy game developed by Firaxis Games. Players lead a civilization from the ancient era toward the modern era through exploration,  | https://store.2k.com/game/buy-civilization-6 | Partial |
+| 11 | Multiplayer turn modes and scenarios | 2K identifies Civilization VI as a turn-based strategy game developed by Firaxis Games. Players lead a civilization from the ancient era toward the modern era through exploration,  | https://store.2k.com/game/buy-civilization-6 | Partial |
+| 12 | Expansion-specific systems and balance | 2K identifies Civilization VI as a turn-based strategy game developed by Firaxis Games. Players lead a civilization from the ancient era toward the modern era through exploration,  | https://store.2k.com/game/buy-civilization-6 | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+Exhaustive content and version-specific evidence remain required.

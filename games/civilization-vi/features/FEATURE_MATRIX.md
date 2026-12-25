@@ -1,22 +1,13 @@
-# Feature matrix — Civilization Vi
+# Feature matrix — Civilization VI
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: partial.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+| Area | Verified summary | Source | Status |
+|---|---|---|---|
+| Core gameplay | Select a civilization, leader, map and ruleset; found cities; explore the map; improve terrain and manage citizens; research technologies and civics; build districts, wonders and units; trade and negotiate; compete or cooperate with other civilizations; pursue a valid victory condition. | https://store.2k.com/game/buy-civilization-6 | Partial |
+| Phases/modes | Ruleset, map, leader and game setup; Ancient-era founding and exploration; City growth, yields and citizen management; Technology tree and civic progression; District placement, buildings and wonders; Military units, combat and territory; Diplomacy, trade and city-states; Religion, faith and religious competition; Culture, tourism and great people; Industrial/modern era systems and victory pursuit; Multiplayer turn modes and scenarios; Expansion-specific systems and balance | https://store.2k.com/game/buy-civilization-6 | Partial |
+| Controls | PC edition uses keyboard and mouse for map selection, unit movement, city management, diplomacy and menus; console/mobile editions have distinct UI and input schemes. Capture actual bindings, hotkeys, camera controls, map navigation, accessibility and controller behavior for each platform and ruleset. | https://downloads.2kgames.com/civilization/vi/manuals/eu/CIV_VI_25TH_ONLINE_MANUAL_ENG.pdf | Partial |
+| Settings/accessibility | Incomplete; exact build inspection required. | Pending | Open |
+| Progression/content | 2K identifies Civilization VI as a turn-based strategy game developed by Firaxis Games. Players lead a civilization from the ancient era toward the modern era through exploration, city growth, technology and civic research, diplomacy, culture and warfare. Cities physically expand across map tiles; leaders have distinct agendas; victory paths include military/domination, culture, religion, science and score/diplomatic options depending on ruleset and expansions. The official manual documents turn structure, units, civilizations, multiplayer and advanced rules. | https://store.2k.com/game/buy-civilization-6 | Partial |
+| Audio/visual/media | External references only; no reuse rights established. | https://store.2k.com/game/buy-civilization-6 | Open |
+| Edition/platform differences | Explicit parity review required. | https://store.2k.com/game/buy-civilization-6; https://downloads.2kgames.com/civilization/vi/manuals/eu/CIV_VI_25TH_ONLINE_MANUAL_ENG.pdf | Open |

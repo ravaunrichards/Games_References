@@ -1,28 +1,24 @@
 # Research notes — Catan
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+CATAN base board game, 6th Edition reference rules; expansions (Seafarers, Cities & Knights, Traders & Barbarians, Explorers & Pirates), CATAN Universe and console/mobile adaptations are distinct modules/platforms.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+Official CATAN materials describe a modular island built from 19 terrain hexes, with five productive terrain types and a desert. Players collect lumber, brick, wool, grain and ore, trade resources, and build roads, settlements and cities. The base game uses dice-driven resource production, development cards, special awards and a race to 10 victory points. Official rules are separately published for expansions and player-count variants.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay model
+Set up the variable hex island; place initial settlements and roads; roll dice to produce resources; trade with players or ports; spend resource combinations on roads, settlements, cities and development cards; use the robber and strategic placement to contest production; reach the victory-point target.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Primary-source bibliography
+| # | Source | Type | Supports |
+|---|---|---|---|
+| 1 | https://www.catan.com/catan | Official developer/publisher/rules authority | Product identity, ruleset or documented features |
+| 2 | https://www.catan.com/understand-catan/game-rules | Official developer/publisher/rules authority | Supplementary rules, manual or feature detail |
+
+## Evidence discipline
+- The source supports only claims visible in the cited official page or rules document.
+- Edition, ruleset, platform, DLC and feature parity must remain explicit.
+- No unsupported exact controls, exhaustive roster or licensing claims are made.
+
+## Open research
+Complete version/build scope, exhaustive content and phases, controls/settings, media permissions, provenance and independent review.

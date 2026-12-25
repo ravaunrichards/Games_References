@@ -1,24 +1,26 @@
-# Controls and configurations — Catan
+# Controls and settings — Catan
 
-**Research status:** UNRESEARCHED
+Status: partial; exact digital mappings are platform/build-specific.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+## Verified interaction model
+Physical board-game reference: dice roll, card/road/settlement/city placement and player negotiation are tabletop actions, not digital key bindings. Digital adaptations require separate input maps for touch, mouse, keyboard and controller; do not assume identical UI or rule implementation.
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
+## Platform verification matrix
+| Platform/input | Current evidence | Still required |
+|---|---|---|
+| Tabletop | Physical board-game actions; see the ruleset-specific description above. | Digital edition parity and accessibility |
+| PC keyboard/mouse | Not asserted for every digital adaptation. | Exact bindings, remapping and menu navigation |
+| Touch | Platform-dependent; not assumed. | Gesture map and supported device/build |
+| Controller/console | Platform-dependent; exact mappings not fully verified. | Button map, remapping and supported platforms |
+| Accessibility | Not fully inventoried. | Text scaling, color options, motion/comfort, assist features and input alternatives |
 
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Settings audit
+- [ ] Display/performance
+- [ ] Audio/music/effects
+- [ ] Input mapping/sensitivity
+- [ ] Camera and interface
+- [ ] Rules/difficulty/gameplay options
+- [ ] Accessibility/comfort
+- [ ] Language/subtitles
+- [ ] Network/account/privacy
+- [ ] Save/cloud/cross-progression
