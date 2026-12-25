@@ -1,77 +1,21 @@
 # Don't Starve
 
-- **Reference ID:** `don-t-starve`
-- **Reference categories:** horror-survival
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+**Developer:** Klei Entertainment
+**Publisher:** Klei Entertainment
+**Category:** Survival; crafting; adventure
+**Edition boundary:** Original single-player Don't Starve; separate Shipwrecked, Reign of Giants and Hamlet expansions and Don't Starve Together multiplayer product.
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+A wilderness survival game with dark, whimsical presentation. Wilson is stranded in a strange world and must explore, gather, craft, hunt, research, farm and fight to survive. The world is procedurally generated; survival pressure includes hunger, sanity, health, darkness and seasonal/environmental threats. Expansion settings introduce distinct biomes and content and should be tracked separately.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core gameplay loop
+Explore the generated world → gather resources and food → craft tools, light, weapons and structures → manage hunger, sanity and health → establish a base and prepare for night/seasons → research recipes and improve equipment → survive hostile creatures and environmental events → explore further or pursue character/world objectives.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified systems and evidence limits
+Klei describes resource gathering, crafting, hunting, research, farming and combat in randomly generated worlds. The base game is single-player. Shipwrecked adds tropical archipelago, biomes, seasons and creatures; Hamlet adds a Pigmen town and distinct progression; Reign of Giants adds characters, seasons, creatures, biomes and challenges. Don't Starve Together is a separate multiplayer game.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Don't%20Starve%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Don't%20Starve%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Official / primary references
+- https://www.klei.com/games/dont-starve
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
-
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
-
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
-
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
-
-## Required child folders
-```
-don-t-starve/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+## Completion status
+RESEARCHED_PARTIAL. This record is not a complete game specification. Exact release/build, exhaustive content catalogue, settings, accessibility, platform parity, full control map, media provenance, licensing and runtime QA remain open.

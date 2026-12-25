@@ -1,28 +1,28 @@
-# Research notes — Don t starve
+# Don't Starve — research notes
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Identity and scope
+- Title: Don't Starve
+- Developer: Klei Entertainment
+- Publisher: Klei Entertainment
+- Category: Survival; crafting; adventure
+- Edition: Original single-player Don't Starve; separate Shipwrecked, Reign of Giants and Hamlet expansions and Don't Starve Together multiplayer product.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Research synthesis
+A wilderness survival game with dark, whimsical presentation. Wilson is stranded in a strange world and must explore, gather, craft, hunt, research, farm and fight to survive. The world is procedurally generated; survival pressure includes hunger, sanity, health, darkness and seasonal/environmental threats. Expansion settings introduce distinct biomes and content and should be tracked separately.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay structure
+Explore the generated world → gather resources and food → craft tools, light, weapons and structures → manage hunger, sanity and health → establish a base and prepare for night/seasons → research recipes and improve equipment → survive hostile creatures and environmental events → explore further or pursue character/world objectives.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Mechanics and verification limits
+Klei describes resource gathering, crafting, hunting, research, farming and combat in randomly generated worlds. The base game is single-player. Shipwrecked adds tropical archipelago, biomes, seasons and creatures; Hamlet adds a Pigmen town and distinct progression; Reign of Giants adds characters, seasons, creatures, biomes and challenges. Don't Starve Together is a separate multiplayer game.
+
+## Source register
+- https://www.klei.com/games/dont-starve
+- Research references: turn909230search0; turn909230search1; turn909230search9; turn909230search12
+
+## Open questions
+- Exact platform/build and patch version for GameWave target.
+- Exhaustive levels/content/modes and unlock conditions.
+- Full control/settings/accessibility inventory.
+- Multiplayer/network, save, progression and entitlement behavior where applicable.
+- Independent hands-on QA and evidence capture.

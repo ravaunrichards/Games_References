@@ -1,27 +1,23 @@
-# Rights review — Dirt Rally
+# DiRT Rally — rights review
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+## Rights owner / control
+Codemasters/EA and third-party automotive, motorsport and music rights may apply. Store pages and promotional media are not a reuse licence. No commercial redistribution/modification rights established. Do not extract game files or use vehicle/team marks without permission.
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Source and asset policy
+Official product pages, press materials, store screenshots, trailers, manuals and community pages are evidence/discovery sources only. They do not grant GameWave commercial-use, modification, redistribution, sublicensing, public display or streaming rights.
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Required per-asset evidence
+- [ ] Original filename and original download page.
+- [ ] Source website and asset description.
+- [ ] File format and technical metadata.
+- [ ] Licence name/version and copyright owner.
+- [ ] Attribution text and placement requirements.
+- [ ] Explicit commercial-use permission.
+- [ ] Explicit modification permission.
+- [ ] Explicit redistribution / sublicensing permission.
+- [ ] Restrictions, territory, duration and platform limits.
+- [ ] Download date and SHA-256 checksum.
+- [ ] Legal review and approval recorded.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Current decision
+**PENDING — no proprietary media acquired or approved.** Use external links or original commissioned GameWave assets until the exact asset licence is approved.

@@ -1,1 +1,1 @@
-asset_id,asset_type,asset_name,source_page,source_file,creator_or_owner,license,license_version,commercial_use,modification,redistribution,attribution,restrictions,download_date,sha256,game_phase,local_path,status
+asset_id,asset_type,description,source_page,source_url,original_filename,stored_path,format,licence_name,licence_version,copyright_owner,attribution,commercial_use,modification,redistribution,restrictions,download_date,sha256,status

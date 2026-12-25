@@ -1,24 +1,15 @@
-# Controls and configurations — Dirt Rally
+# DiRT Rally — controls and settings
 
-**Research status:** UNRESEARCHED
+## Research baseline
+Racing wheel, gamepad and keyboard support must be verified per platform. Document steering, throttle, brake, handbrake, clutch, gear up/down, camera, reset, look directions, pause and co-driver note presentation. Record steering saturation, deadzone, linearity, vibration/FFB, transmission and assists from the actual options screen.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+## Required verification matrix
+- [ ] Exact platform, edition, region and build recorded.
+- [ ] Every gameplay action and menu action mapped from the shipped build/manual.
+- [ ] Keyboard/mouse, controller, touch and wheel mappings separated where applicable.
+- [ ] Remapping, sensitivity, deadzones, inversion and vibration/force-feedback recorded where available.
+- [ ] Audio, display, subtitle, language, HUD and accessibility settings inspected.
+- [ ] Defaults and configurable ranges captured with screenshots only where rights permit.
+- [ ] Input behavior tested on supported devices.
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+Unknown bindings must remain **NOT VERIFIED**, never guessed.

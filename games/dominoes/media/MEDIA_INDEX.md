@@ -1,28 +1,13 @@
-# Media index — Dominoes
+# Dominoes — media index
 
-**Status:** NOT DOWNLOADED  
-**Rights:** PENDING. Public visibility is not redistribution permission.
+Status: **EXTERNAL_REFERENCE_ONLY**. No proprietary image, video, audio, music, model, texture or other media was downloaded in this research pass.
 
-## Required image/video evidence
-| Sequence | Required reference | Source URL | Rights verified? | Local file | Checksum |
-|---|---|---|---|---|---|
-| 00 | Key art / cover | Pending | No | None | None |
-| 01 | Title screen / main menu | Pending | No | None | None |
-| 02 | Tutorials / onboarding | Pending | No | None | None |
-| 03 | Early gameplay phases | Pending | No | None | None |
-| 04 | Mid-game phases | Pending | No | None | None |
-| 05 | Late-game / endgame phases | Pending | No | None | None |
-| 06 | Characters / vehicles / plants / zombies / units | Pending | No | None | None |
-| 07 | Environments / maps / tracks / arenas | Pending | No | None | None |
-| 08 | HUD / menus / inventory / settings | Pending | No | None | None |
-| 09 | Cutscenes / story beats / endings | Pending | No | None | None |
-| 10 | Multiplayer / match results / tournament screens | Pending | No | None | None |
-| 11 | Expansions / DLC / version differences | Pending | No | None | None |
+| Media class | Reference | Rights status | Action |
+|---|---|---|---|
+| Official product imagery / screenshots | https://mobilityware.helpshift.com/hc/en/58-dominoes/faq/3806-basic-rules/ | Copyrighted; no reuse licence verified | Link externally; do not mirror |
+| Trailer / gameplay video | Official publisher channel/page to verify | Copyrighted; embedding terms must be checked | Link or approved embed only |
+| Music / sound effects | Game soundtrack and in-game audio | Rights not cleared | Do not extract or redistribute |
+| GameWave replacement media | Original commissioned artwork/audio | Must have written commercial and redistribution grant | Create and archive provenance |
 
-## Rules
-1. Prefer publisher/developer media galleries, official press kits and authorized storefront media.
-2. Store a binary image/video only if the precise licence or written permission allows repository redistribution and intended use.
-3. Otherwise record the source page and direct media page URL as an external reference; do not mirror it.
-4. Keep original file name, author, copyright holder, capture/source date, licence, attribution, restrictions and SHA-256.
-5. No asset extraction from game installs, archives, application bundles or protected sites.
-6. Do not use screenshots from fan sites as if they were official or openly licensed.
+## Acquisition gate
+For every candidate file, record original filename, source page, source website, description, format, licence name/version, copyright owner, attribution, commercial-use, modification and redistribution permissions, restrictions, acquisition date and SHA-256. Reject assets with unclear terms.
