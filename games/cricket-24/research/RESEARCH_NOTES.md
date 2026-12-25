@@ -1,28 +1,16 @@
-# Research notes — Cricket 24
+# Cricket 24 research notes
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Identity and scope
+Cricket 24 (2023) edition; PC/Steam, PlayStation and Xbox builds and updates must be compared. Do not silently merge Cricket 22 or later cricket titles.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+Cricket simulation covering international teams and competitions, The Ashes, domestic T20 leagues and career progression. Official store materials describe 300+ photogrammetry players, 50+ official stadiums, cross-platform online play and custom content sharing through the Academy. Pro Team is a separate card-collection mode with challenges and Auction mode.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay systems
+Choose match format, teams and venue → configure lineups and match settings → bat, bowl and field through innings → manage tactics, field placements and substitutions where supported → complete innings/result → progress career or tournament → edit/share community content or enter Pro Team challenges. Match rules vary by format.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open research
+Verify licensed team/player/competition availability by platform and region, current patch, full roster and stadium list, match formats/rules, career progression and contracts, Pro Team card odds/economy, online matchmaking and cross-play limitations, Academy moderation/import rules, exact controls, accessibility, save data and rights for any media.
+
+## Research discipline
+Cite official developer/publisher documentation and platform store records in the source register. Record capture date and target build for mutable facts. Do not infer unlisted content or present community wikis as primary evidence.

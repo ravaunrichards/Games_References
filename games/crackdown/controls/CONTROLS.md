@@ -1,24 +1,10 @@
-# Controls and configurations — Crackdown
+# Crackdown controls
 
-**Research status:** UNRESEARCHED
+Xbox 360 controller baseline; capture exact button map from original manual or in-game settings. Document movement, jump/climb, target/aim, fire, weapon swap, grenade, vehicle entry/drive, agency menu/map and co-op interactions. Do not substitute Crackdown 2/3 mappings.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
-
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Verification checklist
+- [ ] Record exact game version/build and platform.
+- [ ] Capture default mapping from in-game settings or official manual.
+- [ ] Record remapping, controller layouts, keyboard/mouse, touch or accessibility input as applicable.
+- [ ] Test every action in a clean save and record contextual exceptions.
+- [ ] Do not infer controls from another sequel, platform or edition.

@@ -1,28 +1,16 @@
-# Research notes — Company of heroes 3
+# Company of Heroes 3 research notes
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Identity and scope
+PC baseline (Steam release 2023-02-23); console editions are separate platform targets. Mediterranean theatre: Italy and North Africa.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+WWII real-time tactics/strategy. Two single-player experiences: Dynamic Italian Campaign and linear North African Operation; skirmish against AI and online PvP/co-op. Four multiplayer/co-op factions are listed by the storefront. Tactical pause is a single-player planning feature, not a claim about pausing online matches.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay systems
+Scout and capture territory; secure manpower/fuel/munitions and supply lines; build or reinforce squads and vehicles; use cover, suppression, flanking and combined arms; complete objectives or defeat enemy forces. The Italian campaign adds strategic-map decisions, company upgrades, supply-line planning, air/naval actions and branching outcomes.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open research
+Capture current patch and DLC inventory, current factions/battlegroups, every mission and objective, maps and modes, unit stats/counters, campaign decision branches/endings, multiplayer matchmaking/rank rules, current console parity, complete control maps, accessibility, save behaviour, performance, and all media rights.
+
+## Research discipline
+Cite official developer/publisher documentation and platform store records in the source register. Record capture date and target build for mutable facts. Do not infer unlisted content or present community wikis as primary evidence.

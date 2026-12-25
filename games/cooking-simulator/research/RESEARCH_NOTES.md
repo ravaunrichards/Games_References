@@ -1,28 +1,16 @@
-# Research notes — Cooking simulator
+# Cooking Simulator research notes
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Identity and scope
+Original Cooking Simulator PC/Steam release baseline (2019); do not conflate with VR, Pizza!, Sushi, BBQ, Food Network or other separately named products/DLC.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+First-person single-player cooking simulation with Career and Sandbox modes. The official developer describes a realistic kitchen, physics-driven ingredients, more than 80 recipes and more than 140 ingredients; Steam lists partial controller support.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay systems
+Career: accept customer orders; inspect recipe and ingredient quantities; prepare, cut, season and cook ingredients; manage heat, timing and doneness; plate and serve; receive evaluation/rewards; unlock recipes, perks and skills; grow restaurant reputation. Sandbox: freely experiment with tools, recipes and ingredients without career pressure.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open research
+Verify exact recipe and ingredient catalogues per current build, order generation and scoring formula, ingredient substitutions, equipment operation, unlock trees, economy, customer satisfaction, DLC entitlements, language/accessibility, save rules, platform parity and exact controls.
+
+## Research discipline
+Cite official developer/publisher documentation and platform store records in the source register. Record capture date and target build for mutable facts. Do not infer unlisted content or present community wikis as primary evidence.

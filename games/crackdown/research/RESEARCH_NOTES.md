@@ -1,28 +1,16 @@
-# Research notes — Crackdown
+# Crackdown research notes
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Identity and scope
+Original Crackdown (2007) Xbox 360 baseline only. Crackdown 2 and Crackdown 3 are separate entries; later backward-compatibility/service status must be documented separately.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+Open-world third-person action game set in Pacific City. The player is an Agency operative who fights criminal gangs, traverses a city, improves physical abilities through gameplay and dismantles gang leadership. The original game includes cooperative play; exact current online availability is not assumed.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay systems
+Explore districts → engage gang forces and activities → collect agility/strength/firearms/explosives/driving orbs and other progression pickups → improve operative attributes → locate and defeat gang lieutenants/bosses → weaken criminal factions → confront faction leadership and reclaim districts. Verify all activity types and orb counts against the original build.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open research
+Primary-source verification of original manual and complete controls, district/faction/boss lists, mission/activity inventory, orb types/counts, weapon/vehicle catalogue, skill thresholds, co-op player limits and service status, save/achievement rules, backward-compatibility details, accessibility and media rights.
+
+## Research discipline
+Cite official developer/publisher documentation and platform store records in the source register. Record capture date and target build for mutable facts. Do not infer unlisted content or present community wikis as primary evidence.

@@ -1,28 +1,16 @@
-# Research notes — Core keeper
+# Core Keeper research notes
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Identity and scope
+Version 1.0 launch baseline (2024-08-27 PC/PS5/Xbox Series X|S); later PS4, Xbox One and Switch releases/platform builds must be tracked independently, including current updates.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+1–8 player mining sandbox adventure set in an underground cavern. Solo play and online co-op; gather resources, craft tools, build a base, explore evolving biomes, level skills, fight Titans, farm, fish, cook, raise animals and encounter Cavelings.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay systems
+Start at the Core → mine and gather → craft equipment and workstations → explore biomes and discover resources/structures → fight enemies and bosses → upgrade skills and gear → expand base, farming and cooking → unlock progression and repeat deeper exploration. Co-op changes party coordination and world access; exact world-sharing rules require build verification.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open research
+Record current version/patch, all biomes and sub-biomes, complete enemy/boss roster and drops, crafting recipes, tools/weapons/armour, skill trees, fishing/cooking tables, pets/animals, vehicles, world generation and multiplayer save rules, difficulty/settings, accessibility, platform parity, controls and licensed media.
+
+## Research discipline
+Cite official developer/publisher documentation and platform store records in the source register. Record capture date and target build for mutable facts. Do not infer unlisted content or present community wikis as primary evidence.
