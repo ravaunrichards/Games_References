@@ -1,22 +1,15 @@
-# Feature matrix — Need For Speed Underground
+# Feature matrix — Need for Speed: Underground (2003)
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+**Status:** PROVISIONAL SOURCES FOUND. The rows below are not primary-source verified.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Evidence status | Provisional description | Source | GameWave research use |
+| --- | --- | --- | --- | --- |
+| Tuner street-racing theme | SECONDARY_SOURCE | Nighttime urban tuner culture and street-racing career. | MobyGames / GameFAQs | Study the genre, not protected car liveries or brands. |
+| Career and Quick Race | SECONDARY_SOURCE | Underground progression and standalone quick-race selection. | Digitized manual scan / secondary sources | Separate structured progression from free race modes. |
+| Race formats | SECONDARY_SOURCE | Circuit, Sprint, Drag, Drift and Knockout. | GameFAQs / StrategyWiki | Implement distinct event objectives and scoring. |
+| Performance customization | SECONDARY_SOURCE | Engine, turbo, nitrous, tires, brakes/suspension and performance improvements. | GameFAQs review | Model upgrade tradeoffs and handling consequences. |
+| Visual customization | SECONDARY_SOURCE | Body kits, rims, paint, neon, windows, decals and vinyls. | MobyGames / GameFAQs | Use original designs; licensed aftermarket parts require rights. |
+| Platform and online differences | NOT YET VERIFIED | Arcade, PC, PS2, Xbox and GameCube feature differences need separate review. | Mixed archival sources | Do not generalize arcade cabinet data. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Evidence rules
+Do not upgrade the catalogue to RESEARCHED_PARTIAL/VERIFIED until publisher/manual sources or direct game-build verification confirm the mechanics and platform-specific details. Secondary references are discovery aids, not rights grants or proof that a local asset can be redistributed.

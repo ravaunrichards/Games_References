@@ -1,24 +1,12 @@
-# Controls and configurations — Need for Speed: Carbon
+# Controls and settings — Need for Speed: Carbon (2006)
 
-**Research status:** UNRESEARCHED
+**Status:** NOT VERIFIED. Available third-party manuals/walkthroughs are leads, not validated control specifications.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / input | Available evidence | Verification |
+| --- | --- | --- |
+| PC keyboard/mouse | Full bindings not captured. | Pending exact PC manual. |
+| PlayStation 2 / Xbox 360 | Full controller mapping not captured. | Pending platform-specific manual. |
+| Crew / Canyon Duel actions | Role activation and stage instructions need in-game/manual capture. | Secondary guide/interview details mechanics only. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Required capture
+Capture exact edition/platform controls for steering, throttle, brake, handbrake, nitrous, gear changes, camera, look-back, map, SMS/messages, shop/race entry, garage/dyno, car customization and pause. For controls sourced from community guides, mark the source and cross-check against the matching retail manual. Do not infer one platform's defaults for another.

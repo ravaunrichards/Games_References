@@ -1,21 +1,15 @@
-# Phase and content index — Need for speed most wanted 2005
+# Race and career phase index — Need for Speed: Most Wanted (2005)
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** PROVISIONAL. Phase descriptions come from secondary sources and need primary/manual confirmation.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase / system | Provisional scope | Source | Evidence grade |
+| --- | --- | --- | --- | --- |
+| 01 | Rockport / career entry | Start the career and establish the player's car and rivals | MobyGames / GameFAQs | Secondary evidence |
+| 02 | Race events | Complete Circuit, Sprint, Drag, Tollbooth, Speedtrap and Lap Knockout examples | MobyGames | Secondary evidence; full platform variants pending |
+| 03 | Blacklist milestones / bounty | Complete milestone and bounty requirements to challenge a rival | MobyGames / GameFAQs | Secondary evidence |
+| 04 | Police pursuit | Manage vehicle heat, roadblocks, cooldown and escape | MobyGames / GameFAQs | Secondary evidence |
+| 05 | Pursuit Breakers / Speedbreaker | Use environmental takedowns and time-slowing handling assist | MobyGames / GameFAQs | Secondary evidence |
+| 06 | Blacklist rival duels | Defeat rivals to rise through the 15-member ranking | MobyGames | Secondary evidence |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirements
+Capture every career chapter, sponsor, rival/crew, territory, event mode, track/route, vehicle unlock, part unlock, challenge, tournament, online mode and platform-specific activity. Record exact source/page/build and distinguish original edition from ports, collector's editions or arcade versions.

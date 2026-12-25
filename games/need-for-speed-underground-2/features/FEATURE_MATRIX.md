@@ -1,22 +1,15 @@
-# Feature matrix — Need For Speed Underground 2
+# Feature matrix — Need for Speed: Underground 2 (2004)
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+**Status:** PROVISIONAL SOURCES FOUND. The rows below are not primary-source verified.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Evidence status | Provisional description | Source | GameWave research use |
+| --- | --- | --- | --- | --- |
+| Open-world racing | SECONDARY_SOURCE | Free-roam city exploration and race discovery. | MobyGames / GameFAQs | Build continuous traversal and discoverable content. |
+| Race formats | SECONDARY_SOURCE | Circuit, Sprint, Drag, Drift, Street X, URL and Outrun examples. | MobyGames / GameFAQs | Each event type needs distinct track/rules/scoring. |
+| Performance tuning | SECONDARY_SOURCE | Engine, turbo, drivetrain and performance attributes including acceleration/top speed/handling. | MobyGames / digitized manual | Show measurable tradeoffs to players. |
+| Visual customization | SECONDARY_SOURCE | Body kits, rims, paint, neon, vinyls and additional parts. | MobyGames / GameFAQs | Create original parts and licensed only where authorized. |
+| Garage / dyno / map | SECONDARY_SOURCE | Garage supports vehicle configuration and event/map access; dyno tuning is described by community guide. | GameFAQs guide | Separate garage, tune, map and event UX. |
+| Online / split-screen | NOT YET VERIFIED | Secondary sources conflict in player counts and platform support. | MobyGames / platform guides | Verify each platform and avoid relying on legacy online services. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Evidence rules
+Do not upgrade the catalogue to RESEARCHED_PARTIAL/VERIFIED until publisher/manual sources or direct game-build verification confirm the mechanics and platform-specific details. Secondary references are discovery aids, not rights grants or proof that a local asset can be redistributed.

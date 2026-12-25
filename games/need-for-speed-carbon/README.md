@@ -1,77 +1,55 @@
-# Need for Speed: Carbon
+# Need for Speed: Carbon (2006)
 
 - **Reference ID:** `need-for-speed-carbon`
-- **Reference categories:** franchise-additions
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** franchise-additions
+- **Research status:** `SOURCES_FOUND` — useful secondary/archived references located; primary verification incomplete
+- **Research checked:** 2026-12-25
+- **Evidence grade:** `SECONDARY / ARCHIVED`
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Research summary
+Need for Speed: Carbon (2006) combines street racing, crew-assisted events, territory control and canyon duels. Secondary records describe Palmont City divided into territories controlled by rival crews; players win races and challenge crew leaders to seize areas. A developer interview explains Canyon Duels as a two-stage follow/lead contest scored by proximity and separation. Carbon retains vehicle tuning and police pursuits while adding crew roles and AutoSculpt customization.
 
-## Source register
-**Publisher/source lead:** Electronic Arts / Need for Speed official franchise pages and title-specific support/media pages.
+## Provisional gameplay outline
+1. Enter Palmont City and build a racing crew.
+2. Compete in events across territories controlled by rival crews.
+3. Use the appropriate crew support role—such as drafter, scout or blocker—to shape race tactics.
+4. Win events and challenge crew leaders to gain territory.
+5. Complete the crew boss's city duel and Canyon Duel to claim control.
+6. Upgrade and AutoSculpt the vehicle as career progression unlocks new parts.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Provisional feature notes
+- Career mode is described as an open city with territories controlled by rival gangs/crews.
+- Crew support roles described by secondary references include drafters, scouts and blockers; crew members assist the player during races.
+- AutoSculpt changes the visual geometry of selected body components using sliders; it is a cosmetic system in the cited description.
+- Canyon Duel consists of two stages: follow the rival closely for points, then lead while preventing the opponent from catching up.
+- Territory progression requires winning events and challenging crew leaders.
+- Secondary game records list Circuit, Sprint, Speedtrap, Checkpoint, Drift and Canyon events; exact mode availability differs by platform.
+- Police pursuits and vehicle tuning continue as part of the series' core systems.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Need%20for%20Speed%3A%20Carbon%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Need%20for%20Speed%3A%20Carbon%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls status
+No complete current official button table was captured. The sources found focus on race design and career mechanics. Capture PC, PS2, Xbox 360, GameCube, PSP, Wii, DS and other release-specific controls separately; verify steering, throttle, brake, handbrake, nitrous, shift, camera, crew commands, map, race entry, car tuning and Canyon Duel prompts. Avoid assuming that controls match Most Wanted 2005 or Underground 2.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Sources located
+- **MobyGames — Need for Speed: Carbon** — https://www.mobygames.com/game/24726/need-for-speed-carbon/
+  - Source type: Secondary game-history database
+  - Scope: Palmont City, territory control, canyon duels, police pursuits, tuning and crew roles.
+- **Shacknews — Need for Speed Carbon Q&A** — https://www.shacknews.com/article/43120/need-for-speed-carbon-qa
+  - Source type: Developer interview / secondary publisher
+  - Scope: Developer explanation of the two-stage Canyon Duel follow/lead scoring structure.
+- **GameFAQs — Carbon Canyon Duel walkthrough** — https://gamefaqs.gamespot.com/ps2/933687-need-for-speed-carbon/faqs/46857
+  - Source type: Community walkthrough
+  - Scope: Canyon Checkpoint and Canyon Duel details plus crew support roles.
+- **Digitized Prima strategy guide** — https://ogxbox.co.uk/media/com_eshop/attachments/Need_for_Speed_Carbon_Strategy_Guide_Book.pdf
+  - Source type: Archived third-party strategy guide
+  - Scope: Palmon(t) City territory system, Canyon events, career progression and vehicle customization; publisher/guide provenance to be verified.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## Evidence limitations
+Primary official EA game page/manual was not located during this pass. Core mechanics are drawn from MobyGames, GameFAQs, a developer interview published by Shacknews and an archived strategy guide. Findings are partial and must be cross-checked against the exact platform release.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## GameWave guidance
+Use only genre-level racing, progression, customization and pursuit ideas as inspiration. Build original Gamewave maps, cars, livery, brands, crew characters, UI, physics, audio and code. Any real car/brand or publisher-owned element requires commercial rights. Do not download or copy original game assets from these sources.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
-
-## Required child folders
-```
-need-for-speed-carbon/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+## Rights and media
+All visual references remain linked externally. No publisher screenshots, cover art, gameplay footage, music, models, textures, vehicle files or code were acquired.

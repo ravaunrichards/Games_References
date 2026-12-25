@@ -1,27 +1,28 @@
-# Rights review — Need For Speed Underground
+# Rights review — Need for Speed: Underground (2003)
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+**Decision:** EXTERNAL REFERENCE ONLY; no asset acquisition or commercial reuse approved.  
+**Review date:** 2026-12-25
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Sources
+- MobyGames — Need for Speed: Underground: https://www.mobygames.com/game/11175/need-for-speed-underground/
+- GameFAQs — Need for Speed: Underground review: https://gamefaqs.gamespot.com/ps2/914761-need-for-speed-underground/reviews/64261
+- Digitized PS2 game manual: https://www.videogamemanual.com/PS2/Need%20for%20Speed-%20Underground%20%28USA%29.pdf
+- GLOBAL VR — Need for Speed Underground System Manual: https://service.globalvr.com/downloads/nfs/040-0049-01B-NFSU_System_Manual-web.pdf
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Rights assessment
+Electronic Arts and third-party automotive/parts rights holders control the game name, licensed car brands and likenesses, aftermarket logos, artwork, UI, models, audio, soundtrack and code. The secondary sources/manual scans are for research only; no game media or assets were copied. Gamewave must use original cars, liveries, sounds, tuning UI and environments or secure commercial rights.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Restrictions
+- The sources listed include third-party databases, walkthroughs and/or archive-hosted manuals.
+- A third-party guide or manual scan is not permission to redistribute the content or extract art.
+- Licensed car makes/models, manufacturer logos, aftermarket-part brands, liveries, music and game UI require separate rights.
+- No publisher/game media or executable assets were downloaded.
+
+## Asset clearance checklist
+- [ ] Identify rights holder for each specific file.
+- [ ] Obtain the exact asset licence and version or written permission.
+- [ ] Verify commercial use, editing, distribution, public display and sublicensing.
+- [ ] Verify third-party manufacturer/brand/trademark rights.
+- [ ] Record attribution, restrictions, source, original filename and acquisition date.
+- [ ] Record SHA-256 only after a licensed file is actually acquired.
+- [ ] Obtain independent approval before GameWave integration.

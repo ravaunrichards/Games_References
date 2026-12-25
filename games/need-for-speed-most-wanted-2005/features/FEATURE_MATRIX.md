@@ -1,22 +1,16 @@
-# Feature matrix — Need For Speed Most Wanted 2005
+# Feature matrix — Need for Speed: Most Wanted (2005)
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+**Status:** PROVISIONAL SOURCES FOUND. The rows below are not primary-source verified.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Evidence status | Provisional description | Source | GameWave research use |
+| --- | --- | --- | --- | --- |
+| Blacklist career | SECONDARY_SOURCE | 15 rival progression, race milestones and bounty requirements. | MobyGames | Create clear career tiers and objective gates. |
+| Rockport open world | SECONDARY_SOURCE | Connected city districts are explored between race/pursuit events. | MobyGames | Create original routes, districts and route discovery. |
+| Police pursuits | SECONDARY_SOURCE | Heat, escalating pursuit tactics and escape/cooldown. | MobyGames / GameFAQs | Build fair police AI and readable escalation. |
+| Pursuit Breakers | SECONDARY_SOURCE | Environmental structures can be triggered to disrupt police vehicles. | GameFAQs / MobyGames | Design original destructible set pieces with robust physics. |
+| Speedbreaker | SECONDARY_SOURCE | Temporary time-slowing/handling mechanic used for precision manoeuvres. | MobyGames | Build an original slow-time driving ability if desired. |
+| Vehicle customization | SECONDARY_SOURCE | Performance and visual upgrades tied to progression. | MobyGames | Use original/licensed vehicles and parts. |
+| Controls | NOT YET VERIFIED | One community Xbox 360 mapping found; exact official cross-platform layouts not captured. | GameFAQs | Do not treat as verified defaults. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Evidence rules
+Do not upgrade the catalogue to RESEARCHED_PARTIAL/VERIFIED until publisher/manual sources or direct game-build verification confirm the mechanics and platform-specific details. Secondary references are discovery aids, not rights grants or proof that a local asset can be redistributed.

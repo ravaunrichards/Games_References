@@ -6,59 +6,42 @@ Last updated: 2026-12-25
 
 - Total catalogue entries: **487**
 - `RESEARCHED_PARTIAL`: **30**
-- `SOURCES_FOUND`: **2**
-- `UNRESEARCHED`: **455**
+- `SOURCES_FOUND`: **6**
+- `UNRESEARCHED`: **451**
 - `RESEARCHED_VERIFIED` or `RESEARCHED_COMPLETE`: **0**
 
-These are source/research states, not playable-game or GameWave implementation counts. Reference folder scaffolding is not evidence of complete research, media acquisition or a playable title.
+A source-found record is not equivalent to verified game research. These numbers measure documentation status, not playable GameWave implementation.
 
-## Titles with partial primary-source research
+## Newly located legacy Need for Speed sources
 
-- Grand Theft Auto (1997)
-- Grand Theft Auto III
-- Grand Theft Auto IV
-- Grand Theft Auto V
-- Grand Theft Auto: San Andreas
-- Grand Theft Auto: Vice City
-- Grand Theft Auto Online
-- Red Dead Redemption 2
-- Cyberpunk 2077
-- Elden Ring
-- The Witcher 3: Wild Hunt
-- Fallout 4
-- Minecraft
-- Fortnite
-- PUBG: Battlegrounds
-- Apex Legends
-- Call of Duty: Warzone
-- Call of Duty: Black Ops (Black Ops 6 Multiplayer sample only)
-- VALORANT
-- Counter-Strike 2
-- Overwatch 2
-- League of Legends
-- Plants vs. Zombies (Original)
-- Plants vs. Zombies 2
-- Need for Speed Heat
-- Need for Speed Unbound
-- Need for Speed: Most Wanted (2012)
-- EA SPORTS FC 25
-- EA SPORTS FC 26
-- FIFA 23
+- Need for Speed: Underground (2003)
+- Need for Speed: Underground 2 (2004)
+- Need for Speed: Most Wanted (2005)
+- Need for Speed: Carbon (2006)
 
-## Latest batch
+These four remain `SOURCES_FOUND` because evidence located in this pass is mainly from third-party databases, community walkthroughs, archived manuals and a developer interview; a complete, verifiable original publisher/manual source set has not yet been established. The 2005 and 2012 Most Wanted games are separate entries.
 
-The sixth batch adds individual official-source records for Grand Theft Auto (1997), Grand Theft Auto III, Grand Theft Auto IV and Grand Theft Auto Online. The records distinguish the original top-down game, GTA III's 3D design, GTA IV's Niko Bellic narrative/Complete Edition and GTA Online's changing 2026 live-service content.
+## Research status definitions
+
+- `UNRESEARCHED`: folder/template exists; no reliable title-specific source research recorded.
+- `SOURCES_FOUND`: source leads exist; official/manual verification is not yet sufficient for partial research.
+- `RESEARCHED_PARTIAL`: meaningful title-specific facts are supported by primary sources or clearly described verified evidence, but major sections remain open.
+- `RESEARCHED_VERIFIED`: title scope and core features are fully sourced and checked for the defined edition/platform set.
+- `RESEARCHED_COMPLETE`: complete, reviewed edition/phase/control/feature/media/provenance/rights coverage for the documented scope.
 
 ## Rights and media status
 
-- Official publisher pages, support manuals and update pages are linked for research only.
-- No copyrighted publisher media, game packages, source code, models, textures, audio, maps or UI assets were acquired for this batch.
-- Public sources are not permission to commercially reproduce or redistribute game content.
-- GameWave must use original art, characters, locations, missions, vehicles, sound, UI and code or obtain explicit commercial licences.
-- GameWave is a feature inside TIKORA and is not a social-network product. Social/community mechanics observed in commercial reference titles are not authorization to add social networking to GameWave.
+- Publisher/third-party images remain external references only; no copyrighted images, game packages, vehicle models, textures, soundtrack, UI or code have been acquired.
+- Public sources and digitized manuals are not automatic permission to redistribute.
+- GameWave needs original vehicle designs, livery, maps, UI, sound and code, or explicit commercial licences for any real brands/content.
+- GameWave remains a feature within TIKORA and must not include social-network functionality.
 
-## Completion definition
+## Remaining work
 
-A title is complete only after its editions/platforms/versions are identified; all relevant menus, modes, settings and controls are recorded; every applicable mission/map/phase/progression path is indexed; key entities and mechanics are catalogued; local media/asset provenance, licence, attribution, restrictions, acquisition date and SHA-256 are recorded; and the research has been reviewed. Unknown information remains unknown.
+- 451 catalogue entries remain unresearched.
+- 6 have source leads, 4 of which are legacy Need for Speed sources requiring primary verification.
+- 30 are only partially researched; none are fully verified or complete.
+- Controls, maps, phases, game rosters, image/asset rights and exact edition differences still need systematic capture for all titles.
+- This reference-library work has not modified the GameWave application or created playable game implementations.
 
-GameWave's application and playable builds are not changed by this reference-repository work.
+A title is complete only after exact editions/platforms/builds are identified; modes, maps, missions, levels and all progression phases are indexed; controls and settings are captured per input device; assets/characters/vehicles/items are catalogued; media licences, attribution, restrictions and SHA-256 provenance are documented; and the record is reviewed. Unknown information must remain explicit.

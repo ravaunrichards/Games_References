@@ -1,75 +1,55 @@
 # Need for Speed: Most Wanted (2005)
 
 - **Reference ID:** `need-for-speed-most-wanted-2005`
-- **Reference categories:** franchise-additions
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** franchise-additions
+- **Research status:** `SOURCES_FOUND` — useful secondary/archived references located; primary verification incomplete
+- **Research checked:** 2026-12-25
+- **Evidence grade:** `SECONDARY / ARCHIVED`
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Research summary
+Need for Speed: Most Wanted (2005) is a distinct edition from the 2012 Criterion reimagining. Secondary sources describe a Rockport street-racing career organized around a 15-member Blacklist, with race results, milestones and bounty needed to challenge rivals. The game combines open-world exploration, vehicle customization and escalating police pursuits, including Pursuit Breakers and the Speedbreaker mechanic. Gameplay details remain secondary-source evidence pending a verified official game manual.
 
-## Source register
-**Source verification:** No 2005-specific official product/media page has been verified in this archive. The EA page discovered during the first search is for the 2012 release and must not be used as evidence for the 2005 edition. The 2005 title remains UNRESEARCHED until its correct edition-specific sources are found.
+## Provisional gameplay outline
+1. Begin the career and establish the player's position in Rockport's street-racing scene.
+2. Complete race events and police-pursuit milestones to earn bounty and meet requirements for the next Blacklist rival.
+3. Upgrade and customize cars as new parts and vehicles unlock.
+4. Evade police pursuits by using routes, hiding locations, Pursuit Breakers and vehicle performance.
+5. Challenge Blacklist rivals, defeat them in their required events and climb toward the top of the list.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Need%20for%20Speed%3A%20Most%20Wanted%20(2005)%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Need%20for%20Speed%3A%20Most%20Wanted%20(2005)%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Provisional feature notes
+- Secondary sources identify Rockport as the game's city and the Blacklist as a 15-rival progression system.
+- The opening story premise involves a BMW M3 GTR and rival Razor Callahan, but the full narrative/mission chain is not indexed here.
+- Race types described include Circuit, Sprint, Drag, Lap Knockout, Tollbooth and Speedtrap.
+- Career milestones and bounty are used to qualify for Blacklist challenges.
+- Police pursuits feature vehicle heat, escalating police tactics, roadblocks, spike strips and helicopters in higher escalation contexts.
+- Pursuit Breakers use marked structures/objects in the city to obstruct pursuing police vehicles.
+- Speedbreaker temporarily slows time and alters handling for precision driving/roadblock escape.
+- A GameFAQs PC walkthrough includes an Xbox 360 control reference; it is user-authored and not an official mapping.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Controls status
+A community guide lists Xbox 360 controls for driving/racing/pursuits: Left Stick steering; Right Stick shift in manual/drag; A handbrake/continue; B nitrous; X Speedbreaker/results; Y rear view/restart; RT accelerate; LT brake/reverse; RB camera; LB rear view; D-pad Up shop/event; Down Blacklist; Left map; Right SMS. This is an unverified secondary-source table, not a publisher manual. Confirm against the exact original Xbox 360 game build and capture PC/PS2/GameCube/PSP/DS controls separately.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## Sources located
+- **MobyGames — Need for Speed: Most Wanted (2005)** — https://www.mobygames.com/game/20125/need-for-speed-most-wanted/
+  - Source type: Secondary game-history database
+  - Scope: Rockport, Blacklist progression, race formats, vehicle heat, police pursuits, pursuit breakers and Speedbreaker.
+- **GameFAQs — Most Wanted 2005 PC walkthrough** — https://gamefaqs.gamespot.com/pc/927142-need-for-speed-most-wanted-2005/faqs/58501
+  - Source type: Community guide / walkthrough
+  - Scope: Blacklist, racing/free-roam/pursuit mechanics and an Xbox 360 control reference section.
+- **GameFAQs — Most Wanted walkthrough** — https://gamefaqs.gamespot.com/pc/927142-need-for-speed-most-wanted/faqs/47290
+  - Source type: Community guide
+  - Scope: Police tactics, roadblocks, Pursuit Breakers and cooldown mechanics.
+- **EA Forum — 2005 game availability** — https://forums.ea.com/discussions/need-for-speed-franchise-discussion-en/how-can-i-purcahse-need-for-speed-most-wanted-2005-to-play-on-my-current-pc/9465963
+  - Source type: Official EA forum response
+  - Scope: EA Community Manager response states the 2005 edition is no longer available through Origin; it does not verify gameplay mechanics.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Evidence limitations
+The official EA page/manual for the 2005 edition was not located in this search pass. MobyGames and GameFAQs provide useful but secondary descriptions. EA's forum confirms historic store availability, not game mechanics. The Xbox 360 control table is community-authored and must be cross-checked against the retail manual.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## GameWave guidance
+Use only genre-level racing, progression, customization and pursuit ideas as inspiration. Build original Gamewave maps, cars, livery, brands, crew characters, UI, physics, audio and code. Any real car/brand or publisher-owned element requires commercial rights. Do not download or copy original game assets from these sources.
 
-## Required child folders
-```
-need-for-speed-most-wanted-2005/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`SOURCES_FOUND` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+## Rights and media
+All visual references remain linked externally. No publisher screenshots, cover art, gameplay footage, music, models, textures, vehicle files or code were acquired.

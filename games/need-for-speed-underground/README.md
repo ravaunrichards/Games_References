@@ -1,77 +1,52 @@
-# Need for Speed: Underground
+# Need for Speed: Underground (2003)
 
 - **Reference ID:** `need-for-speed-underground`
-- **Reference categories:** franchise-additions
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** franchise-additions
+- **Research status:** `SOURCES_FOUND` — useful secondary/archived references located; primary verification incomplete
+- **Research checked:** 2026-12-25
+- **Evidence grade:** `SECONDARY / ARCHIVED`
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Research summary
+Need for Speed: Underground (2003) is a tuner-culture street-racing game with a career/Underground progression path, quick races and extensive visual/performance customization. Secondary sources and digitized manual references describe Circuit, Sprint, Drag, Drift and Knockout formats, plus parts, decals, vinyls, performance upgrades and unlockable cars. The arcade cabinet edition is a distinct build and must not be confused with PC/console controls or features.
 
-## Source register
-**Publisher/source lead:** Electronic Arts / Need for Speed official franchise pages and title-specific support/media pages.
+## Provisional gameplay outline
+1. Create/select a driver profile and choose the Underground career or Quick Race mode.
+2. Select a starter car and enter city street-racing events.
+3. Earn in-game currency and progress through race challenges.
+4. Unlock and install performance parts and visual customization as career milestones are completed.
+5. Compete in multiple race formats and advance toward higher ranking/story progression.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Provisional feature notes
+- Underground mode is described by secondary references as the career/story progression mode; Quick Race allows selecting unlocked cars/tracks and race settings.
+- Secondary guides list Circuit, Sprint, Drag, Drift and Lap Knockout, with tournament/ranked events in career progression.
+- Customization includes performance systems such as engine, turbo, nitrous, tires, suspension/brakes and visual body/interior/exterior options.
+- A digitized PS2 manual scan lists profile management, Quick Race, split-screen, options and online play; exact source authenticity and page-level controls require direct manual review.
+- A separate GLOBAL VR arcade manual describes a cabinet build with a 81-race career and up to four linked players. This is not evidence for the home console version.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Need%20for%20Speed%3A%20Underground%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Need%20for%20Speed%3A%20Underground%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls status
+The archived PS2 manual scan is a promising source for the original input/control diagrams, but its exact mappings have not been transcribed or cross-checked in this pass. The GLOBAL VR document is an arcade cabinet system manual and not a PC/console control source. Capture PS2, Xbox, GameCube, PC and arcade controls separately; do not claim cross-version parity.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Sources located
+- **MobyGames — Need for Speed: Underground** — https://www.mobygames.com/game/11175/need-for-speed-underground/
+  - Source type: Secondary game-history/review database
+  - Scope: Street-racing theme, customization, Career/Underground and Quick Race modes, and race-type examples.
+- **GameFAQs — Need for Speed: Underground review** — https://gamefaqs.gamespot.com/ps2/914761-need-for-speed-underground/reviews/64261
+  - Source type: Community review / secondary source
+  - Scope: Career progression, car customization and Circuit/Sprint/Drift/Drag modes.
+- **Digitized PS2 game manual** — https://www.videogamemanual.com/PS2/Need%20for%20Speed-%20Underground%20%28USA%29.pdf
+  - Source type: Archived manual scan on third-party host
+  - Scope: Menu structure and Underground/Quick Race, split-screen, online and profile options; original publisher provenance must be verified.
+- **GLOBAL VR — Need for Speed Underground System Manual** — https://service.globalvr.com/downloads/nfs/040-0049-01B-NFSU_System_Manual-web.pdf
+  - Source type: Official arcade cabinet system manual hosted by GLOBAL VR
+  - Scope: Arcade cabinet version only: licensed tuner cars, 81-race career, tournament/linked play; not the console/PC game manual.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## Evidence limitations
+Only secondary sources and third-party hosted manual scans were located in this pass. No current official EA product page/manual URL with confirmed publisher hosting was verified. The arcade system manual is specific to the GLOBAL VR cabinet build. All title mechanics and controls remain provisional pending primary-source/manual cross-check.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## GameWave guidance
+Use only genre-level racing, progression, customization and pursuit ideas as inspiration. Build original Gamewave maps, cars, livery, brands, crew characters, UI, physics, audio and code. Any real car/brand or publisher-owned element requires commercial rights. Do not download or copy original game assets from these sources.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
-
-## Required child folders
-```
-need-for-speed-underground/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+## Rights and media
+All visual references remain linked externally. No publisher screenshots, cover art, gameplay footage, music, models, textures, vehicle files or code were acquired.

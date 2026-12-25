@@ -1,77 +1,54 @@
-# Need for Speed: Underground 2
+# Need for Speed: Underground 2 (2004)
 
 - **Reference ID:** `need-for-speed-underground-2`
-- **Reference categories:** franchise-additions
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** franchise-additions
+- **Research status:** `SOURCES_FOUND` — useful secondary/archived references located; primary verification incomplete
+- **Research checked:** 2026-12-25
+- **Evidence grade:** `SECONDARY / ARCHIVED`
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Research summary
+Need for Speed: Underground 2 expands tuner street racing into a free-roam city experience with exploration, hidden race events, rival outruns and a deep tuning garage. Secondary references describe Circuit, Sprint, Drag, Drift and other event types, alongside performance and visual parts. City naming and platform feature differences are not fully reconciled in the available records, so the definitive map and platform matrix remain pending.
 
-## Source register
-**Publisher/source lead:** Electronic Arts / Need for Speed official franchise pages and title-specific support/media pages.
+## Provisional gameplay outline
+1. Enter career/free-roam progression and select or acquire a vehicle.
+2. Explore the open city to locate race events, shops, rivals and hidden challenges.
+3. Compete in a range of racing formats and earn currency/reputation.
+4. Use the garage and dyno/tuning systems to install performance and visual parts.
+5. Improve vehicle acceleration, top speed and handling to qualify for tougher events.
+6. Continue through race league/career progression and optional multiplayer modes where the original service/platform supports them.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Provisional feature notes
+- Secondary references describe an open-city environment with free-roam driving, race discovery and vehicle/shop exploration.
+- Race formats include Circuit, Sprint, Drag and Drift; other secondary guides list Street X, URL and Outrun events.
+- Tuning includes engine/turbo/drivetrain and other performance parts, plus body kits, rims, paint, neon, vinyls and interior/exterior parts.
+- The garage/dyno and world-map systems support vehicle changes and event discovery.
+- Online/local multiplayer player counts differ by platform; available secondary catalogue details conflict and require manual/version verification.
+- A third-party digitized PS2 manual scan includes vehicle selection, performance ratings and customization instructions; it was not copied into the repository.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Need%20for%20Speed%3A%20Underground%202%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Need%20for%20Speed%3A%20Underground%202%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls status
+No complete platform control map has been transcribed. A digitized PS2 manual and GameFAQs guides are available as leads, but exact button assignments must be confirmed from the exact edition. Capture PS2, Xbox, GameCube and PC controls separately, including steering, throttle/brake, handbrake, nitrous, gear shift, camera, world map, SMS, race entry, garage and tuning menus.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Sources located
+- **MobyGames — Need for Speed: Underground 2** — https://www.mobygames.com/game/15699/need-for-speed-underground-2/
+  - Source type: Secondary game-history database
+  - Scope: Open-city tuner racing, Metro/Bayview naming discrepancy, race types, tuning parts and multiplayer platform differences.
+- **GameFAQs — Underground 2 PS2 guide** — https://gamefaqs.gamespot.com/ps2/920467-need-for-speed-underground-2/faqs/33994
+  - Source type: Community walkthrough
+  - Scope: Garage, dyno tuning, race types, world map, hidden events and career progression.
+- **GameFAQs — Underground 2 PS2 guide (alternate entry)** — https://gamefaqs.gamespot.com/ps2/920467-need-for-speed-underground-2/faqs/34283
+  - Source type: Community walkthrough
+  - Scope: Free-roam map, race/shop markers and route guidance.
+- **Digitized PS2 game manual scan** — https://www.videogamemanual.com/PS2/Need%20for%20Speed-%20Underground%202%20%28NFS%20Collector%27s%20Series%29%20%28USA%29.pdf
+  - Source type: Archived manual scan on third-party host
+  - Scope: Vehicle selection, performance ratings and customization workflow; publisher source provenance not confirmed.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## Evidence limitations
+Primary publisher sources were not located in this pass. The archive includes secondary databases, community walkthroughs and a third-party-hosted digitized manual. Some city names/player counts in secondary descriptions differ or conflict; treat them as provisional until checked against the exact game copy/manual.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## GameWave guidance
+Use only genre-level racing, progression, customization and pursuit ideas as inspiration. Build original Gamewave maps, cars, livery, brands, crew characters, UI, physics, audio and code. Any real car/brand or publisher-owned element requires commercial rights. Do not download or copy original game assets from these sources.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
-
-## Required child folders
-```
-need-for-speed-underground-2/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+## Rights and media
+All visual references remain linked externally. No publisher screenshots, cover art, gameplay footage, music, models, textures, vehicle files or code were acquired.

@@ -1,27 +1,28 @@
-# Rights review — Need For Speed Carbon
+# Rights review — Need for Speed: Carbon (2006)
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+**Decision:** EXTERNAL REFERENCE ONLY; no asset acquisition or commercial reuse approved.  
+**Review date:** 2026-12-25
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Sources
+- MobyGames — Need for Speed: Carbon: https://www.mobygames.com/game/24726/need-for-speed-carbon/
+- Shacknews — Need for Speed Carbon Q&A: https://www.shacknews.com/article/43120/need-for-speed-carbon-qa
+- GameFAQs — Carbon Canyon Duel walkthrough: https://gamefaqs.gamespot.com/ps2/933687-need-for-speed-carbon/faqs/46857
+- Digitized Prima strategy guide: https://ogxbox.co.uk/media/com_eshop/attachments/Need_for_Speed_Carbon_Strategy_Guide_Book.pdf
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Rights assessment
+Electronic Arts/Criterion and third-party automakers/parts brands control Need for Speed Carbon's name, Palmont City, licensed cars, crew characters, territory design, UI, models, textures, music, sound and code. Secondary guides and developer interview are research references only. No images, car models, music or game packages were copied. Gamewave should use original cars, territories, crews and visuals or secure commercial licences.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Restrictions
+- The sources listed include third-party databases, walkthroughs and/or archive-hosted manuals.
+- A third-party guide or manual scan is not permission to redistribute the content or extract art.
+- Licensed car makes/models, manufacturer logos, aftermarket-part brands, liveries, music and game UI require separate rights.
+- No publisher/game media or executable assets were downloaded.
+
+## Asset clearance checklist
+- [ ] Identify rights holder for each specific file.
+- [ ] Obtain the exact asset licence and version or written permission.
+- [ ] Verify commercial use, editing, distribution, public display and sublicensing.
+- [ ] Verify third-party manufacturer/brand/trademark rights.
+- [ ] Record attribution, restrictions, source, original filename and acquisition date.
+- [ ] Record SHA-256 only after a licensed file is actually acquired.
+- [ ] Obtain independent approval before GameWave integration.

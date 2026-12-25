@@ -1,24 +1,12 @@
-# Controls and configurations — Need for Speed: Most Wanted (2005)
+# Controls and settings — Need for Speed: Most Wanted (2005)
 
-**Research status:** Official product source located; control documentation still requires title/platform verification.
+**Status:** NOT VERIFIED. Available third-party manuals/walkthroughs are leads, not validated control specifications.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / input | Available evidence | Verification |
+| --- | --- | --- |
+| Xbox 360 (secondary guide) | Left stick steer; RT accelerate; LT brake/reverse; B nitrous; X Speedbreaker; RB camera; D-pad left map; down Blacklist; right SMS. | GameFAQs guide; secondary/unverified; confirm against retail manual. |
+| PC | Complete verified keyboard/mouse mappings not captured. | Pending original PC manual. |
+| PS2 / GameCube / PSP / DS | Complete mappings not captured. | Separate edition/manual capture required. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Required capture
+Capture exact edition/platform controls for steering, throttle, brake, handbrake, nitrous, gear changes, camera, look-back, map, SMS/messages, shop/race entry, garage/dyno, car customization and pause. For controls sourced from community guides, mark the source and cross-check against the matching retail manual. Do not infer one platform's defaults for another.
