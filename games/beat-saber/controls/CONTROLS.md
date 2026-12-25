@@ -1,24 +1,26 @@
-# Controls and configurations — Beat Saber
+# Controls and settings — Beat Saber
 
-**Research status:** UNRESEARCHED
+Status: partial; no unsupported default mappings asserted.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+## Verified control model
+Motion controllers are required for the VR play style; each controller represents a saber. Swing direction and color matching, plus physical ducking/side-stepping, are core inputs. Exact controller bindings, calibration, handedness, play-area setup and comfort options differ by headset and require device-specific capture.
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
+## Platform verification matrix
+| Platform/input | Current evidence | Still required |
+|---|---|---|
+| PC keyboard/mouse | Not fully mapped | Defaults, remapping, sensitivity, menu navigation |
+| Controller | Platform support varies | Exact button map, vibration, dead zones |
+| Touch/VR | VR motion controllers and physical movement are core inputs. | Exact gestures/calibration and supported devices |
 
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
+## Settings audit
+- [ ] Graphics/display/performance
+- [ ] Audio/music/effects/voice
+- [ ] Input mapping/sensitivity
+- [ ] Camera/HUD
+- [ ] Difficulty/rules
+- [ ] Accessibility/comfort
+- [ ] Language/subtitles
+- [ ] Network/account/privacy
+- [ ] Save/cloud
 
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+Record only observed settings for the exact build.

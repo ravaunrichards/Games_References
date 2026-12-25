@@ -1,21 +1,17 @@
-# Phase and content index — Black myth wukong
+# Phase index — Black Myth: Wukong
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: partial, not exhaustive.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Sequence | Phase | Mechanics/content | Evidence | Verified |
+|---|---|---|---|---|
+| 01 | Opening sequence and prologue | Single-player action RPG rooted in Chinese mythology and Journey to the West. PlayStation and PM Studios describe the Destined One's journey, exploration of myt | https://www.playstation.com/en-us/games/black-myth-wukong/ | Partial |
+| 02 | chapter-based exploration | Single-player action RPG rooted in Chinese mythology and Journey to the West. PlayStation and PM Studios describe the Destined One's journey, exploration of myt | https://www.pm-studios.com/games/black-myth-wukong | Partial |
+| 03 | shrine/checkpoint and upgrade interactions | Single-player action RPG rooted in Chinese mythology and Journey to the West. PlayStation and PM Studios describe the Destined One's journey, exploration of myt | https://www.playstation.com/en-us/games/black-myth-wukong/ | Partial |
+| 04 | standard enemy encounters | Single-player action RPG rooted in Chinese mythology and Journey to the West. PlayStation and PM Studios describe the Destined One's journey, exploration of myt | https://www.pm-studios.com/games/black-myth-wukong | Partial |
+| 05 | elite/Yaoguai boss battles | Single-player action RPG rooted in Chinese mythology and Journey to the West. PlayStation and PM Studios describe the Destined One's journey, exploration of myt | https://www.playstation.com/en-us/games/black-myth-wukong/ | Partial |
+| 06 | hidden areas and side quests | Single-player action RPG rooted in Chinese mythology and Journey to the West. PlayStation and PM Studios describe the Destined One's journey, exploration of myt | https://www.pm-studios.com/games/black-myth-wukong | Partial |
+| 07 | spell/skill/equipment progression | Single-player action RPG rooted in Chinese mythology and Journey to the West. PlayStation and PM Studios describe the Destined One's journey, exploration of myt | https://www.playstation.com/en-us/games/black-myth-wukong/ | Partial |
+| 08 | chapter transitions | Single-player action RPG rooted in Chinese mythology and Journey to the West. PlayStation and PM Studios describe the Destined One's journey, exploration of myt | https://www.pm-studios.com/games/black-myth-wukong | Partial |
+| 09 | final chapter/endings. Exact named chapter, boss, secret and ending inventory remains open. | Single-player action RPG rooted in Chinese mythology and Journey to the West. PlayStation and PM Studios describe the Destined One's journey, exploration of myt | https://www.playstation.com/en-us/games/black-myth-wukong/ | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+Full inventory of all applicable levels, missions, maps, songs, challenges, bosses, modes, endings and DLC is still required. Add source evidence and permitted media references per phase.

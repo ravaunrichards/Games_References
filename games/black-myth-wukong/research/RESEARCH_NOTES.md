@@ -1,28 +1,16 @@
-# Research notes — Black myth wukong
+# Research notes — Black Myth: Wukong
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Game Science action RPG released 2024; PS5 and PC builds are separate platform scopes; do not assume console parity for all settings.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+Single-player action RPG rooted in Chinese mythology and Journey to the West. PlayStation and PM Studios describe the Destined One's journey, exploration of mythic lands, powerful foes, staff techniques, spells, abilities, weapons, equipment, transformations and magic vessels. Narrative includes character stories and adversaries with distinct strengths. Detailed chapter/secret-area/boss roster and PC/PS5 performance settings require further documentation.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Primary-source bibliography
+| Source | URL | Source type | What it supports |
+|---|---|---|---|
+| 1 | https://www.playstation.com/en-us/games/black-myth-wukong/ | Publisher/developer/product | Product identity and/or documented mechanics |
+| 2 | https://www.pm-studios.com/games/black-myth-wukong | Official platform, FAQ or rules | Product identity and/or documented mechanics |
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open research
+Complete all edition/build/platform details, settings and controls, exhaustive content rosters and phase inventory, media permissions, asset provenance and independent review. Distinguish facts from inference.

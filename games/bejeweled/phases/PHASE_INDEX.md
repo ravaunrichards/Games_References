@@ -1,21 +1,17 @@
-# Phase and content index — Bejeweled
+# Phase index — Bejeweled
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: partial, not exhaustive.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Sequence | Phase | Mechanics/content | Evidence | Verified |
+|---|---|---|---|---|
+| 01 | Title/menu and mode selection | EA identifies Bejeweled as a PopCap match-3 puzzle franchise. Official franchise pages distinguish Bejeweled Blitz's timed 60-second puzzle rounds, Rare Gems an | https://www.ea.com/games/bejeweled | Partial |
+| 02 | tutorial | EA identifies Bejeweled as a PopCap match-3 puzzle franchise. Official franchise pages distinguish Bejeweled Blitz's timed 60-second puzzle rounds, Rare Gems an | https://www.ea.com/games/bejeweled/bejeweled-stars?setLocale=en-us | Partial |
+| 03 | standard match-3 board | EA identifies Bejeweled as a PopCap match-3 puzzle franchise. Official franchise pages distinguish Bejeweled Blitz's timed 60-second puzzle rounds, Rare Gems an | https://www.ea.com/games/bejeweled | Partial |
+| 04 | match resolution and cascades | EA identifies Bejeweled as a PopCap match-3 puzzle franchise. Official franchise pages distinguish Bejeweled Blitz's timed 60-second puzzle rounds, Rare Gems an | https://www.ea.com/games/bejeweled/bejeweled-stars?setLocale=en-us | Partial |
+| 05 | special gem/boost activation | EA identifies Bejeweled as a PopCap match-3 puzzle franchise. Official franchise pages distinguish Bejeweled Blitz's timed 60-second puzzle rounds, Rare Gems an | https://www.ea.com/games/bejeweled | Partial |
+| 06 | timed Blitz round or Stars level objective (edition-specific) | EA identifies Bejeweled as a PopCap match-3 puzzle franchise. Official franchise pages distinguish Bejeweled Blitz's timed 60-second puzzle rounds, Rare Gems an | https://www.ea.com/games/bejeweled/bejeweled-stars?setLocale=en-us | Partial |
+| 07 | score/results | EA identifies Bejeweled as a PopCap match-3 puzzle franchise. Official franchise pages distinguish Bejeweled Blitz's timed 60-second puzzle rounds, Rare Gems an | https://www.ea.com/games/bejeweled | Partial |
+| 08 | level/constellation progression | EA identifies Bejeweled as a PopCap match-3 puzzle franchise. Official franchise pages distinguish Bejeweled Blitz's timed 60-second puzzle rounds, Rare Gems an | https://www.ea.com/games/bejeweled/bejeweled-stars?setLocale=en-us | Partial |
+| 09 | leaderboard/reward screens. | EA identifies Bejeweled as a PopCap match-3 puzzle franchise. Official franchise pages distinguish Bejeweled Blitz's timed 60-second puzzle rounds, Rare Gems an | https://www.ea.com/games/bejeweled | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+Full inventory of all applicable levels, missions, maps, songs, challenges, bosses, modes, endings and DLC is still required. Add source evidence and permitted media references per phase.

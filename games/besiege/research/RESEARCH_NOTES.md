@@ -1,28 +1,18 @@
 # Research notes — Besiege
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Spiderling Studios PC/console title; Playdigious mobile port treated as a distinct control/UI variant. DLC campaigns separately indexed.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+Physics-based construction sandbox in which players assemble mechanical siege machines from blocks and weapons, then test them against destructible environments and objectives. Spiderling/Playdigious sources describe 70+ blocks, 55 campaign levels across four island nations, sandbox levels, machine Workshop sharing and multiplayer. The Splintered Sea adds a 10-level ocean campaign and water-focused blocks; The Broken Beyond adds an 11-level space campaign, space blocks, orbital mechanics and fuel systems.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Primary-source bibliography
+| Source | URL | Source type | What it supports |
+|---|---|---|---|
+| 1 | https://www.spiderlingstudios.com/ | Publisher/developer/product | Product identity and/or documented mechanics |
+| 2 | https://store.steampowered.com/app/346010/Besiege | Official platform, FAQ or rules | Product identity and/or documented mechanics |
+| 3 | https://playdigious.com/games/besiege | Official platform, FAQ or rules | Product identity and/or documented mechanics |
+| 4 | https://playdigious.com/press/besiege | Official platform, FAQ or rules | Product identity and/or documented mechanics |
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open research
+Complete all edition/build/platform details, settings and controls, exhaustive content rosters and phase inventory, media permissions, asset provenance and independent review. Distinguish facts from inference.
