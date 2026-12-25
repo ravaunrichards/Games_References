@@ -1,22 +1,13 @@
-# Feature matrix — Csr Racing 2
+# CSR Racing 2 feature matrix
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
-
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+| Area | Evidence | Status |
+|---|---|---|
+| Identity/scope | Mobile free-to-play drag-racing live service for iOS/Android. Events, car licences, currencies and offers are mutable; record dated app version and region. | PARTIAL |
+| Core gameplay | Straight-line drag racing built around licensed cars, collection, tuning and online crews. Official sources describe real-time races, crews, paint/rim/brake/interior customization, tuning gear ratios/tyre pressure/nitrous timing, stripping duplicate cars for fusion parts, Crew Battles and live events. | PARTIAL |
+| Systems | Drag racing; licensed car collection; detailed interiors; cosmetic customization; performance upgrades; gear ratio/tyre/nitrous tuning; stripping/fusion; Crew Battles; online crews/chat; multiplayer races; live events/rankings. | PARTIAL |
+| Controls/settings | Touch timing controls: launch, gear shifts, nitrous. Capture exact timing windows and UI positions from current iOS/Android build; do not assume layouts or accessibility identical. | PENDING |
+| Full content | Current licensed car roster/rarity, upgrade/fusion tables, event calendar, campaign chapters/bosses, crew seasons, matchmaking, economy, random-item disclosures, IAP, ads, account/cloud save, accessibility and controls. | PENDING |
+| Platform parity | Build-by-build verification required | PENDING |
+| Accessibility | Official and direct-build review required | PENDING |
+| Media/licensing | No assets acquired; rights pending | PENDING |
+| QA | No game build executed | NOT TESTED |

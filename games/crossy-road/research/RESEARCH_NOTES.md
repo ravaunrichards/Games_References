@@ -1,28 +1,15 @@
-# Research notes — Crossy road
+# Crossy Road research notes
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Original 2014 endless arcade hopper; exclude Disney Crossy Road, Crossy Road Castle and other spin-offs.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+Endless arcade hopper. Navigate roads, railways, rivers and other hazards; unlock collectible characters. Official press kit describes same-device multiplayer. Current store listing advertises 300+ characters and 28+ worlds; counts are mutable.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay
+Choose character → hop forward/sideways/back to time crossings → avoid traffic, trains, water and hazards → collect coins where available → continue for score → unlock characters and retry.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open research
+Current character/world roster, unlock rules, hazards, scoring, daily challenges, leaderboard, ads/IAP, local multiplayer limits, accessibility, save sync and platform controls.
+
+Use official developer/publisher and platform sources. Date mutable live-service facts and tie them to a specific build/region.

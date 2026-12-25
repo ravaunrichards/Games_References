@@ -1,22 +1,13 @@
-# Feature matrix — Crossy Road
+# Crossy Road feature matrix
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
-
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+| Area | Evidence | Status |
+|---|---|---|
+| Identity/scope | Original 2014 endless arcade hopper; exclude Disney Crossy Road, Crossy Road Castle and other spin-offs. | PARTIAL |
+| Core gameplay | Endless arcade hopper. Navigate roads, railways, rivers and other hazards; unlock collectible characters. Official press kit describes same-device multiplayer. Current store listing advertises 300+ characters and 28+ worlds; counts are mutable. | PARTIAL |
+| Systems | Endless score chase; varied traffic/rail/river obstacles; unlockable characters; themed worlds; coins; platform-specific local multiplayer. | PARTIAL |
+| Controls/settings | Mobile touch: tap forward, swipe laterally/back; verify current platform implementation. Apple TV, desktop, controller and same-device multiplayer inputs require separate capture. | PENDING |
+| Full content | Current character/world roster, unlock rules, hazards, scoring, daily challenges, leaderboard, ads/IAP, local multiplayer limits, accessibility, save sync and platform controls. | PENDING |
+| Platform parity | Build-by-build verification required | PENDING |
+| Accessibility | Official and direct-build review required | PENDING |
+| Media/licensing | No assets acquired; rights pending | PENDING |
+| QA | No game build executed | NOT TESTED |

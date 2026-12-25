@@ -1,22 +1,13 @@
-# Feature matrix — Cut The Rope
+# Cut the Rope feature matrix
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
-
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+| Area | Evidence | Status |
+|---|---|---|
+| Identity/scope | Original Cut the Rope only; not 2, Experiments, Time Travel, Magic, Remastered or Daily. Original page lists 17 boxes/425 levels; verify target edition. | PARTIAL |
+| Core gameplay | Physics puzzle starring Om Nom. Cut ropes in the right order/timing so swinging/falling candy reaches Om Nom while collecting stars and avoiding hazards. ZeptoLab's original page lists 17 boxes and 425 levels, hidden prizes and superpowers. | PARTIAL |
+| Systems | Rope-cutting physics; candy swing/fall; star collection; themed boxes; bubbles/air cushions/spikes; hidden prizes; superpowers in supported levels; Om Nom animations. Do not import sequel mechanics. | PARTIAL |
+| Controls/settings | Touch: swipe rope to cut; tap interactive objects/abilities where present. Mouse/controller mappings vary by edition/platform; record exact build. Timing and physics matter more than complex combos. | PENDING |
+| Full content | All 425 advertised level solutions/inventory, box names, object interactions, scoring, prizes, power-ups, current availability, edition changes, ads/IAP, cloud saves, accessibility, controls and media rights. | PENDING |
+| Platform parity | Build-by-build verification required | PENDING |
+| Accessibility | Official and direct-build review required | PENDING |
+| Media/licensing | No assets acquired; rights pending | PENDING |
+| QA | No game build executed | NOT TESTED |

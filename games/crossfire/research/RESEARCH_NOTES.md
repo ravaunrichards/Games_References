@@ -1,28 +1,15 @@
-# Research notes — Crossfire
+# CrossFire research notes
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Original online PC FPS franchise; not Crossfire: Legion or the separate single-player cinematic Crossfire title.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+Team-based online FPS with regional versions and evolving modes. Smilegate lists PC platform, Smilegate as developer and regional publishers including Tencent (China) and VTC Online (Vietnam). Exact feature set varies by territory and build.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay
+Select region/client and server → authenticate → choose mode/room → select team/loadout → play objective/round-based match → receive results/progression → adjust equipment and queue again. Round rules vary by mode.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open research
+Exact regional service/client, current build, active modes/maps/weapons, ranked rules, matchmaking, anti-cheat, servers, monetization, account systems, accessibility, controls and live-service status. Separate all similarly named spin-offs.
+
+Use official developer/publisher and platform sources. Date mutable live-service facts and tie them to a specific build/region.

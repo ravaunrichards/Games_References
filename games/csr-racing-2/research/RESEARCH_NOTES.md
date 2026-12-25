@@ -1,28 +1,15 @@
-# Research notes — Csr racing 2
+# CSR Racing 2 research notes
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Mobile free-to-play drag-racing live service for iOS/Android. Events, car licences, currencies and offers are mutable; record dated app version and region.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+Straight-line drag racing built around licensed cars, collection, tuning and online crews. Official sources describe real-time races, crews, paint/rim/brake/interior customization, tuning gear ratios/tyre pressure/nitrous timing, stripping duplicate cars for fusion parts, Crew Battles and live events.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay
+Acquire car → enter drag event → launch and shift with timing inputs/nitrous → earn cash/keys/parts → upgrade and tune → collect/fuse parts and customize → progress through Crew Battles, events and crew competition.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open research
+Current licensed car roster/rarity, upgrade/fusion tables, event calendar, campaign chapters/bosses, crew seasons, matchmaking, economy, random-item disclosures, IAP, ads, account/cloud save, accessibility and controls.
+
+Use official developer/publisher and platform sources. Date mutable live-service facts and tie them to a specific build/region.

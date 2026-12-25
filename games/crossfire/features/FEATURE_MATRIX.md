@@ -1,22 +1,13 @@
-# Feature matrix — Crossfire
+# CrossFire feature matrix
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
-
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+| Area | Evidence | Status |
+|---|---|---|
+| Identity/scope | Original online PC FPS franchise; not Crossfire: Legion or the separate single-player cinematic Crossfire title. | PARTIAL |
+| Core gameplay | Team-based online FPS with regional versions and evolving modes. Smilegate lists PC platform, Smilegate as developer and regional publishers including Tencent (China) and VTC Online (Vietnam). Exact feature set varies by territory and build. | PARTIAL |
+| Systems | Online FPS; regional PC service; competitive team play; mode/map/weapon catalogue and progression are version- and region-dependent. | PARTIAL |
+| Controls/settings | PC keyboard/mouse baseline. Capture exact region-client bindings for movement, aim/fire, reload, crouch, jump, weapon switch, interaction, voice, sensitivity and remapping; do not assume regional defaults match. | PENDING |
+| Full content | Exact regional service/client, current build, active modes/maps/weapons, ranked rules, matchmaking, anti-cheat, servers, monetization, account systems, accessibility, controls and live-service status. Separate all similarly named spin-offs. | PENDING |
+| Platform parity | Build-by-build verification required | PENDING |
+| Accessibility | Official and direct-build review required | PENDING |
+| Media/licensing | No assets acquired; rights pending | PENDING |
+| QA | No game build executed | NOT TESTED |
