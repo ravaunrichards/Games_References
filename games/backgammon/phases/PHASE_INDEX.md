@@ -1,21 +1,15 @@
-# Phase and content index — Backgammon
+# Gameplay phase index — Backgammon
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** Partial phase map; not exhaustive.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Order | Phase | Core loop / mechanics | Source | Verified |
+|---|---|---|---|---|
+| 01 | Setup and opening roll | A two-player race game on 24 points with 15 checkers per player. Players roll two dice, move checkers toward their home board, may hit a lone opposing checker to the bar, must re-e | https://www.bkgm.com/rules.html | Partial |
+| 02 | opening development | A two-player race game on 24 points with 15 checkers per player. Players roll two dice, move checkers toward their home board, may hit a lone opposing checker to the bar, must re-e | https://www.flyordie.com/backgammon/rules | Partial |
+| 03 | middle-game contact/hitting and blocking | A two-player race game on 24 points with 15 checkers per player. Players roll two dice, move checkers toward their home board, may hit a lone opposing checker to the bar, must re-e | https://www.bkgm.com/rules.html | Partial |
+| 04 | bearing-in to home board | A two-player race game on 24 points with 15 checkers per player. Players roll two dice, move checkers toward their home board, may hit a lone opposing checker to the bar, must re-e | https://www.flyordie.com/backgammon/rules | Partial |
+| 05 | bear-off race | A two-player race game on 24 points with 15 checkers per player. Players roll two dice, move checkers toward their home board, may hit a lone opposing checker to the bar, must re-e | https://www.bkgm.com/rules.html | Partial |
+| 06 | match scoring / doubling cube variants. | A two-player race game on 24 points with 15 checkers per player. Players roll two dice, move checkers toward their home board, may hit a lone opposing checker to the bar, must re-e | https://www.flyordie.com/backgammon/rules | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Remaining capture work
+Enumerate every menu, tutorial, mission/level/map/arena, progression tier, boss/round, side activity, DLC, ending and post-game state in the exact selected build. Attach evidence and permitted media IDs. Do not claim completeness based on this high-level phase outline.

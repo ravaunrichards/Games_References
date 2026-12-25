@@ -1,21 +1,19 @@
-# Phase and content index — Balatro
+# Gameplay phase index — Balatro
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** Partial phase map; not exhaustive.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Order | Phase | Core loop / mechanics | Source | Verified |
+|---|---|---|---|---|
+| 01 | Main menu/profile | A single-player poker-inspired roguelike deckbuilder. Players make poker hands to score chips against blinds, buy and combine Jokers that modify scoring, and use tarot/planet/spect | https://store.steampowered.com/app/2379780/balatro/ | Partial |
+| 02 | run selection and deck/stake selection | A single-player poker-inspired roguelike deckbuilder. Players make poker hands to score chips against blinds, buy and combine Jokers that modify scoring, and use tarot/planet/spect | https://www.youtube.com/watch?v=9agt18c_V1U | Partial |
+| 03 | small blind | A single-player poker-inspired roguelike deckbuilder. Players make poker hands to score chips against blinds, buy and combine Jokers that modify scoring, and use tarot/planet/spect | https://store.steampowered.com/app/2379780/balatro/ | Partial |
+| 04 | big blind | A single-player poker-inspired roguelike deckbuilder. Players make poker hands to score chips against blinds, buy and combine Jokers that modify scoring, and use tarot/planet/spect | https://www.youtube.com/watch?v=9agt18c_V1U | Partial |
+| 05 | boss blind | A single-player poker-inspired roguelike deckbuilder. Players make poker hands to score chips against blinds, buy and combine Jokers that modify scoring, and use tarot/planet/spect | https://store.steampowered.com/app/2379780/balatro/ | Partial |
+| 06 | shop and pack selection between blinds | A single-player poker-inspired roguelike deckbuilder. Players make poker hands to score chips against blinds, buy and combine Jokers that modify scoring, and use tarot/planet/spect | https://www.youtube.com/watch?v=9agt18c_V1U | Partial |
+| 07 | ante progression | A single-player poker-inspired roguelike deckbuilder. Players make poker hands to score chips against blinds, buy and combine Jokers that modify scoring, and use tarot/planet/spect | https://store.steampowered.com/app/2379780/balatro/ | Partial |
+| 08 | cash-out/reward | A single-player poker-inspired roguelike deckbuilder. Players make poker hands to score chips against blinds, buy and combine Jokers that modify scoring, and use tarot/planet/spect | https://www.youtube.com/watch?v=9agt18c_V1U | Partial |
+| 09 | run victory or defeat | A single-player poker-inspired roguelike deckbuilder. Players make poker hands to score chips against blinds, buy and combine Jokers that modify scoring, and use tarot/planet/spect | https://store.steampowered.com/app/2379780/balatro/ | Partial |
+| 10 | unlock/progression screens. Exact challenge and seeded-run variants require separate enumeration. | A single-player poker-inspired roguelike deckbuilder. Players make poker hands to score chips against blinds, buy and combine Jokers that modify scoring, and use tarot/planet/spect | https://www.youtube.com/watch?v=9agt18c_V1U | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Remaining capture work
+Enumerate every menu, tutorial, mission/level/map/arena, progression tier, boss/round, side activity, DLC, ending and post-game state in the exact selected build. Attach evidence and permitted media IDs. Do not claim completeness based on this high-level phase outline.

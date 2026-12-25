@@ -1,21 +1,18 @@
-# Phase and content index — Battlefield
+# Gameplay phase index — Battlefield
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** Partial phase map; not exhaustive.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Order | Phase | Core loop / mechanics | Source | Verified |
+|---|---|---|---|---|
+| 01 | Campaign mission progression | EA describes Battlefield 6 as combined-arms warfare with infantry, land/air/sea vehicles, squad-based class play and tactical destruction. Four classes are Assault, Support, Engine | https://www.ea.com/games/battlefield/battlefield-6 | Partial |
+| 02 | multiplayer lobby and class/loadout selection | EA describes Battlefield 6 as combined-arms warfare with infantry, land/air/sea vehicles, squad-based class play and tactical destruction. Four classes are Assault, Support, Engine | https://www.ea.com/games/battlefield/battlefield-6/features | Partial |
+| 03 | deployment | EA describes Battlefield 6 as combined-arms warfare with infantry, land/air/sea vehicles, squad-based class play and tactical destruction. Four classes are Assault, Support, Engine | https://help.ea.com/en/articles/battlefield/battlefield-6/game-modes/ | Partial |
+| 04 | objective-based combat | EA describes Battlefield 6 as combined-arms warfare with infantry, land/air/sea vehicles, squad-based class play and tactical destruction. Four classes are Assault, Support, Engine | https://help.ea.com/en/articles/battlefield/battlefield-6/class-guide/ | Partial |
+| 05 | vehicle/infantry combined-arms phases | EA describes Battlefield 6 as combined-arms warfare with infantry, land/air/sea vehicles, squad-based class play and tactical destruction. Four classes are Assault, Support, Engine | https://help.ea.com/en/articles/battlefield/battlefield-6/vehicles-guide/ | Partial |
+| 06 | match end/results | EA describes Battlefield 6 as combined-arms warfare with infantry, land/air/sea vehicles, squad-based class play and tactical destruction. Four classes are Assault, Support, Engine | https://www.ea.com/games/battlefield/battlefield-6 | Partial |
+| 07 | REDSEC/Ranked | EA describes Battlefield 6 as combined-arms warfare with infantry, land/air/sea vehicles, squad-based class play and tactical destruction. Four classes are Assault, Support, Engine | https://www.ea.com/games/battlefield/battlefield-6/features | Partial |
+| 08 | Portal custom experiences | EA describes Battlefield 6 as combined-arms warfare with infantry, land/air/sea vehicles, squad-based class play and tactical destruction. Four classes are Assault, Support, Engine | https://help.ea.com/en/articles/battlefield/battlefield-6/game-modes/ | Partial |
+| 09 | seasonal/live events. Exact mission names, current maps and playlist rotation remain to be indexed. | EA describes Battlefield 6 as combined-arms warfare with infantry, land/air/sea vehicles, squad-based class play and tactical destruction. Four classes are Assault, Support, Engine | https://help.ea.com/en/articles/battlefield/battlefield-6/class-guide/ | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Remaining capture work
+Enumerate every menu, tutorial, mission/level/map/arena, progression tier, boss/round, side activity, DLC, ending and post-game state in the exact selected build. Attach evidence and permitted media IDs. Do not claim completeness based on this high-level phase outline.

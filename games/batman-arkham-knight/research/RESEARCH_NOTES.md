@@ -1,28 +1,24 @@
-# Research notes — Batman arkham knight
+# Research notes — Batman: Arkham Knight
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Rocksteady's 2015 original release; PC, PlayStation 4 and Xbox One. Edition/DLC and PC version differences tracked separately.
+
+## Verified primary-source facts
+Rocksteady action-adventure finale set across Gotham City, featuring Batman, Scarecrow and an ensemble of villains. DC confirms the Batmobile is newly drivable in this entry and the game spans Gotham's streets and skyline. Steam confirms single-player, full Xbox controller support and PC release metadata. The broader Arkham combat, stealth, detective and traversal mechanics are present as franchise lineage, but detailed move lists, mission/side-quest catalogues and DLC require further source capture.
 
 ## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+| 1 | https://www.dc.com/games/batman-arkham-knight-2015 | Publisher/developer/store/rules source | Primary reference | 2026-12-25 | Product identity and core features |
+| 2 | https://store.steampowered.com/app/208650/batman-arkham-knight/ | Publisher/developer/store/rules source | Primary reference | 2026-12-25 | Additional verified details |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+| # | Source URL | Source type | Date checked | Evidence |
+|---|---|---|---|---|
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Outstanding research
+- Complete platform/build and release lineage.
+- Full menus, settings, controls and accessibility details.
+- Full level/mission/map/mode/entity/roster catalogue.
+- AI, scoring, progression, economy, save and network behavior.
+- Full visual/audio design evidence from authorized media.
+- Licence terms for each proposed reused asset.
+
+Separate sourced facts from hypotheses. Community sources may supplement primary sources but must not replace them where official documentation exists.

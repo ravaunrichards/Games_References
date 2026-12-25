@@ -1,24 +1,26 @@
-# Controls and configurations — Balatro
+# Controls and settings — Balatro
 
-**Research status:** UNRESEARCHED
+**Research status:** Partial; exact platform defaults are not fully verified.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+## Verified control evidence
+Verified input support includes mouse-only, touch-only and full controller support on the Steam listing. Exact default button/keyboard mappings are platform/build-specific and must be captured from the selected build; do not infer a universal mapping.
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
+## Platform matrix
+| Platform/input | Verified information | Outstanding |
+|---|---|---|
+| PC keyboard/mouse | Mouse-only option verified. | Full defaults, remapping, sensitivity and UI navigation |
+| Controller | Full controller support confirmed by Steam. | Button-by-button mapping and platform differences |
+| Touch | Touch-only option confirmed by Steam. | Exact touch gestures and device layouts |
 
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
+## Settings checklist
+- [ ] Graphics/display/performance
+- [ ] Audio mix, music, effects, voice and volume
+- [ ] Input sensitivity, dead zones and remapping
+- [ ] Camera/HUD/UI options
+- [ ] Difficulty/gameplay rules
+- [ ] Accessibility and color/vision options
+- [ ] Language/subtitles
+- [ ] Network/privacy/account options
+- [ ] Save/cloud behavior
 
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+Do not infer absent options. Record exact values from the selected edition and build.

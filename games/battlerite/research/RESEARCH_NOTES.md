@@ -1,28 +1,24 @@
 # Research notes — Battlerite
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Stunlock Studios PC release (2017); distinguish Battlerite Royale and Bloodline Champions as separate products.
+
+## Verified primary-source facts
+Stunlock describes Battlerite as a team arena brawler with short, intense PvP matches. Steam specifies 2v2 and 3v3 battles, Champions with unique abilities, top-down shooter/fighting-game mix, WASD movement and cursor-based aiming, skillshots/projectile dodging, and Battlerites that upgrade/customize abilities. Cosmetic customization includes weapons, outfits and victory stances. Current/legacy service state and complete champion roster need separate verification.
 
 ## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+| 1 | https://www.stunlock.com/games | Publisher/developer/store/rules source | Primary reference | 2026-12-25 | Product identity and core features |
+| 2 | https://store.steampowered.com/app/504370/Battlerite/ | Publisher/developer/store/rules source | Primary reference | 2026-12-25 | Additional verified details |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+| # | Source URL | Source type | Date checked | Evidence |
+|---|---|---|---|---|
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Outstanding research
+- Complete platform/build and release lineage.
+- Full menus, settings, controls and accessibility details.
+- Full level/mission/map/mode/entity/roster catalogue.
+- AI, scoring, progression, economy, save and network behavior.
+- Full visual/audio design evidence from authorized media.
+- Licence terms for each proposed reused asset.
+
+Separate sourced facts from hypotheses. Community sources may supplement primary sources but must not replace them where official documentation exists.
