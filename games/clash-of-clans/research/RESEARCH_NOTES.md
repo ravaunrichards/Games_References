@@ -1,28 +1,25 @@
-# Research notes — Clash of clans
+# Research notes — Clash of Clans
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+Status: RESEARCHED_PARTIAL  
+Checked: 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official source register
+| Source | URL | Verified evidence |
+| --- | --- | --- |
+| Supercell — Clash of Clans official page | https://supercell.com/en/games/clashofclans/ | Village building, army creation and clan-based gameplay |
+| Supercell Support — About Heroes & Pets | https://support.supercell.com/clash-of-clans/en/articles/about-heroes-pets-9.html | Current six Heroes, Hero Hall levels, abilities, equipment and pets |
+| Supercell — Clash of Clans official news | https://supercell.com/en/games/clashofclans/ | Current news references including Town Hall 19 and current seasonal changes |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Supported findings
+- Village construction [Verified]: Customize a village and build defenses/structures. — Supercell official page
+- Army training [Verified]: Train an army and attack rival villages. — Supercell official page
+- Clan systems [Verified]: Join a Clan or create one as a persistent group. — Supercell official page
+- Heroes [Verified]: Six Home Village Heroes documented: Barbarian King, Archer Queen, Minion Prince, Grand Warden, Royal Champion and Dragon Duke. — Supercell Support
+- Hero abilities/equipment/pets [Verified]: Each Hero has an active ability; Hero Equipment and Hero Pets can modify battle performance. — Supercell Support
+- Progression [Partial]: Hero Hall unlock levels and Town Hall 19 current-news reference; complete upgrade matrix not captured. — Supercell Support / news
+- Controls / complete unit catalog [Not yet researched]: Full mobile UI, troop/spell/defense catalogue not indexed. — Pending
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Research limitations
+Official sources verify broad village/army/clan gameplay and current Heroes. Full troop/spell/defense/pet/gear roster, upgrade costs/levels, attack rules, war formats, base layouts, controls and current event rotations remain open.
+
+Further work must capture exact platform/build scope, modes, maps, characters/units/items, controls, settings, update history and licensing. Keep date-specific live-service facts separate from stable mechanics.

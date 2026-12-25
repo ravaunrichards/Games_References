@@ -1,22 +1,16 @@
 # Feature matrix — Among Us
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: PARTIAL.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Status | Verified detail | Evidence source | GameWave research implication |
+| --- | --- | --- | --- | --- |
+| Role asymmetry | Verified | Crewmates complete tasks and eject Impostors; Impostors sabotage, kill and deceive. | Innersloth official page | Design hidden-role mechanics with fair information limits. |
+| 4–15 players | Verified | Online or local Wi-Fi group play with 4–15 players. | Innersloth official page | Use real authenticated session state. |
+| Task system | Verified | Completing tasks advances the group task bar for Crewmate victory. | Innersloth official page | Build clear multi-step task state. |
+| Information tools | Verified | Admin map and Security cameras help monitor crew movements. | Innersloth official page | Create balanced surveillance/information systems. |
+| Meetings / voting | Verified | Report bodies, call emergency meetings and vote to eject suspected Impostors. | Innersloth official page | Build transparent timed discussion/voting logic. |
+| Sabotage / vents | Verified | Impostors disrupt ship systems, close doors and use vents to move. | Innersloth official page | Support role-limited abilities and counterplay. |
+| Controls / variants | Not yet researched | Full platform controls and all map/role variants not catalogued. | Pending | Capture per client/version. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Safeguards
+Reference features are not GameWave implementation claims. Use original content and validate actual gameplay, fairness, accessibility, persistence, device support, performance and security in GameWave.

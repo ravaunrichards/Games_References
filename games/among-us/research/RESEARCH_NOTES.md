@@ -1,28 +1,25 @@
-# Research notes — Among us
+# Research notes — Among Us
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+Status: RESEARCHED_PARTIAL  
+Checked: 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official source register
+| Source | URL | Verified evidence |
+| --- | --- | --- |
+| Innersloth — Among Us official game page | https://www.innersloth.com/games/among-us/ | Current game description, 4–15 players, core roles, tasks, meetings, maps and sabotage |
+| Innersloth — Among Us press kit | https://www.innersloth.com/press-kit-among-us/ | Game history, platform release context and role objectives |
+| Innersloth — latest official news | https://www.innersloth.com/games/among-us/ | Dec 2026 update/news references |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Supported findings
+- Role asymmetry [Verified]: Crewmates complete tasks and eject Impostors; Impostors sabotage, kill and deceive. — Innersloth official page
+- 4–15 players [Verified]: Online or local Wi-Fi group play with 4–15 players. — Innersloth official page
+- Task system [Verified]: Completing tasks advances the group task bar for Crewmate victory. — Innersloth official page
+- Information tools [Verified]: Admin map and Security cameras help monitor crew movements. — Innersloth official page
+- Meetings / voting [Verified]: Report bodies, call emergency meetings and vote to eject suspected Impostors. — Innersloth official page
+- Sabotage / vents [Verified]: Impostors disrupt ship systems, close doors and use vents to move. — Innersloth official page
+- Controls / variants [Not yet researched]: Full platform controls and all map/role variants not catalogued. — Pending
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Research limitations
+Official sources explain the basic role loop and group size, but full map variants, role variants, task list, cooldown/balance settings, moderation rules, all controls and platform parity are not documented in this batch.
+
+Further work must capture exact platform/build scope, modes, maps, characters/units/items, controls, settings, update history and licensing. Keep date-specific live-service facts separate from stable mechanics.

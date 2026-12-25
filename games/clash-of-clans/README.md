@@ -1,77 +1,55 @@
 # Clash of Clans
 
-- **Reference ID:** `clash-of-clans`
-- **Reference categories:** strategy-war, mobile
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- Catalogue ID: `clash-of-clans`
+- Category: strategy-war;mobile
+- Status: `RESEARCHED_PARTIAL`
+- Research date: 2026-12-25
+- Media: external links only
+- Rights: pending
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Mobile base-building and strategy game centered on upgrading a village, training armies and attacking rival bases. Supercell's official page describes village customization, army building and clan participation. Current Supercell support identifies six Home Village Heroes and their unlock/upgrade milestones at Hero Hall levels. Town Hall 19 and the current hero roster make this a live-service title whose structures, units and level caps require versioned records.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core gameplay flow
+1. Build and upgrade the Home Village and defensive structures.
+2. Collect resources and use builders/research facilities to progress buildings, troops and spells.
+3. Train an army and select troops, spells, Heroes and equipment for an attack.
+4. Scout a target base, deploy troops and Heroes strategically, and destroy structures while managing the battle timer.
+5. Join or create a clan and participate in clan-oriented events/wars where available.
+6. Continue upgrading village, army and Heroes as Town Hall/Hero Hall levels unlock new content.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified feature matrix
+- **Village construction [Verified]:** Customize a village and build defenses/structures. (Source: Supercell official page) Build grid-based base placement with upgrade dependencies.
+- **Army training [Verified]:** Train an army and attack rival villages. (Source: Supercell official page) Design troop roles and battle deployment.
+- **Clan systems [Verified]:** Join a Clan or create one as a persistent group. (Source: Supercell official page) Clan features are documented for the reference game only; do not add social networking to GameWave.
+- **Heroes [Verified]:** Six Home Village Heroes documented: Barbarian King, Archer Queen, Minion Prince, Grand Warden, Royal Champion and Dragon Duke. (Source: Supercell Support) Version current roster and unlock levels.
+- **Hero abilities/equipment/pets [Verified]:** Each Hero has an active ability; Hero Equipment and Hero Pets can modify battle performance. (Source: Supercell Support) Create distinct unit/gear systems.
+- **Progression [Partial]:** Hero Hall unlock levels and Town Hall 19 current-news reference; complete upgrade matrix not captured. (Source: Supercell Support / news) Version all levels and build costs.
+- **Controls / complete unit catalog [Not yet researched]:** Full mobile UI, troop/spell/defense catalogue not indexed. (Source: Pending) Capture current client.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Clash%20of%20Clans%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Clash%20of%20Clans%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls
+| Platform/context | Verified options | Limitations |
+| --- | --- | --- |
+| Android/iOS touch | Full current UI and action mapping not captured. | Capture current village, army edit and battle HUD. |
+| Base editor | Placement, rotate, edit mode and layout slots need exact capture. | Capture editor controls. |
+| Battle deployment | Troop selection, spell placement, Hero ability and surrender controls not captured. | Capture attack HUD. |
+| Accessibility | Complete current options not researched. | Capture device-specific settings. |
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official sources
+- **Supercell — Clash of Clans official page**: https://supercell.com/en/games/clashofclans/
+  - Village building, army creation and clan-based gameplay
+- **Supercell Support — About Heroes & Pets**: https://support.supercell.com/clash-of-clans/en/articles/about-heroes-pets-9.html
+  - Current six Heroes, Hero Hall levels, abilities, equipment and pets
+- **Supercell — Clash of Clans official news**: https://supercell.com/en/games/clashofclans/
+  - Current news references including Town Hall 19 and current seasonal changes
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation
+Use high-level mechanics only as reference. Build original GameWave characters, maps, world, tasks, objectives, units, abilities, art, audio, UI and code or obtain explicit commercial licences. Social/clan/community features in reference games do not authorize social networking in GameWave.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media and rights
+Only external links are recorded. No copyrighted publisher screenshots, art, assets, game files, audio, code or models were copied.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Open scope
+Official sources verify broad village/army/clan gameplay and current Heroes. Full troop/spell/defense/pet/gear roster, upgrade costs/levels, attack rules, war formats, base layouts, controls and current event rotations remain open.
 
-## Required child folders
-```
-clash-of-clans/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+Partial research only; this is not a completed implementation.

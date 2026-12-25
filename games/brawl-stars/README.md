@@ -1,77 +1,54 @@
 # Brawl Stars
 
-- **Reference ID:** `brawl-stars`
-- **Reference categories:** moba, mobile
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- Catalogue ID: `brawl-stars`
+- Category: moba;mobile
+- Status: `RESEARCHED_PARTIAL`
+- Research date: 2026-12-25
+- Media: external links only
+- Rights: pending
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Fast-paced mobile team/action shooter with collectible Brawlers and rotating objective modes. Supercell's current official page describes 100+ Brawlers and 15+ modes. Official support describes rotating event slots for Trophy, Ranked, Free Play, Map Maker and Special events, with mode rotation changing maps and rules. Officially documented examples include Showdown, Gem Grab, Knockout, Wipeout, Basket Brawl, Duels, Bounty and other event variants.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core gameplay flow
+1. Choose a currently available event slot and mode.
+2. Select a Brawler and configure available gadgets, star powers, gears or other build options (full current catalogue pending).
+3. Enter a match and complete the objective: collect/hold gems, survive, score goals, eliminate opponents or control zones depending on mode.
+4. Use the Brawler's attack, Super and movement to coordinate with teammates or outplay opponents.
+5. Earn trophies, Ranked progress and Brawl Pass XP through available modes and events.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified feature matrix
+- **Brawler roster [Verified]:** Official page advertises 100+ Brawlers to collect, upgrade and master. (Source: Supercell official page) Version roster and unlock method must be tracked.
+- **Mode variety [Verified]:** Official page advertises 15+ modes; support lists detailed event modes. (Source: Supercell official page / support) Use modular mode-specific rule sets.
+- **Showdown [Verified]:** Solo, Duo and Trio variants; last Brawler(s) standing. (Source: Supercell Support Game Modes) Survival rules and arena boundaries.
+- **Gem Grab [Verified]:** 3v3 mode; collect ten gems and hold until timer expires. (Source: Supercell Support Game Modes) Objective possession/holding.
+- **Knockout / Wipeout [Verified]:** Round-elimination and points-based team variants described by official support. (Source: Supercell Support Game Modes) Clear elimination and score logic.
+- **Event rotation [Verified]:** Trophy slots rotate every 24 hours, Ranked 30 days, Free Play 2 hours, Map Maker 24 hours; special events vary. (Source: Supercell Support Game Modes) Time-stamp mode availability.
+- **Controls / full Brawler ability matrix [Not yet researched]:** Full touch controls and ability catalog not captured. (Source: Pending) Capture current client by Brawler/build.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Brawl%20Stars%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Brawl%20Stars%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls
+| Platform/context | Verified options | Limitations |
+| --- | --- | --- |
+| Android/iOS touch | Full current joystick/action button map not captured. | Capture live HUD, aim settings and button layout. |
+| Attack/Super controls | Actions differ by selected Brawler and mode. | Document per Brawler and current build. |
+| Accessibility/sensitivity | Complete options not researched. | Capture controls/settings screens. |
+| Alternate inputs | Controller/platform parity not verified in this batch. | Verify exact support. |
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official sources
+- **Supercell — Brawl Stars official page**: https://supercell.com/brawlstars/en/
+  - 100+ Brawlers, 15+ modes and current promotional content
+- **Supercell Support — Game Modes**: https://support.supercell.com/brawl-stars/en/articles/game-modes-14.html
+  - Mode rules, event slot durations and rotation
+- **Supercell Support — Brawler information hub**: https://support.supercell.com/brawl-stars/en/
+  - Official game support and Brawler systems
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation
+Use high-level mechanics only as reference. Build original GameWave characters, maps, world, tasks, objectives, units, abilities, art, audio, UI and code or obtain explicit commercial licences. Social/clan/community features in reference games do not authorize social networking in GameWave.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media and rights
+Only external links are recorded. No copyrighted publisher screenshots, art, assets, game files, audio, code or models were copied.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Open scope
+Official pages verify the current broad Brawler/mode count and event rotation, but those are live-service values that may change. Full Brawler roster, abilities, maps, balance, controls, progression, ranked scoring and all seasonal events remain open.
 
-## Required child folders
-```
-brawl-stars/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+Partial research only; this is not a completed implementation.

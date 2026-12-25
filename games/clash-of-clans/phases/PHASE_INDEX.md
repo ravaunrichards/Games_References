@@ -1,21 +1,15 @@
-# Phase and content index — Clash of clans
+# Phase and progression index — Clash of Clans
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: PARTIAL. High-level flow only.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase | Description | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Village setup | Build/upgrade Home Village structures and defenses | Supercell official page | Verified |
+| 02 | Resource progression | Collect resources and upgrade structures/army | Official game systems | High-level |
+| 03 | Army composition | Select troops, spells, Heroes and equipment | Supercell Support | Verified system; full catalog pending |
+| 04 | Attack deployment | Deploy forces against an opponent base | Supercell official page | Verified |
+| 05 | Clan participation | Join a clan and participate in group events/wars | Supercell official page | Verified |
+| 06 | Town Hall/Hero Hall progression | Unlock and upgrade heroes and village content | Supercell Support | Verified; full level grid pending |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion checklist
+Index all campaign chapters, quests, maps, modes, mission objectives, characters/classes/units, equipment, skills, expansions, live events and endings. Record edition, platform, build and source. For live-service titles, time-stamp availability and rotation.

@@ -1,13 +1,4 @@
-sequence,subject,source_page,direct_media_url,creator_or_owner,license,redistribution_allowed,attribution,restrictions,capture_date,sha256,local_path,status
-00,"Official cover / key art",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-01,"Title screen and main menu",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-02,"First-run setup and tutorial",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-03,"Early gameplay / first phase",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-04,"Mid-game / intermediate phase",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-05,"Advanced gameplay / endgame",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-06,"Characters, vehicles, plants, zombies, units or equipment",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-07,"Maps, routes, arenas and environments",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-08,"HUD, inventory, menus and UI",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-09,"Controls, graphics, audio and accessibility settings",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-10,"Cutscenes, story beats and endings",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-11,"Multiplayer, results, DLC and version differences",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
+"sequence","subject","source_page","direct_media_url","creator_or_owner","license","redistribution_allowed","attribution","restrictions","capture_date","sha256","local_path","status"
+"01","Official Diablo IV page","https://diablo4.blizzard.com/en-us/","","Blizzard","Publisher-owned / external reference only","NO","https://diablo4.blizzard.com/en-us/","No local media acquired","2026-12-25","","","EXTERNAL_REFERENCE_ONLY"
+"02","Vessel of Hatred page","https://diablo4.blizzard.com/en-us/vessel-of-hatred","","Blizzard","Publisher-owned / external reference only","NO","https://diablo4.blizzard.com/en-us/vessel-of-hatred","No local media acquired","2026-12-25","","","EXTERNAL_REFERENCE_ONLY"
+"03","Lord of Hatred page","https://diablo4.blizzard.com/en-us/lord-of-hatred","","Blizzard","Publisher-owned / external reference only","NO","https://diablo4.blizzard.com/en-us/lord-of-hatred","No local media acquired","2026-12-25","","","EXTERNAL_REFERENCE_ONLY"

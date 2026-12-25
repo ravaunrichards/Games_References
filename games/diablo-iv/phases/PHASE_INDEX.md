@@ -1,21 +1,16 @@
-# Phase and content index — Diablo iv
+# Phase and progression index — Diablo IV
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: PARTIAL. High-level flow only.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase | Description | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Character / realm creation | Create character and choose Seasonal or Eternal Realm | Blizzard official page | Verified |
+| 02 | Class/build selection | Choose class and develop skills/passives | Blizzard official page / Lord of Hatred | Verified broad system |
+| 03 | Sanctuary exploration | Travel through regions and complete quests | Blizzard official page | Verified |
+| 04 | Combat / dungeon progression | Fight enemies and clear dungeons/strongholds | Blizzard official page | Verified |
+| 05 | Loot / build refinement | Equip and customize gear and build power | Blizzard official page | Verified |
+| 06 | Vessel of Hatred content | Explore Nahantu, recruit Mercenaries and enter Dark Citadel co-op | Vessel of Hatred page | Verified expansion |
+| 07 | Lord of Hatred content | Explore Skovos and updated class skill systems | Lord of Hatred page | Expansion feature reference |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion checklist
+Index all campaign chapters, quests, maps, modes, mission objectives, characters/classes/units, equipment, skills, expansions, live events and endings. Record edition, platform, build and source. For live-service titles, time-stamp availability and rotation.

@@ -1,77 +1,57 @@
 # Diablo IV
 
-- **Reference ID:** `diablo-iv`
-- **Reference categories:** rpg
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- Catalogue ID: `diablo-iv`
+- Category: rpg
+- Status: `RESEARCHED_PARTIAL`
+- Research date: 2026-12-25
+- Media: external links only
+- Rights: pending
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Dark-fantasy action RPG set in Sanctuary, with an explorable open world, quests, dungeons, powerful enemies and loot-driven character progression. Blizzard's current official site describes character Skill Trees, equipment/loot, Seasonal and Eternal Realms, campaigns, dungeons and endgame. Vessel of Hatred adds the Spiritborn class, Nahantu region, Mercenaries, Runewords and the cooperative Dark Citadel; the Lord of Hatred expansion further describes Skovos and broad Skill Tree reworks for all eight classes. Expansion ownership and launch/update state must be distinguished.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core gameplay flow
+1. Create a character and choose Seasonal or Eternal Realm.
+2. Select a class and develop a build through skills, passives and equipment.
+3. Explore Sanctuary, undertake quests and clear dungeons/strongholds while fighting demons and other threats.
+4. Collect and customize weapons/armor/loot, adjust the build and challenge increasingly difficult content.
+5. For Vessel of Hatred, explore Nahantu, recruit Mercenaries and access Dark Citadel co-op content where owned.
+6. Track seasonal progression separately from the persistent Eternal Realm and expansion entitlements.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified feature matrix
+- **Open-world action RPG [Verified]:** Sanctuary contains regions, quests, enemies, dungeons and loot. (Source: Blizzard official page) Create original ARPG world and activity loop.
+- **Character build progression [Verified]:** Skill Trees, specialization and equipment/loot shape combat power. (Source: Blizzard official page) Build transparent, balance-tested skill trees.
+- **Seasonal/Eternal Realms [Verified]:** Players choose Seasonal or Eternal; core experience, campaigns, classes and dungeons apply to both with differences in progression. (Source: Blizzard official page) Keep seasonal resets/entitlements clear.
+- **Vessel of Hatred [Verified expansion]:** Spiritborn, Nahantu, Mercenaries, Runewords, Party Finder and Dark Citadel co-op dungeon. (Source: Blizzard expansion page) Gate expansion systems by ownership.
+- **Lord of Hatred [Verified expansion reference]:** New Skovos region, story continuation and skill tree reworks for all eight classes described by Blizzard. (Source: Official expansion page) Version feature status and ownership.
+- **Classes / full skill data [Partial]:** Official site identifies eight-class system in Lord of Hatred context; complete class/skill matrix not captured. (Source: Blizzard page) Track exact expansion/patch.
+- **Controls / item catalog [Not yet researched]:** Full keyboard/controller mappings and complete loot/affix catalogue not captured. (Source: Pending) Capture by platform and patch.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Diablo%20IV%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Diablo%20IV%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls
+| Platform/context | Verified options | Limitations |
+| --- | --- | --- |
+| PC keyboard/mouse | Complete current control table not captured. | Capture current in-game keybinds. |
+| PlayStation/Xbox controller | Complete mappings not captured. | Capture platform-specific controller menus. |
+| Combat skills / inventory | Skill, potion, evade, interact and inventory mappings vary by platform and build. | Document exact mappings and remap options. |
+| Accessibility | Full current accessibility options not researched. | Capture settings by platform. |
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official sources
+- **Blizzard — Diablo IV official page**: https://diablo4.blizzard.com/en-us/
+  - Current base game, realms, campaign, classes, skill trees and endgame
+- **Blizzard — Vessel of Hatred**: https://diablo4.blizzard.com/en-us/vessel-of-hatred
+  - Spiritborn, Nahantu, Mercenaries, Runewords, Party Finder and Dark Citadel
+- **Blizzard — Lord of Hatred**: https://diablo4.blizzard.com/en-us/lord-of-hatred
+  - Skovos region, story continuation and Skill Tree reworks for all eight classes
+- **Blizzard — Diablo IV official support/news**: https://news.blizzard.com/en-us/diablo4
+  - Official updates and season/patch history
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation
+Use high-level mechanics only as reference. Build original GameWave characters, maps, world, tasks, objectives, units, abilities, art, audio, UI and code or obtain explicit commercial licences. Social/clan/community features in reference games do not authorize social networking in GameWave.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media and rights
+Only external links are recorded. No copyrighted publisher screenshots, art, assets, game files, audio, code or models were copied.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Open scope
+Blizzard's current product and expansion pages confirm broad base/expansion systems. Full exact class roster and skill matrices by ownership/patch, quests, dungeons, item affixes, seasons, controls, accessibility, cross-play and platform requirements remain open.
 
-## Required child folders
-```
-diablo-iv/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+Partial research only; this is not a completed implementation.

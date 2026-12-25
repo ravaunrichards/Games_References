@@ -1,27 +1,23 @@
-# Rights review — Clash Of Clans
+# Rights review — Clash of Clans
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+Decision: EXTERNAL_REFERENCE_ONLY; commercial reuse not approved.  
+Review date: 2026-12-25
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Sources reviewed
+- Supercell — Clash of Clans official page: https://supercell.com/en/games/clashofclans/
+- Supercell Support — About Heroes & Pets: https://support.supercell.com/clash-of-clans/en/articles/about-heroes-pets-9.html
+- Supercell — Clash of Clans official news: https://supercell.com/en/games/clashofclans/
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Assessment
+Supercell controls Clash of Clans characters, Heroes, troops, structures, maps, art, UI, sound, animation and code. Official material is for factual research only; no game assets were downloaded. GameWave must use original structures, unit designs, names, maps and battle systems or secure appropriate licences. Clan/community systems are reference-only and do not alter the no-social-network GameWave requirement.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Clearance checklist
+- [ ] Exact creator and rights holder identified.
+- [ ] Asset-specific licence/version or written commercial permission saved.
+- [ ] Commercial use, modification, public display, distribution and sublicensing verified.
+- [ ] Third-party trademarks, characters, likenesses, music, voice and user content cleared separately.
+- [ ] Attribution and restrictions recorded.
+- [ ] Original filename, source, acquisition date, SHA-256 and storage path recorded for each approved local asset.
+- [ ] Independent approval completed before GameWave integration.
+
+No proprietary game assets were acquired in this research batch.

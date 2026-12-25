@@ -1,22 +1,16 @@
-# Feature matrix — Clash Of Clans
+# Feature matrix — Clash of Clans
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: PARTIAL.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Status | Verified detail | Evidence source | GameWave research implication |
+| --- | --- | --- | --- | --- |
+| Village construction | Verified | Customize a village and build defenses/structures. | Supercell official page | Build grid-based base placement with upgrade dependencies. |
+| Army training | Verified | Train an army and attack rival villages. | Supercell official page | Design troop roles and battle deployment. |
+| Clan systems | Verified | Join a Clan or create one as a persistent group. | Supercell official page | Clan features are documented for the reference game only; do not add social networking to GameWave. |
+| Heroes | Verified | Six Home Village Heroes documented: Barbarian King, Archer Queen, Minion Prince, Grand Warden, Royal Champion and Dragon Duke. | Supercell Support | Version current roster and unlock levels. |
+| Hero abilities/equipment/pets | Verified | Each Hero has an active ability; Hero Equipment and Hero Pets can modify battle performance. | Supercell Support | Create distinct unit/gear systems. |
+| Progression | Partial | Hero Hall unlock levels and Town Hall 19 current-news reference; complete upgrade matrix not captured. | Supercell Support / news | Version all levels and build costs. |
+| Controls / complete unit catalog | Not yet researched | Full mobile UI, troop/spell/defense catalogue not indexed. | Pending | Capture current client. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Safeguards
+Reference features are not GameWave implementation claims. Use original content and validate actual gameplay, fairness, accessibility, persistence, device support, performance and security in GameWave.

@@ -1,22 +1,16 @@
 # Feature matrix — Brawl Stars
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: PARTIAL.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Status | Verified detail | Evidence source | GameWave research implication |
+| --- | --- | --- | --- | --- |
+| Brawler roster | Verified | Official page advertises 100+ Brawlers to collect, upgrade and master. | Supercell official page | Version roster and unlock method must be tracked. |
+| Mode variety | Verified | Official page advertises 15+ modes; support lists detailed event modes. | Supercell official page / support | Use modular mode-specific rule sets. |
+| Showdown | Verified | Solo, Duo and Trio variants; last Brawler(s) standing. | Supercell Support Game Modes | Survival rules and arena boundaries. |
+| Gem Grab | Verified | 3v3 mode; collect ten gems and hold until timer expires. | Supercell Support Game Modes | Objective possession/holding. |
+| Knockout / Wipeout | Verified | Round-elimination and points-based team variants described by official support. | Supercell Support Game Modes | Clear elimination and score logic. |
+| Event rotation | Verified | Trophy slots rotate every 24 hours, Ranked 30 days, Free Play 2 hours, Map Maker 24 hours; special events vary. | Supercell Support Game Modes | Time-stamp mode availability. |
+| Controls / full Brawler ability matrix | Not yet researched | Full touch controls and ability catalog not captured. | Pending | Capture current client by Brawler/build. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Safeguards
+Reference features are not GameWave implementation claims. Use original content and validate actual gameplay, fairness, accessibility, persistence, device support, performance and security in GameWave.

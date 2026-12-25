@@ -1,28 +1,26 @@
-# Research notes — Diablo iv
+# Research notes — Diablo IV
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+Status: RESEARCHED_PARTIAL  
+Checked: 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official source register
+| Source | URL | Verified evidence |
+| --- | --- | --- |
+| Blizzard — Diablo IV official page | https://diablo4.blizzard.com/en-us/ | Current base game, realms, campaign, classes, skill trees and endgame |
+| Blizzard — Vessel of Hatred | https://diablo4.blizzard.com/en-us/vessel-of-hatred | Spiritborn, Nahantu, Mercenaries, Runewords, Party Finder and Dark Citadel |
+| Blizzard — Lord of Hatred | https://diablo4.blizzard.com/en-us/lord-of-hatred | Skovos region, story continuation and Skill Tree reworks for all eight classes |
+| Blizzard — Diablo IV official support/news | https://news.blizzard.com/en-us/diablo4 | Official updates and season/patch history |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Supported findings
+- Open-world action RPG [Verified]: Sanctuary contains regions, quests, enemies, dungeons and loot. — Blizzard official page
+- Character build progression [Verified]: Skill Trees, specialization and equipment/loot shape combat power. — Blizzard official page
+- Seasonal/Eternal Realms [Verified]: Players choose Seasonal or Eternal; core experience, campaigns, classes and dungeons apply to both with differences in progression. — Blizzard official page
+- Vessel of Hatred [Verified expansion]: Spiritborn, Nahantu, Mercenaries, Runewords, Party Finder and Dark Citadel co-op dungeon. — Blizzard expansion page
+- Lord of Hatred [Verified expansion reference]: New Skovos region, story continuation and skill tree reworks for all eight classes described by Blizzard. — Official expansion page
+- Classes / full skill data [Partial]: Official site identifies eight-class system in Lord of Hatred context; complete class/skill matrix not captured. — Blizzard page
+- Controls / item catalog [Not yet researched]: Full keyboard/controller mappings and complete loot/affix catalogue not captured. — Pending
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Research limitations
+Blizzard's current product and expansion pages confirm broad base/expansion systems. Full exact class roster and skill matrices by ownership/patch, quests, dungeons, item affixes, seasons, controls, accessibility, cross-play and platform requirements remain open.
+
+Further work must capture exact platform/build scope, modes, maps, characters/units/items, controls, settings, update history and licensing. Keep date-specific live-service facts separate from stable mechanics.

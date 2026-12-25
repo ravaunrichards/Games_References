@@ -1,22 +1,16 @@
-# Feature matrix — Diablo Iv
+# Feature matrix — Diablo IV
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: PARTIAL.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Status | Verified detail | Evidence source | GameWave research implication |
+| --- | --- | --- | --- | --- |
+| Open-world action RPG | Verified | Sanctuary contains regions, quests, enemies, dungeons and loot. | Blizzard official page | Create original ARPG world and activity loop. |
+| Character build progression | Verified | Skill Trees, specialization and equipment/loot shape combat power. | Blizzard official page | Build transparent, balance-tested skill trees. |
+| Seasonal/Eternal Realms | Verified | Players choose Seasonal or Eternal; core experience, campaigns, classes and dungeons apply to both with differences in progression. | Blizzard official page | Keep seasonal resets/entitlements clear. |
+| Vessel of Hatred | Verified expansion | Spiritborn, Nahantu, Mercenaries, Runewords, Party Finder and Dark Citadel co-op dungeon. | Blizzard expansion page | Gate expansion systems by ownership. |
+| Lord of Hatred | Verified expansion reference | New Skovos region, story continuation and skill tree reworks for all eight classes described by Blizzard. | Official expansion page | Version feature status and ownership. |
+| Classes / full skill data | Partial | Official site identifies eight-class system in Lord of Hatred context; complete class/skill matrix not captured. | Blizzard page | Track exact expansion/patch. |
+| Controls / item catalog | Not yet researched | Full keyboard/controller mappings and complete loot/affix catalogue not captured. | Pending | Capture by platform and patch. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Safeguards
+Reference features are not GameWave implementation claims. Use original content and validate actual gameplay, fairness, accessibility, persistence, device support, performance and security in GameWave.

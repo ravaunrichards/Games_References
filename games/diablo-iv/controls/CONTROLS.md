@@ -1,24 +1,13 @@
-# Controls and configurations — Diablo IV
+# Controls and settings — Diablo IV
 
-**Research status:** UNRESEARCHED
+Status: PARTIAL / INCOMPLETE.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform/context | Verified controls/options | Source/limitation |
+| --- | --- | --- |
+| PC keyboard/mouse | Complete current control table not captured. | Capture current in-game keybinds. |
+| PlayStation/Xbox controller | Complete mappings not captured. | Capture platform-specific controller menus. |
+| Combat skills / inventory | Skill, potion, evade, interact and inventory mappings vary by platform and build. | Document exact mappings and remap options. |
+| Accessibility | Full current accessibility options not researched. | Capture settings by platform. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Required capture
+Record movement, camera, action/combat, abilities, selection, targeting, menus, map, inventory, communication, accessibility, remapping and sensitivity per supported platform/input device. Record exact version and date. Do not assume all platforms share control mappings.

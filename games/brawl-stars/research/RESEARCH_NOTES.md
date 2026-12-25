@@ -1,28 +1,25 @@
-# Research notes — Brawl stars
+# Research notes — Brawl Stars
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+Status: RESEARCHED_PARTIAL  
+Checked: 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official source register
+| Source | URL | Verified evidence |
+| --- | --- | --- |
+| Supercell — Brawl Stars official page | https://supercell.com/brawlstars/en/ | 100+ Brawlers, 15+ modes and current promotional content |
+| Supercell Support — Game Modes | https://support.supercell.com/brawl-stars/en/articles/game-modes-14.html | Mode rules, event slot durations and rotation |
+| Supercell Support — Brawler information hub | https://support.supercell.com/brawl-stars/en/ | Official game support and Brawler systems |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Supported findings
+- Brawler roster [Verified]: Official page advertises 100+ Brawlers to collect, upgrade and master. — Supercell official page
+- Mode variety [Verified]: Official page advertises 15+ modes; support lists detailed event modes. — Supercell official page / support
+- Showdown [Verified]: Solo, Duo and Trio variants; last Brawler(s) standing. — Supercell Support Game Modes
+- Gem Grab [Verified]: 3v3 mode; collect ten gems and hold until timer expires. — Supercell Support Game Modes
+- Knockout / Wipeout [Verified]: Round-elimination and points-based team variants described by official support. — Supercell Support Game Modes
+- Event rotation [Verified]: Trophy slots rotate every 24 hours, Ranked 30 days, Free Play 2 hours, Map Maker 24 hours; special events vary. — Supercell Support Game Modes
+- Controls / full Brawler ability matrix [Not yet researched]: Full touch controls and ability catalog not captured. — Pending
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Research limitations
+Official pages verify the current broad Brawler/mode count and event rotation, but those are live-service values that may change. Full Brawler roster, abilities, maps, balance, controls, progression, ranked scoring and all seasonal events remain open.
+
+Further work must capture exact platform/build scope, modes, maps, characters/units/items, controls, settings, update history and licensing. Keep date-specific live-service facts separate from stable mechanics.
