@@ -1,77 +1,56 @@
 # God of War Ragnarök
 
-- **Reference ID:** `god-of-war-ragnarok`
-- **Reference categories:** action-adventure
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- Reference ID: `god-of-war-ragnarok`
+- Category: action-adventure
+- Research status: `RESEARCHED_PARTIAL`
+- Checked: 2026-12-25
+- Media: external references only
+- Rights status: pending
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Single-player action-adventure following Kratos and Atreus during Fimbulwinter as they journey across the Nine Realms. PlayStation's official page describes the Leviathan Axe, Blades of Chaos, Guardian Shield, new abilities, Norse gods and monsters, and companion combat synergy. The official accessibility page lists more than 70 accessibility features, including presets, full control remapping, traversal/navigation assist, subtitles, audio cues and adjustable motion/camera behavior.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Gameplay flow
+1. Follow Kratos and Atreus through the Nine Realms as Fimbulwinter advances.
+2. Explore realm environments, settlements and hidden areas while following story objectives.
+3. Fight Norse gods, monsters and other enemies with the Leviathan Axe, Blades of Chaos, shield and abilities.
+4. Coordinate companion actions and switch into character-specific sequences where the story requires.
+5. Upgrade weapons, armor, runic abilities and skills; use equipment to tune combat style.
+6. Configure difficulty, control and accessibility options to support the chosen play style.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified features
+- **Story / Nine Realms — Verified:** Kratos and Atreus seek answers across the Nine Realms amid the threat of Ragnarök. Source: PlayStation product page. Build original story arcs and realm-specific environments.
+- **Weapon systems — Verified:** Leviathan Axe, Blades of Chaos and Guardian Shield return with new abilities. Source: PlayStation product page. Design distinct weapon roles and skill progression.
+- **Companion combat — Verified:** Kratos and Atreus develop synergized combo attacks and complementary abilities. Source: PlayStation product page. Create companion AI with reliable, readable teamwork.
+- **Accessibility presets — Verified:** Four presets for vision, hearing, motion reduction and motor accessibility. Source: PlayStation accessibility page. Use accessibility as part of definition of done.
+- **Controls/remapping — Verified:** All controls can be remapped; control schemes include default, inverted, classic, left/right-handed and custom profiles. Source: PlayStation accessibility page. Offer complete remapping and preset profiles.
+- **Navigation/traversal assist — Verified:** Navigation Assist, Traversal Assist, audio cues and menu screen reader options are documented. Source: PlayStation accessibility page. Support assist levels and non-visual feedback.
+- **Complete mission/realm catalog — Not yet researched:** Full quest, boss, armor and realm progression index not captured. Source: Pending. Capture exact story and side-content sequence.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22God%20of%20War%20Ragnar%C3%B6k%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22God%20of%20War%20Ragnar%C3%B6k%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls
+| Platform/area | Verified options | Evidence/limitation |
+| --- | --- | --- |
+| Controller remapping | All controls customizable; preset schemes include Default, Inverted, Classic, Left-Handed, Right-Handed, Survivalist, Assassin and Custom 1–3. | Official PlayStation accessibility page. |
+| Stick/camera | Left/right stick orientation, camera recenter, quick turn and sensitivity options documented. | Official PlayStation accessibility page. |
+| Traversal/combat assists | Traversal Assist Auto/Auto+, Navigation Assist, lock-on assist and alternate stun-grab actions. | Official PlayStation accessibility page. |
+| Audio/vision | Subtitles/captions, speaker names, directional audio, screen reader for selected menus, audio cues, high contrast and text size. | Official PlayStation accessibility page. |
+| Default buttons | Complete unmodified button map not transcribed in this batch. | Capture platform presets directly. |
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official source register
+- **PlayStation — God of War Ragnarök** — https://www.playstation.com/en-us/games/god-of-war-ragnarok
+  - Story, Nine Realms, characters, weapons, combat and platform context
+- **PlayStation — Accessibility options** — https://www.playstation.com/en-us/games/god-of-war-ragnarok/accessibility/
+  - 70+ accessibility features, remapping, presets, navigation/traversal assist, subtitles, audio cues and camera settings
+- **PlayStation Store — PS4 product/accessibility metadata** — https://store.playstation.com/en-us/product/UP9000-CUSA34384_00-GOWRAGNAROK00000
+  - PS4 accessibility options and product details
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave guidance
+Study high-level genre systems, player flow, quality standards and accessibility. Create original GameWave characters, maps, weapons, machines, vehicles, story, UI, sound, animation and code or obtain explicit commercial licences. No social-network functionality is part of GameWave.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Rights / media
+The image manifest contains external source links only. No copyrighted game screenshots, models, textures, music, audio, source code or packages were downloaded.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Outstanding scope
+The official product and accessibility pages support the high-level story, weapons and extensive settings. A full default control table, mission/realm/boss/gear inventory and platform/PC feature matrix remain open.
 
-## Required child folders
-```
-god-of-war-ragnarok/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial research, not a completed game inspection or GameWave implementation.

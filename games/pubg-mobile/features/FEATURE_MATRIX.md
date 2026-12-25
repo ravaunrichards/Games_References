@@ -1,22 +1,15 @@
-# Feature matrix — Pubg Mobile
+# Feature matrix — PUBG Mobile
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: PARTIAL.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Status | Verified detail | Source | GameWave research implication |
+| --- | --- | --- | --- | --- |
+| Classic Battle Royale | Verified | Up to 100 players parachute to an island, scavenge gear and fight within a shrinking play zone. | Official PUBG Mobile about page | Build authoritative match and zone state. |
+| Mobile-first combat | Verified | Designed for mobile play, with device-specific HUD and customization. | Official product/site and historical patch pages | Build touch layout editor and configurable controls. |
+| Metro Royale | Verified existence | Current official home page lists Metro Royale. | Official site | Research its separate extraction, inventory and progression rules. |
+| World of Wonder | Verified | In-game editor lets players combine gameplay devices, scenery and parameters to create custom maps/experiences. | Official PUBG Mobile homepage | Study creation tooling; GameWave editor must be original. |
+| Map/theme content | Partial | Official anniversary page lists Rondo and themed updates; this is a historical event snapshot. | Official anniversary page | Keep map availability/version date-stamped. |
+| Controls / rank / item catalogue | Not yet researched | Complete current touch HUD, rankings and item/weapon roster not captured. | Pending | Capture exact current client. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Guardrails
+A documented reference feature is not an implemented GameWave feature. Build original content and test actual controls, accessibility, persistence, performance and networking in the deployed GameWave build.

@@ -1,21 +1,15 @@
-# Phase and content index — Pubg mobile
+# Phase and progression index — PUBG Mobile
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: PARTIAL. High-level flows only; not a complete mission/level index.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase | Scope | Source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Mode selection | Choose Classic, Metro Royale, WOW or current limited-time mode | Official PUBG Mobile site | Verified mode list; full current mode rules pending |
+| 02 | Match deployment | Up to 100 players parachute onto island in classic BR | Official PUBG Mobile about page | Verified |
+| 03 | Scavenge / equip | Locate weapons, vehicles and supplies | Official PUBG Mobile about page | Verified |
+| 04 | Safe-zone rotation | Move with shrinking play zone and engage opponents | Official PUBG Mobile about page | Verified |
+| 05 | WOW creation | Use devices, scenery objects and game parameters to create an experience | Official PUBG Mobile homepage | Verified |
+| 06 | Results / progression | Review results and progress through mode-specific systems | Official patch references | Full progression details pending |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion criteria
+Index all story chapters, quests, regions, missions, events, bosses, items, abilities, factions, side activities, expansions and endings. Record edition/platform/version and source for every phase. For live services, date-stamp the availability state.

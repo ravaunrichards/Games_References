@@ -1,21 +1,15 @@
-# Phase and content index — Destiny 2
+# Phase and progression index — Destiny 2
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: PARTIAL. High-level flows only; not a complete mission/level index.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase | Scope | Source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Guardian creation | Choose class and begin the New Light introduction | Bungie Getting Started | Verified |
+| 02 | Class/build setup | Choose subclass, abilities, weapons and armor | Bungie Play for Free | Verified |
+| 03 | Destination / campaign exploration | Play story and explore connected destinations | Bungie official pages | Verified broad flow |
+| 04 | Co-op activities | Join strikes, dungeons and raids with a fireteam | Bungie Activities | Verified |
+| 05 | PvP | Compete in free-for-all or team arenas | Bungie Play for Free | Verified broad modes |
+| 06 | Update 9.7.0 / Monument of Triumph | Use final planned content snapshot and ongoing playable state | Bungie Support Guide | Verified current lifecycle state |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion criteria
+Index all story chapters, quests, regions, missions, events, bosses, items, abilities, factions, side activities, expansions and endings. Record edition/platform/version and source for every phase. For live services, date-stamp the availability state.

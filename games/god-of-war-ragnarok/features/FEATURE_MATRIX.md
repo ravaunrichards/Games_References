@@ -1,22 +1,16 @@
-# Feature matrix — God Of War Ragnarok
+# Feature matrix — God of War Ragnarök
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: PARTIAL.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Status | Verified detail | Source | GameWave research implication |
+| --- | --- | --- | --- | --- |
+| Story / Nine Realms | Verified | Kratos and Atreus seek answers across the Nine Realms amid the threat of Ragnarök. | PlayStation product page | Build original story arcs and realm-specific environments. |
+| Weapon systems | Verified | Leviathan Axe, Blades of Chaos and Guardian Shield return with new abilities. | PlayStation product page | Design distinct weapon roles and skill progression. |
+| Companion combat | Verified | Kratos and Atreus develop synergized combo attacks and complementary abilities. | PlayStation product page | Create companion AI with reliable, readable teamwork. |
+| Accessibility presets | Verified | Four presets for vision, hearing, motion reduction and motor accessibility. | PlayStation accessibility page | Use accessibility as part of definition of done. |
+| Controls/remapping | Verified | All controls can be remapped; control schemes include default, inverted, classic, left/right-handed and custom profiles. | PlayStation accessibility page | Offer complete remapping and preset profiles. |
+| Navigation/traversal assist | Verified | Navigation Assist, Traversal Assist, audio cues and menu screen reader options are documented. | PlayStation accessibility page | Support assist levels and non-visual feedback. |
+| Complete mission/realm catalog | Not yet researched | Full quest, boss, armor and realm progression index not captured. | Pending | Capture exact story and side-content sequence. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Guardrails
+A documented reference feature is not an implemented GameWave feature. Build original content and test actual controls, accessibility, persistence, performance and networking in the deployed GameWave build.

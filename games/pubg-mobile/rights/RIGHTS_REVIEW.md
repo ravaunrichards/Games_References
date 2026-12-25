@@ -1,27 +1,23 @@
-# Rights review — Pubg Mobile
+# Rights review — PUBG Mobile
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+Decision: EXTERNAL_REFERENCE_ONLY; commercial reuse not approved.  
+Review date: 2026-12-25
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Sources reviewed
+- PUBG Mobile official site: https://www.pubgmobile.com/en-US/home.shtml
+- PUBG Mobile official about description: https://www.pubgmobile.com/webplat/info/news_version3/35372/60662/60663/60724/60725/60726/m22521/202111/903615.shtml
+- PUBG Mobile official 7th Anniversary page: https://www.pubgmobile.com/en/event/7th-Anniversary/
+- PUBG Mobile official 0.6.0 patch notes: https://www.pubgmobile.com/TW/m/news_detail/webplat/info/news_version3/35372/35482/35483/35484/35485/m20570/201806/731228.shtml
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Rights assessment
+KRAFTON, Tencent and other rights holders control PUBG Mobile's identity, maps, weapons, characters, vehicles, UI, effects, music, models and code. Official pages are research references only. No copyrighted assets were downloaded. GameWave must use original content or secure commercial licences. WOW is documented as a source game's editor feature; it does not authorize copying its user content or adding social-network functionality to GameWave.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Clearance checklist
+- [ ] Identify exact creator and rights holder for every proposed local asset.
+- [ ] Save asset-specific licence/version or written permission.
+- [ ] Verify commercial use, modification, display, redistribution and sublicensing.
+- [ ] Clear third-party marks, likenesses, audio, music and user-created assets separately.
+- [ ] Record attribution, restrictions, filename, source URL, acquisition date and SHA-256.
+- [ ] Independent approval before GameWave integration.
+
+No copyrighted game assets were acquired in this batch.

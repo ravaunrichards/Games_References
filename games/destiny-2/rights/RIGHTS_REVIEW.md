@@ -1,27 +1,24 @@
 # Rights review — Destiny 2
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+Decision: EXTERNAL_REFERENCE_ONLY; commercial reuse not approved.  
+Review date: 2026-12-25
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Sources reviewed
+- Bungie Help — Getting Started with Destiny 2: https://help.bungie.net/hc/en-us/articles/44229874536468--1-Getting-Started-with-Destiny-2
+- Bungie — Play for Free: https://www.bungie.net/7/en/Destiny/Buy/playforfree
+- Bungie Help — Activities: https://help.bungie.net/hc/en-us/articles/46668136913172--10-Activities
+- Bungie — Every End is a New Beginning (May 21, 2026): https://www.bungie.net/7/en-us/News/Article/d2_may_21_2026
+- Bungie Help — Monument of Triumph / Update 9.7.0: https://help.bungie.net/hc/en-us/articles/49848696022548-Destiny-2-Monument-of-Triumph-and-Update-9-7-0-Support-Guide
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Rights assessment
+Bungie and other rights holders control Destiny's world, Guardians, classes, abilities, weapons, armor, maps, enemies, UI, audio, music, models and code. Official pages are factual references only. No game assets were downloaded. GameWave should use original science-fiction worlds, weapons, abilities and characters or obtain commercial licences.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Clearance checklist
+- [ ] Identify exact creator and rights holder for every proposed local asset.
+- [ ] Save asset-specific licence/version or written permission.
+- [ ] Verify commercial use, modification, display, redistribution and sublicensing.
+- [ ] Clear third-party marks, likenesses, audio, music and user-created assets separately.
+- [ ] Record attribution, restrictions, filename, source URL, acquisition date and SHA-256.
+- [ ] Independent approval before GameWave integration.
+
+No copyrighted game assets were acquired in this batch.

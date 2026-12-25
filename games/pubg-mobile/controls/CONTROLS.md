@@ -1,24 +1,13 @@
-# Controls and configurations — PUBG Mobile
+# Controls and settings — PUBG Mobile
 
-**Research status:** UNRESEARCHED
+Status: PARTIAL / INCOMPLETE.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform/area | Verified mapping or option | Evidence/limitation |
+| --- | --- | --- |
+| Android/iOS touch | Full current HUD/control table not captured. | Capture current layout, button sizing and positions. |
+| Sensitivity / customization | Historical patch notes state UI/sensitivity information is saved locally and buttons are customizable; current build needs recheck. | Official 0.6.0 notes (historical). |
+| Controller / alternate input | Current official compatibility matrix not captured. | Verify current platform/controller support. |
+| WOW editor | Editor interaction controls not documented in source pages reviewed. | Capture editor controls separately from match controls. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Required capture
+Document movement, camera, combat, abilities, interaction, traversal, inventory, map, menus, communication, remapping, sensitivity, accessibility, hold/toggle and default mappings for each platform/input device. Record exact edition, build and review date. Do not assume controls are shared across platform releases.

@@ -1,22 +1,16 @@
-# Feature matrix — Ghost Of Tsushima
+# Feature matrix — Ghost of Tsushima
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: PARTIAL.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Status | Verified detail | Source | GameWave research implication |
+| --- | --- | --- | --- | --- |
+| Open-world exploration | Verified | Explore broad countryside, landmarks, characters and hidden beauty of Tsushima. | PlayStation product page | Build original open-world traversal and discovery. |
+| Samurai combat | Verified | Katana close-quarters combat and duels are central. | PlayStation product page | Create precise melee feedback and readable enemy intent. |
+| Archery | Verified | Bow is used to eliminate distant threats. | PlayStation product page | Implement projectile trajectory and ranged loadouts. |
+| Stealth / deception | Verified | Ambush and disorient enemies using stealth tactics. | PlayStation product page | Support alternate mission approaches and detection logic. |
+| Jin's narrative transformation | Verified | Jin shifts from samurai tradition toward a new Ghost identity. | PlayStation product page | Build character progression through choices/actions. |
+| Iki Island | Verified | Additional story on Iki Island is part of the official description/product edition context. | PlayStation product / Director's Cut | Keep expansion ownership and progression separate. |
+| Controls / full quest index | Not yet researched | Full stances, input settings, side quests, collectibles and Legends systems not captured. | Pending | Capture current edition/platform. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Guardrails
+A documented reference feature is not an implemented GameWave feature. Build original content and test actual controls, accessibility, persistence, performance and networking in the deployed GameWave build.

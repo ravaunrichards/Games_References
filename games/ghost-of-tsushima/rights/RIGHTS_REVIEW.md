@@ -1,27 +1,22 @@
-# Rights review — Ghost Of Tsushima
+# Rights review — Ghost of Tsushima
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+Decision: EXTERNAL_REFERENCE_ONLY; commercial reuse not approved.  
+Review date: 2026-12-25
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Sources reviewed
+- PlayStation — Ghost of Tsushima: https://www.playstation.com/en-us/games/ghost-of-tsushima/
+- Sucker Punch / PlayStation Blog — Ghost of Tsushima gameplay reveal: https://blog.playstation.com/2020/05/14/ghost-of-tsushima-state-of-play-gameplay-deep-dive/
+- PlayStation Store — Director's Cut product listing: https://store.playstation.com/en-us/product/UP9000-CUSA11456_00-GHOSTDIRECTORCUT
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Rights assessment
+Sony Interactive Entertainment, Sucker Punch Productions and other rights holders control Jin Sakai, Tsushima/Iki world expression, characters, missions, armor, weapons, UI, models, music, audio and code. Official pages are research references only. No publisher assets were downloaded. GameWave must create an original setting, characters, martial systems and environments or secure suitable commercial rights.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Clearance checklist
+- [ ] Identify exact creator and rights holder for every proposed local asset.
+- [ ] Save asset-specific licence/version or written permission.
+- [ ] Verify commercial use, modification, display, redistribution and sublicensing.
+- [ ] Clear third-party marks, likenesses, audio, music and user-created assets separately.
+- [ ] Record attribution, restrictions, filename, source URL, acquisition date and SHA-256.
+- [ ] Independent approval before GameWave integration.
+
+No copyrighted game assets were acquired in this batch.

@@ -1,24 +1,14 @@
-# Controls and configurations — God of War Ragnarök
+# Controls and settings — God of War Ragnarök
 
-**Research status:** UNRESEARCHED
+Status: PARTIAL / INCOMPLETE.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform/area | Verified mapping or option | Evidence/limitation |
+| --- | --- | --- |
+| Controller remapping | All controls customizable; preset schemes include Default, Inverted, Classic, Left-Handed, Right-Handed, Survivalist, Assassin and Custom 1–3. | Official PlayStation accessibility page. |
+| Stick/camera | Left/right stick orientation, camera recenter, quick turn and sensitivity options documented. | Official PlayStation accessibility page. |
+| Traversal/combat assists | Traversal Assist Auto/Auto+, Navigation Assist, lock-on assist and alternate stun-grab actions. | Official PlayStation accessibility page. |
+| Audio/vision | Subtitles/captions, speaker names, directional audio, screen reader for selected menus, audio cues, high contrast and text size. | Official PlayStation accessibility page. |
+| Default buttons | Complete unmodified button map not transcribed in this batch. | Capture platform presets directly. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Required capture
+Document movement, camera, combat, abilities, interaction, traversal, inventory, map, menus, communication, remapping, sensitivity, accessibility, hold/toggle and default mappings for each platform/input device. Record exact edition, build and review date. Do not assume controls are shared across platform releases.
