@@ -11,7 +11,9 @@ Commercial game screenshots, box art, character designs, cars, plants, zombies, 
 ## Repository structure
 - `games/<game-slug>/` — one folder per distinct reference title.
 - `games/<game-slug>/research/` — official sources, gameplay observations, and feature research.
-- `games/<game-slug>/media/` — image/video reference register, phase coverage, and download status.
+- `games/<game-slug>/media/` — image/video reference register and download status.
+- `games/<game-slug>/images/` — ordered image manifest by title screen, phase, character/vehicle/unit, environment and UI.
+- `games/<game-slug>/phases/` — title-specific level, mission, match, campaign and progression index.
 - `games/<game-slug>/assets/` — asset manifest, provenance, licence, and checksum tracking.
 - `games/<game-slug>/controls/` — per-platform controls and configuration research.
 - `games/<game-slug>/features/` — menus, modes, phases, mechanics, progression, and UX references.

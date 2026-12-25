@@ -2,7 +2,7 @@
 
 - **Reference ID:** `need-for-speed-most-wanted-2005`
 - **Reference categories:** franchise-additions
-- **Research status:** SOURCES_FOUND
+- **Research status:** UNRESEARCHED
 - **Media acquisition:** NOT DOWNLOADED
 - **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
 
@@ -10,7 +10,7 @@
 Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
 
 ## Source register
-**Verified starting source:** [Electronic Arts — Need for Speed: Most Wanted (the official page currently surfaced is the 2012 release; confirm edition before using it)](https://www.ea.com/games/need-for-speed/need-for-speed-most-wanted)
+**Source verification:** No 2005-specific official product/media page has been verified in this archive. The EA page discovered during the first search is for the 2012 release and must not be used as evidence for the 2005 edition. The 2005 title remains UNRESEARCHED until its correct edition-specific sources are found.
 
 - [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Need%20for%20Speed%3A%20Most%20Wanted%20(2005)%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
 - [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Need%20for%20Speed%3A%20Most%20Wanted%20(2005)%22%20official%20screenshots%20media%20gallery%20gameplay)
