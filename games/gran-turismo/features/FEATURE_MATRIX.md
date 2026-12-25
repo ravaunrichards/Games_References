@@ -1,22 +1,16 @@
-# Feature matrix — Gran Turismo
+# Feature matrix — Gran Turismo 7
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: PARTIAL.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Status | Evidence detail | Source | GameWave research implication |
+| --- | --- | --- | --- | --- |
+| GT Simulation campaign | Verified | Buy, tune and race through a solo campaign to unlock cars and challenges. | PlayStation | Create progression with meaningful unlock paths. |
+| Driving School | Verified | Structured driving lessons and skill challenges. | PlayStation | Teach handling in progressive lessons. |
+| Circuit Experience | Verified | Track-focused learning and performance challenges. | PlayStation | Add track mastery challenges. |
+| Sport Mode | Verified | Online competition and ranked racing. | PlayStation | Use server-authoritative race results and fair matchmaking. |
+| Car collection / tuning | Verified | Collect, tune, race and customize cars; handling differs by vehicle. | PlayStation | Model vehicle-specific performance. |
+| Tracks / dynamic weather | Verified | Official page describes 132 track layouts across 43 locations and dynamic weather; counts may change by update. | PlayStation | Version track list and weather conditions. |
+| Music Rally / Quick Race | Verified | Additional official race formats. | PlayStation | Separate mode rules. |
+| Controls / complete vehicle list | Partial | Detailed controller, wheel, tuning and full current car roster not captured. | Pending | Record each platform and update. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+A reference feature is not a GameWave implementation claim. Validate actual handling, simulation, performance, accessibility, persistence, multiplayer fairness and input response in the GameWave build.

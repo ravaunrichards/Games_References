@@ -1,24 +1,14 @@
-# Controls and configurations — BeamNG.drive
+# Controls and settings — BeamNG.drive
 
-**Research status:** UNRESEARCHED
+Status: PARTIAL / INCOMPLETE.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / area | Verified information | Outstanding verification |
+| --- | --- | --- |
+| Keyboard / mouse | Full mappings not captured. | Capture current controls and camera bindings. |
+| Gamepad | Full mapping not captured. | Capture steering, throttle, brake, camera and recovery controls. |
+| Steering wheel / pedals | Full hardware compatibility matrix not captured. | Capture wheel support, force feedback and calibration. |
+| Vehicle tuning | Exact part and parameter catalogue not captured. | Record engine, suspension, tyre, differential and drivetrain settings. |
+| Simulation settings | Damage, traffic, AI, environment and performance settings not fully indexed. | Capture options by build and platform. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Required capture
+Document steering, throttle, braking, handbrake, clutch, gear up/down, camera, reset/recovery, pause, telemetry, pit functions, assists, remapping, deadzones, sensitivity, force feedback and accessibility by platform/input device. Record the exact build and date.

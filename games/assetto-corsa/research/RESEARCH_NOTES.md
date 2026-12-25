@@ -1,28 +1,26 @@
-# Research notes — Assetto corsa
+# Research notes — Assetto Corsa
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+Status: RESEARCHED_PARTIAL  
+Checked: 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Primary source register
+| Source | URL | Evidence |
+| --- | --- | --- |
+| Assetto Corsa official site | https://assettocorsa.gg/assetto-corsa/ | Official simulator overview, licensed vehicles, physics, tyre behaviour, aero, hybrid systems, tracks and graphics. |
+| Assetto Corsa official news | https://assettocorsa.gg/news/ | Official title updates and announcements; distinguish original Assetto Corsa from Competizione and EVO. |
+| Steam — Assetto Corsa | https://store.steampowered.com/app/244210/Assetto_Corsa/ | Store description and platform feature summary; use official developer site as primary source. |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified systems
+- Vehicle simulation [Verified]: Advanced physics intended to reproduce vehicle-specific driving characteristics. Source: Official site.
+- Tyre model [Verified]: Tyre flat spots, heat cycles, graining and blistering are described. Source: Official site.
+- Aerodynamics [Verified]: Advanced aerodynamic simulation and movable parts controlled through telemetry input channels. Source: Official site.
+- Hybrid systems [Verified]: Energy recovery simulation is listed among physics features. Source: Official site.
+- Licensed cars [Verified]: Official site states cooperation with car manufacturers, racing teams and drivers. Source: Official site.
+- Tracks / sound / materials [Verified]: Detailed tracks, realistic surfaces/materials, dynamic lighting and sound environment. Source: Official site.
+- Customisation [Verified]: Official site identifies an innovative system of customization. Source: Official site.
+- Modes / controls / DLC [Partial]: Full mode list, control maps, vehicle roster, tracks and DLC compatibility not captured. Source: Pending.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open research
+Official sources verify simulator positioning, licensed cars, tyre, aero and hybrid physics, graphics/sound and customization. Full track/car rosters, mode definitions, vehicle setup parameters, exact physics, telemetry channels, controls, wheel compatibility, DLC and mod rights remain open.
+
+Capture exact edition, DLC, platform and build boundaries; full vehicles/parts/tracks/modes; control and assist menus; physics and tuning parameters; patch chronology; performance requirements; rights and attribution. Time-stamp live-service values.

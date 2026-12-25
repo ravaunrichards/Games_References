@@ -1,77 +1,57 @@
 # BeamNG.drive
 
-- **Reference ID:** `beamng-drive`
-- **Reference categories:** racing
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- Catalogue ID: `beamng-drive`
+- Category: racing
+- Status: `RESEARCHED_PARTIAL`
+- Checked: 2026-12-25
+- Media: external references only
+- Rights: pending
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+A vehicle simulation built around soft-body physics, where vehicle structures are represented by nodes and beams and can deform under forces. The official site describes real-time component simulation, detailed damage, customizable vehicles and 12 sprawling environments, with driving, delivery, scenarios, customization and World Editor tools. The official physics explainer details node-beam structures and spring/damping behaviour. It is a simulation/sandbox reference rather than a conventional licensed-car racing catalogue.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core gameplay flow
+1. Choose a vehicle, environment and scenario or free-drive session.
+2. Customize vehicle components such as wheels, suspension and engine settings.
+3. Drive through terrain or complete delivery, driving and testing objectives.
+4. Vehicle components deform under collisions and forces according to node-beam structure.
+5. Inspect damage and vehicle behaviour, repair or adjust setup and repeat the scenario.
+6. Use World Editor or permitted mod tools to create and test original scenarios.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Feature matrix
+- **Soft-body vehicle physics — Verified:** Vehicle structures use nodes and beams and deform in real time. (Source: BeamNG physics explainer). Use physically coherent deformation, not canned crash animation.
+- **Damage model — Verified:** Crashes produce detailed deformation/damage. (Source: Official game page). Damage must affect handling and vehicle condition.
+- **Vehicle customization — Verified:** Dozens of customizable vehicles; wheels, suspension, engines and other parts can be adjusted. (Source: Official game page). Create robust vehicle setup and part dependencies.
+- **Environments — Verified:** Official page describes 12 sprawling environments including jungle, desert, urban roads and highways. (Source: Official game page). Use varied test and driving environments.
+- **World Editor — Verified:** Built-in World Editor supports custom environments/scenarios. (Source: Official game page). Build authoring and testing tools.
+- **Scenarios / delivery — Verified at high level:** Official platform page describes varied game modes including delivery missions and custom test maps. (Source: PlayStation). Design varied scenario objectives.
+- **Modding — Verified:** Official site describes broad modding and community sharing. (Source: Official game page). Separate user mods from curated/licensed GameWave content.
+- **Controls / full vehicle list — Partial:** Exact platform controls, vehicle specs, scenario catalogue and simulation settings not indexed. (Source: Pending). Capture by version/platform.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22BeamNG.drive%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22BeamNG.drive%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls and settings
+| Platform / area | Verified information | Outstanding verification |
+| --- | --- | --- |
+| Keyboard / mouse | Full mappings not captured. | Capture current controls and camera bindings. |
+| Gamepad | Full mapping not captured. | Capture steering, throttle, brake, camera and recovery controls. |
+| Steering wheel / pedals | Full hardware compatibility matrix not captured. | Capture wheel support, force feedback and calibration. |
+| Vehicle tuning | Exact part and parameter catalogue not captured. | Record engine, suspension, tyre, differential and drivetrain settings. |
+| Simulation settings | Damage, traffic, AI, environment and performance settings not fully indexed. | Capture options by build and platform. |
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official sources
+- **BeamNG.drive — official game page** — https://www.beamng.com/game/
+  - Soft-body physics, vehicles, environments, customization, World Editor and modding.
+- **BeamNG.drive — soft-body physics explainer** — https://beamng.com/game/about/physics/
+  - Node-beam model, deformable structures, spring and damping principles.
+- **PlayStation — BeamNG.drive** — https://www.playstation.com/en-us/games/beamng-drive/
+  - Platform feature overview, vehicle damage, environments and game modes.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave direction
+Use these references to understand driving simulation, vehicle physics, racing formats and production quality. Build original GameWave environments, vehicle identities, race content, UI, sounds and code or obtain explicit commercial rights. Social/community functionality in reference games does not change the requirement that GameWave is not a social-network product.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media and rights
+The manifest links to official external sources only. No publisher images, car models, maps, audio, code or game packages were downloaded.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Remaining research
+Official sources verify soft-body physics, node-beam model, vehicle customization, environments, editor and modding. Complete current vehicle/part list, scenario catalogue, AI/traffic behaviour, damage parameters, recovery/repair, controls, hardware support and platform parity remain open.
 
-## Required child folders
-```
-beamng-drive/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial source-backed research, not a complete implementation or complete edition/platform inventory.

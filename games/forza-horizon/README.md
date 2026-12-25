@@ -1,77 +1,58 @@
-# Forza Horizon
+# Forza Horizon 5
 
-- **Reference ID:** `forza-horizon`
-- **Reference categories:** racing, xbox
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- Catalogue ID: `forza-horizon`
+- Category: racing;xbox
+- Status: `RESEARCHED_PARTIAL`
+- Checked: 2026-12-25
+- Media: external references only
+- Rights: pending
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Open-world festival racing set in a detailed representation of Mexico. Official Forza and Xbox pages describe hundreds of cars, a large evolving world with deserts, jungles, cities, beaches, canyons and a volcano, a campaign with challenges and Horizon Stories, dynamic weather/seasons, cooperative and competitive playlists, car customization and EventLab creation tools. Expansion content includes Hot Wheels Park and Rally Adventure's Sierra Nueva; expansion entitlements must be tracked separately.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core gameplay flow
+1. Choose a festival activity, campaign challenge, event or playlist.
+2. Select a vehicle and adjust permitted upgrades, tuning, paint and body customization.
+3. Drive through open-world roads and terrain or enter a structured race/stunt challenge.
+4. Manage braking, acceleration, steering, traction, surface and weather conditions.
+5. Earn progression and rewards; unlock further cars, events and story challenges.
+6. Create custom content with EventLab or enter eligible multiplayer playlists.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Feature matrix
+- **Open-world Mexico — Verified:** Deserts, jungle, cities, ruins, beaches, canyons and volcano terrain. (Source: Forza.net). Use original diverse environments and route design.
+- **Car collection — Verified:** Hundreds of cars with customization, body kits, wheels, paint and tuning. (Source: Forza.net). Build licensed or original vehicle catalogue.
+- **Campaign / Horizon Stories — Verified:** Challenges and story missions with player choices. (Source: Xbox). Provide structured progression.
+- **Dynamic weather / seasons — Verified:** Dust storms, tropical storms and weekly seasonal world changes. (Source: Xbox). Simulate weather and track surface effects.
+- **Multiplayer playlists — Verified:** Horizon Arcade, Tour, Open, Races, Drift, Games, Eliminator and Hide & Seek. (Source: Forza.net). Reference only; GameWave social network excluded.
+- **EventLab — Verified:** Create custom races, challenges, stunts and game modes. (Source: Forza.net). Build editor with validation and publishing controls.
+- **Expansions — Verified:** Hot Wheels Park and Rally Adventure's Sierra Nueva are expansion content. (Source: Forza.net). Separate base game and paid expansion entitlements.
+- **Accessibility — Verified:** Sign language, game speed, subtitles, color-blind options, narration and more. (Source: Forza.net / Xbox). Make accessibility a first-class settings area.
+- **Exact car roster / full controls — Partial:** Current full car list, detailed tuning values and all platform controls not indexed. (Source: Pending). Version each edition/platform.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Forza%20Horizon%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Forza%20Horizon%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls and settings
+| Platform / area | Verified information | Outstanding verification |
+| --- | --- | --- |
+| Xbox controller | Full button-by-button mapping not captured. | Capture current in-game controller layout and remapping. |
+| PC keyboard | Full mapping not captured. | Capture keyboard and mouse settings. |
+| Wheel / pedals | Supported hardware and calibration matrix not researched. | Capture supported wheels, force feedback and calibration. |
+| Driving assists | Full assist list and presets not captured. | Record steering, braking, ABS, traction, stability, rewind and difficulty. |
+| Accessibility | Official page confirms sign language, speed, subtitles, color-blind options and narration; exact menu values not indexed. | Capture all options and platform differences. |
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official sources
+- **Forza.net — Forza Horizon 5** — https://forza.net/forzahorizon5
+  - Official open world, car collection, campaign, weather, multiplayer playlists, EventLab and expansions.
+- **Xbox — Forza Horizon 5** — https://www.xbox.com/en-us/games/forza-horizon-5
+  - Official platform, accessibility and feature information.
+- **Forza Support — announcement FAQ** — https://support.forza.net/hc/en-us/articles/4402249796243-Forza-Horizon-5-Announce-FAQ
+  - Official release/platform context and world overview.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave direction
+Use these references to understand driving simulation, vehicle physics, racing formats and production quality. Build original GameWave environments, vehicle identities, race content, UI, sounds and code or obtain explicit commercial rights. Social/community functionality in reference games does not change the requirement that GameWave is not a social-network product.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media and rights
+The manifest links to official external sources only. No publisher images, car models, maps, audio, code or game packages were downloaded.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Remaining research
+Official sources verify core world, campaign, weather, playlists, EventLab and accessibility. Exact complete car roster, tuning/upgrade matrices, event list, map routes, control mappings, driving-assist values, wheel support, seasonal schedule and platform performance remain open.
 
-## Required child folders
-```
-forza-horizon/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial source-backed research, not a complete implementation or complete edition/platform inventory.

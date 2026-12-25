@@ -1,77 +1,56 @@
 # Assetto Corsa
 
-- **Reference ID:** `assetto-corsa`
-- **Reference categories:** racing
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- Catalogue ID: `assetto-corsa`
+- Category: racing
+- Status: `RESEARCHED_PARTIAL`
+- Checked: 2026-12-25
+- Media: external references only
+- Rights: pending
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+A track-focused driving simulator designed around authentic vehicle behaviour. The official Assetto Corsa page highlights manufacturer-licensed cars, real-world racing teams/drivers, advanced tyre and aerodynamic simulation, hybrid energy recovery, dynamic lighting, realistic materials, detailed tracks, sound and customization. These technical claims are product-level descriptions; the exact feature set varies by Assetto Corsa edition, platform, DLC and mod environment.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core gameplay flow
+1. Select a supported car and circuit/session configuration.
+2. Set tyres, fuel, setup and available mechanical/aerodynamic options.
+3. Practice and learn braking, racing line, steering, throttle and track limits.
+4. Compete in a timed session or race, adapting to tyre temperature, wear, grip and aerodynamic behaviour.
+5. Review lap times and telemetry, then refine setup and driving technique.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Feature matrix
+- **Vehicle simulation — Verified:** Advanced physics intended to reproduce vehicle-specific driving characteristics. (Source: Official site). Model per-car handling, mass and drivetrain.
+- **Tyre model — Verified:** Tyre flat spots, heat cycles, graining and blistering are described. (Source: Official site). Implement tyre temperature and wear as real simulation systems.
+- **Aerodynamics — Verified:** Advanced aerodynamic simulation and movable parts controlled through telemetry input channels. (Source: Official site). Model downforce/drag and aero configurations.
+- **Hybrid systems — Verified:** Energy recovery simulation is listed among physics features. (Source: Official site). Support energy deployment/recovery where relevant.
+- **Licensed cars — Verified:** Official site states cooperation with car manufacturers, racing teams and drivers. (Source: Official site). GameWave needs independent commercial vehicle licences.
+- **Tracks / sound / materials — Verified:** Detailed tracks, realistic surfaces/materials, dynamic lighting and sound environment. (Source: Official site). Set quality benchmark for original content.
+- **Customisation — Verified:** Official site identifies an innovative system of customization. (Source: Official site). Capture exact upgrade/setup features per platform.
+- **Modes / controls / DLC — Partial:** Full mode list, control maps, vehicle roster, tracks and DLC compatibility not captured. (Source: Pending). Separate base game, editions, DLC and community mods.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Assetto%20Corsa%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Assetto%20Corsa%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls and settings
+| Platform / area | Verified information | Outstanding verification |
+| --- | --- | --- |
+| Keyboard | Complete mapping not captured. | Capture PC control menu and input options. |
+| Gamepad | Full mapping and assist configuration not captured. | Capture steering sensitivity, deadzones and assists. |
+| Steering wheel / pedals | Official page positions simulator physics; exact hardware matrix not captured. | Capture wheel compatibility, force feedback, calibration and pedal curves. |
+| Telemetry | Exact channels and export support not indexed. | Record available telemetry and session data. |
+| Platform / mods | PC and console capabilities and mod support differ; full compatibility not reviewed. | Separate platform and modded installation scope. |
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official sources
+- **Assetto Corsa official site** — https://assettocorsa.gg/assetto-corsa/
+  - Official simulator overview, licensed vehicles, physics, tyre behaviour, aero, hybrid systems, tracks and graphics.
+- **Assetto Corsa official news** — https://assettocorsa.gg/news/
+  - Official title updates and announcements; distinguish original Assetto Corsa from Competizione and EVO.
+- **Steam — Assetto Corsa** — https://store.steampowered.com/app/244210/Assetto_Corsa/
+  - Store description and platform feature summary; use official developer site as primary source.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave direction
+Use these references to understand driving simulation, vehicle physics, racing formats and production quality. Build original GameWave environments, vehicle identities, race content, UI, sounds and code or obtain explicit commercial rights. Social/community functionality in reference games does not change the requirement that GameWave is not a social-network product.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media and rights
+The manifest links to official external sources only. No publisher images, car models, maps, audio, code or game packages were downloaded.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Remaining research
+Official sources verify simulator positioning, licensed cars, tyre, aero and hybrid physics, graphics/sound and customization. Full track/car rosters, mode definitions, vehicle setup parameters, exact physics, telemetry channels, controls, wheel compatibility, DLC and mod rights remain open.
 
-## Required child folders
-```
-assetto-corsa/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial source-backed research, not a complete implementation or complete edition/platform inventory.

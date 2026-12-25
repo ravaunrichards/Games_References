@@ -1,24 +1,14 @@
-# Controls and configurations — Forza Horizon
+# Controls and settings — Forza Horizon 5
 
-**Research status:** UNRESEARCHED
+Status: PARTIAL / INCOMPLETE.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / area | Verified information | Outstanding verification |
+| --- | --- | --- |
+| Xbox controller | Full button-by-button mapping not captured. | Capture current in-game controller layout and remapping. |
+| PC keyboard | Full mapping not captured. | Capture keyboard and mouse settings. |
+| Wheel / pedals | Supported hardware and calibration matrix not researched. | Capture supported wheels, force feedback and calibration. |
+| Driving assists | Full assist list and presets not captured. | Record steering, braking, ABS, traction, stability, rewind and difficulty. |
+| Accessibility | Official page confirms sign language, speed, subtitles, color-blind options and narration; exact menu values not indexed. | Capture all options and platform differences. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Required capture
+Document steering, throttle, braking, handbrake, clutch, gear up/down, camera, reset/recovery, pause, telemetry, pit functions, assists, remapping, deadzones, sensitivity, force feedback and accessibility by platform/input device. Record the exact build and date.

@@ -3,35 +3,26 @@
 Last updated: 2026-12-25
 
 ## Catalogue status
-- Total entries: **487**
-- `RESEARCHED_PARTIAL`: **54**
+- Total titles: **487**
+- `RESEARCHED_PARTIAL`: **58**
 - `SOURCES_FOUND`: **6**
-- `UNRESEARCHED`: **427**
-- `RESEARCHED_VERIFIED` / `RESEARCHED_COMPLETE`: **0**
+- `UNRESEARCHED`: **423**
+- Fully verified / complete: **0**
 
-These are documentation research states only, not counts of built or playable GameWave games.
-
-## Newly researched in batch 13
-- Rainbow Six Siege — official 5v5 attack/defence structure, Operators, gadgets, destructible environments, free-access Quick Match/Unranked and Ranked eligibility.
-- Mortal Kombat 1 — reimagined timeline, Kameo assists, Invasions, Khaos Reigns story/roster and Animalities free update.
-- Tekken 8 — Heat System, Rage Arts, destructible stages, Mishima/Kazama story, Unreal Engine 5 and Arcade Quest.
-- Street Fighter 6 — three principal modes, Drive System, World Tour, Battle Hub, Fighting Ground and official Classic/Modern/Dynamic input restrictions.
-
-## Source-only titles requiring primary/manual verification
-- Need for Speed: Underground (2003)
-- Need for Speed: Underground 2 (2004)
-- Need for Speed: Most Wanted (2005)
-- Need for Speed: Carbon (2006)
-- Two further source-only entries retained in the catalogue
-
-## Rights and media status
-Official product pages, help content and manuals are linked externally for factual research only. No copyrighted publisher screenshots, maps, characters, logos, models, textures, audio, UI, game packages or code were copied. Public access does not grant commercial reuse rights. GameWave must use original content or explicitly licensed assets. Social/community features in reference titles remain excluded from GameWave requirements.
+## Newly researched in batch 14
+- Forza Horizon 5 — open-world Mexico, vehicle collection/customization, campaign, dynamic weather, playlists, EventLab and accessibility.
+- Gran Turismo 7 — GT Simulation, Quick Race, Driving School, Circuit Experience, Music Rally, Sport Mode, car collection/tuning and dynamic weather.
+- Assetto Corsa — vehicle simulation, tyre heat/wear, aerodynamics, hybrid systems, licensed cars, tracks, sound and customization.
+- BeamNG.drive — node-beam soft-body physics, deformation, vehicle customization, environments, World Editor and scenarios.
 
 ## Remaining work
-- 427 titles remain unresearched.
-- 6 have source leads requiring stronger primary verification.
-- 54 have partial source-backed research; none are fully verified or complete.
-- Full edition/platform scope, controls, menus/settings, rosters, move lists, phases/maps, patch histories, media provenance and rights clearance remain open.
-- These repository changes do not modify the GameWave application and do not deliver playable games.
+- 423 titles have no title-specific research yet.
+- 6 titles have source leads awaiting stronger primary verification.
+- 58 titles have partial source-backed research; none is fully verified or complete.
+- Full edition/platform coverage, exact control/settings menus, vehicle/character rosters, maps/missions, patch histories, image/media provenance, commercial rights and independent review remain outstanding.
+- The repository is a research/reference archive; these records do not create playable GameWave titles or modify/deploy the GameWave application.
 
-A title is complete only after all agreed editions/platforms/builds, modes, story/level phases, character/asset catalogs, controls, settings, platform differences, sources, rights, attribution, provenance and checksums are covered and reviewed. Unknowns remain explicit.
+## Media and rights policy
+Official publisher pages are external factual references, not asset licences. No proprietary screenshots, maps, cars, models, sounds, music, game packages or code were copied. Only assets with documented commercial rights may be acquired and integrated. GameWave must use original content or explicit licences. GameWave must not add social-network functionality.
+
+A title is complete only when its full agreed edition/platform/build scope, modes and phases, controls/settings, roster/assets, sources, rights, attribution, provenance and checksums are recorded and independently checked. Unknowns remain explicit.

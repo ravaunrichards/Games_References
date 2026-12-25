@@ -1,28 +1,26 @@
-# Research notes — Gran turismo
+# Research notes — Gran Turismo 7
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+Status: RESEARCHED_PARTIAL  
+Checked: 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Primary source register
+| Source | URL | Evidence |
+| --- | --- | --- |
+| PlayStation — Gran Turismo 7 | https://www.playstation.com/en-us/games/gran-turismo-7 | Official game modes, GT Simulation campaign, car collection, tracks, weather and Sport Mode. |
+| Gran Turismo — official car list | https://www.gran-turismo.com/us/gt7/carlist/ | Official roster reference; check current build and DLC. |
+| Gran Turismo — official news | https://www.gran-turismo.com/us/gt7/news/ | Official update and Spec IV release notes/news. |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified systems
+- GT Simulation campaign [Verified]: Buy, tune and race through a solo campaign to unlock cars and challenges. Source: PlayStation.
+- Driving School [Verified]: Structured driving lessons and skill challenges. Source: PlayStation.
+- Circuit Experience [Verified]: Track-focused learning and performance challenges. Source: PlayStation.
+- Sport Mode [Verified]: Online competition and ranked racing. Source: PlayStation.
+- Car collection / tuning [Verified]: Collect, tune, race and customize cars; handling differs by vehicle. Source: PlayStation.
+- Tracks / dynamic weather [Verified]: Official page describes 132 track layouts across 43 locations and dynamic weather; counts may change by update. Source: PlayStation.
+- Music Rally / Quick Race [Verified]: Additional official race formats. Source: PlayStation.
+- Controls / complete vehicle list [Partial]: Detailed controller, wheel, tuning and full current car roster not captured. Source: Pending.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open research
+Official product material confirms modes, collection, tuning, tracks and weather. Exact current car/track lists, tuning parts, physics values, controller/wheel mapping, race regulations, online ranking, penalty rules and accessibility settings remain open.
+
+Capture exact edition, DLC, platform and build boundaries; full vehicles/parts/tracks/modes; control and assist menus; physics and tuning parameters; patch chronology; performance requirements; rights and attribution. Time-stamp live-service values.

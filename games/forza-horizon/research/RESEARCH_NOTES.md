@@ -1,28 +1,27 @@
-# Research notes — Forza horizon
+# Research notes — Forza Horizon 5
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+Status: RESEARCHED_PARTIAL  
+Checked: 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Primary source register
+| Source | URL | Evidence |
+| --- | --- | --- |
+| Forza.net — Forza Horizon 5 | https://forza.net/forzahorizon5 | Official open world, car collection, campaign, weather, multiplayer playlists, EventLab and expansions. |
+| Xbox — Forza Horizon 5 | https://www.xbox.com/en-us/games/forza-horizon-5 | Official platform, accessibility and feature information. |
+| Forza Support — announcement FAQ | https://support.forza.net/hc/en-us/articles/4402249796243-Forza-Horizon-5-Announce-FAQ | Official release/platform context and world overview. |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified systems
+- Open-world Mexico [Verified]: Deserts, jungle, cities, ruins, beaches, canyons and volcano terrain. Source: Forza.net.
+- Car collection [Verified]: Hundreds of cars with customization, body kits, wheels, paint and tuning. Source: Forza.net.
+- Campaign / Horizon Stories [Verified]: Challenges and story missions with player choices. Source: Xbox.
+- Dynamic weather / seasons [Verified]: Dust storms, tropical storms and weekly seasonal world changes. Source: Xbox.
+- Multiplayer playlists [Verified]: Horizon Arcade, Tour, Open, Races, Drift, Games, Eliminator and Hide & Seek. Source: Forza.net.
+- EventLab [Verified]: Create custom races, challenges, stunts and game modes. Source: Forza.net.
+- Expansions [Verified]: Hot Wheels Park and Rally Adventure's Sierra Nueva are expansion content. Source: Forza.net.
+- Accessibility [Verified]: Sign language, game speed, subtitles, color-blind options, narration and more. Source: Forza.net / Xbox.
+- Exact car roster / full controls [Partial]: Current full car list, detailed tuning values and all platform controls not indexed. Source: Pending.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open research
+Official sources verify core world, campaign, weather, playlists, EventLab and accessibility. Exact complete car roster, tuning/upgrade matrices, event list, map routes, control mappings, driving-assist values, wheel support, seasonal schedule and platform performance remain open.
+
+Capture exact edition, DLC, platform and build boundaries; full vehicles/parts/tracks/modes; control and assist menus; physics and tuning parameters; patch chronology; performance requirements; rights and attribution. Time-stamp live-service values.

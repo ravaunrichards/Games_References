@@ -1,21 +1,14 @@
-# Phase and content index — Assetto corsa
+# Gameplay phase index — Assetto Corsa
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: PARTIAL.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase | Description | Primary source | Status |
+| --- | --- | --- | --- | --- |
+| 01 | Session configuration | Choose car, track and driving session | Official site | Verified high-level |
+| 02 | Vehicle setup | Configure tyres, aero and available tuning | Official site | Verified high-level |
+| 03 | Practice | Learn circuit, racing line and car response | Official site | Verified high-level |
+| 04 | Race / hot lap | Drive with vehicle physics, tyre and aero simulation | Official site | Verified high-level |
+| 05 | Telemetry / refinement | Review performance and adjust setup | Official site | Verified high-level |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirements
+Index all race modes, events, missions, maps, routes, vehicles, parts, upgrade paths, weather/track conditions, progression, multiplayer rules and endings. Record edition, platform, build and source. Distinguish base game, paid expansions, updates and community mods.

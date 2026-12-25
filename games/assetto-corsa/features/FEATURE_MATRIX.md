@@ -1,22 +1,16 @@
 # Feature matrix — Assetto Corsa
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: PARTIAL.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Status | Evidence detail | Source | GameWave research implication |
+| --- | --- | --- | --- | --- |
+| Vehicle simulation | Verified | Advanced physics intended to reproduce vehicle-specific driving characteristics. | Official site | Model per-car handling, mass and drivetrain. |
+| Tyre model | Verified | Tyre flat spots, heat cycles, graining and blistering are described. | Official site | Implement tyre temperature and wear as real simulation systems. |
+| Aerodynamics | Verified | Advanced aerodynamic simulation and movable parts controlled through telemetry input channels. | Official site | Model downforce/drag and aero configurations. |
+| Hybrid systems | Verified | Energy recovery simulation is listed among physics features. | Official site | Support energy deployment/recovery where relevant. |
+| Licensed cars | Verified | Official site states cooperation with car manufacturers, racing teams and drivers. | Official site | GameWave needs independent commercial vehicle licences. |
+| Tracks / sound / materials | Verified | Detailed tracks, realistic surfaces/materials, dynamic lighting and sound environment. | Official site | Set quality benchmark for original content. |
+| Customisation | Verified | Official site identifies an innovative system of customization. | Official site | Capture exact upgrade/setup features per platform. |
+| Modes / controls / DLC | Partial | Full mode list, control maps, vehicle roster, tracks and DLC compatibility not captured. | Pending | Separate base game, editions, DLC and community mods. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+A reference feature is not a GameWave implementation claim. Validate actual handling, simulation, performance, accessibility, persistence, multiplayer fairness and input response in the GameWave build.

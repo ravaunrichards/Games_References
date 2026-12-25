@@ -1,24 +1,14 @@
-# Controls and configurations — Assetto Corsa
+# Controls and settings — Assetto Corsa
 
-**Research status:** UNRESEARCHED
+Status: PARTIAL / INCOMPLETE.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / area | Verified information | Outstanding verification |
+| --- | --- | --- |
+| Keyboard | Complete mapping not captured. | Capture PC control menu and input options. |
+| Gamepad | Full mapping and assist configuration not captured. | Capture steering sensitivity, deadzones and assists. |
+| Steering wheel / pedals | Official page positions simulator physics; exact hardware matrix not captured. | Capture wheel compatibility, force feedback, calibration and pedal curves. |
+| Telemetry | Exact channels and export support not indexed. | Record available telemetry and session data. |
+| Platform / mods | PC and console capabilities and mod support differ; full compatibility not reviewed. | Separate platform and modded installation scope. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Required capture
+Document steering, throttle, braking, handbrake, clutch, gear up/down, camera, reset/recovery, pause, telemetry, pit functions, assists, remapping, deadzones, sensitivity, force feedback and accessibility by platform/input device. Record the exact build and date.

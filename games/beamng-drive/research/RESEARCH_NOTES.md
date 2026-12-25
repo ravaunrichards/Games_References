@@ -1,28 +1,26 @@
-# Research notes — Beamng drive
+# Research notes — BeamNG.drive
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+Status: RESEARCHED_PARTIAL  
+Checked: 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Primary source register
+| Source | URL | Evidence |
+| --- | --- | --- |
+| BeamNG.drive — official game page | https://www.beamng.com/game/ | Soft-body physics, vehicles, environments, customization, World Editor and modding. |
+| BeamNG.drive — soft-body physics explainer | https://beamng.com/game/about/physics/ | Node-beam model, deformable structures, spring and damping principles. |
+| PlayStation — BeamNG.drive | https://www.playstation.com/en-us/games/beamng-drive/ | Platform feature overview, vehicle damage, environments and game modes. |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified systems
+- Soft-body vehicle physics [Verified]: Vehicle structures use nodes and beams and deform in real time. Source: BeamNG physics explainer.
+- Damage model [Verified]: Crashes produce detailed deformation/damage. Source: Official game page.
+- Vehicle customization [Verified]: Dozens of customizable vehicles; wheels, suspension, engines and other parts can be adjusted. Source: Official game page.
+- Environments [Verified]: Official page describes 12 sprawling environments including jungle, desert, urban roads and highways. Source: Official game page.
+- World Editor [Verified]: Built-in World Editor supports custom environments/scenarios. Source: Official game page.
+- Scenarios / delivery [Verified at high level]: Official platform page describes varied game modes including delivery missions and custom test maps. Source: PlayStation.
+- Modding [Verified]: Official site describes broad modding and community sharing. Source: Official game page.
+- Controls / full vehicle list [Partial]: Exact platform controls, vehicle specs, scenario catalogue and simulation settings not indexed. Source: Pending.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open research
+Official sources verify soft-body physics, node-beam model, vehicle customization, environments, editor and modding. Complete current vehicle/part list, scenario catalogue, AI/traffic behaviour, damage parameters, recovery/repair, controls, hardware support and platform parity remain open.
+
+Capture exact edition, DLC, platform and build boundaries; full vehicles/parts/tracks/modes; control and assist menus; physics and tuning parameters; patch chronology; performance requirements; rights and attribution. Time-stamp live-service values.

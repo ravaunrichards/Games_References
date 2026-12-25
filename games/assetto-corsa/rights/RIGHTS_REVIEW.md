@@ -1,27 +1,22 @@
 # Rights review — Assetto Corsa
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+Decision: EXTERNAL_REFERENCE_ONLY; commercial reuse not approved.  
+Review date: 2026-12-25
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Sources reviewed
+- Assetto Corsa official site: https://assettocorsa.gg/assetto-corsa/
+- Assetto Corsa official news: https://assettocorsa.gg/news/
+- Steam — Assetto Corsa: https://store.steampowered.com/app/244210/Assetto_Corsa/
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Rights assessment
+Kunos Simulazioni, 505 Games, manufacturers, circuits, racing teams and other rights holders control Assetto Corsa branding, cars, tracks, liveries, logos, UI, sound, music and code. Mods have separate authors and licences; never assume they are cleared for commercial reuse. Official page is research only; no assets were downloaded. GameWave needs original/appropriately licensed vehicles, tracks and audio.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Asset clearance checklist
+- [ ] Identify exact creator and rights holder for each proposed file.
+- [ ] Save the asset-specific licence/version or written commercial permission.
+- [ ] Verify commercial use, modification, redistribution, sublicensing and attribution obligations.
+- [ ] Separately clear vehicle manufacturer trademarks, logos, vehicle likenesses, circuit designs, music and sound.
+- [ ] Record original filename, source URL, download date, SHA-256 and storage path for every approved file.
+- [ ] Complete independent rights review before GameWave integration.
+
+No proprietary publisher media or game assets were acquired in this batch.

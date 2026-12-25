@@ -1,21 +1,15 @@
-# Phase and content index — Gran turismo
+# Gameplay phase index — Gran Turismo 7
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: PARTIAL.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase | Description | Primary source | Status |
+| --- | --- | --- | --- | --- |
+| 01 | Mode selection | Enter campaign, race, school, circuit challenge or Sport Mode | PlayStation | Verified high-level |
+| 02 | Garage / vehicle selection | Choose and customize a vehicle | PlayStation | Verified high-level |
+| 03 | Practice / learning | Develop skills in Driving School and Circuit Experience | PlayStation | Verified high-level |
+| 04 | Race session | Compete on circuits with vehicle-specific handling and weather | PlayStation | Verified high-level |
+| 05 | Progression / collection | Earn campaign rewards and expand garage | PlayStation | Verified high-level |
+| 06 | Sport competition | Race online in Sport Mode | PlayStation | Verified high-level |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirements
+Index all race modes, events, missions, maps, routes, vehicles, parts, upgrade paths, weather/track conditions, progression, multiplayer rules and endings. Record edition, platform, build and source. Distinguish base game, paid expansions, updates and community mods.

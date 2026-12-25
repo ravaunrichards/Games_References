@@ -1,27 +1,22 @@
-# Rights review — Forza Horizon
+# Rights review — Forza Horizon 5
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+Decision: EXTERNAL_REFERENCE_ONLY; commercial reuse not approved.  
+Review date: 2026-12-25
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Sources reviewed
+- Forza.net — Forza Horizon 5: https://forza.net/forzahorizon5
+- Xbox — Forza Horizon 5: https://www.xbox.com/en-us/games/forza-horizon-5
+- Forza Support — announcement FAQ: https://support.forza.net/hc/en-us/articles/4402249796243-Forza-Horizon-5-Announce-FAQ
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Rights assessment
+Microsoft, Playground Games, vehicle manufacturers and other rights holders control Forza branding, cars and badges, festival identity, map, art, UI, models, sounds, music and code. Vehicle likenesses and manufacturer marks are separately licensed. Official pages are research links only; no assets were downloaded. GameWave must use original environments, fictional vehicles or separately licensed vehicle IP, original UI/audio/code. Multiplayer features here do not authorize adding social networking to GameWave.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Asset clearance checklist
+- [ ] Identify exact creator and rights holder for each proposed file.
+- [ ] Save the asset-specific licence/version or written commercial permission.
+- [ ] Verify commercial use, modification, redistribution, sublicensing and attribution obligations.
+- [ ] Separately clear vehicle manufacturer trademarks, logos, vehicle likenesses, circuit designs, music and sound.
+- [ ] Record original filename, source URL, download date, SHA-256 and storage path for every approved file.
+- [ ] Complete independent rights review before GameWave integration.
+
+No proprietary publisher media or game assets were acquired in this batch.
