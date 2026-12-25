@@ -1,77 +1,50 @@
 # Plants vs. Zombies 2
 
 - **Reference ID:** `plants-vs-zombies-2`
-- **Reference categories:** franchise-additions
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** franchise-additions
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Plants vs. Zombies 2 is a mobile lane-defense strategy game in which players assemble a plant defense against zombies across a time-spanning collection of worlds. EA's official page describes building a plant army, using Plant Food to supercharge plants and defending against zombies. The 2013 launch announcement documents the original launch content, including three new worlds, more than 60 levels at launch, new plants and zombies, touch-screen power-ups, side missions, mini-games and Challenge Zones. Those counts are historical launch information, not a current content count.
 
-## Source register
-**Publisher/source lead:** Electronic Arts / PopCap official Plants vs. Zombies pages.
+## Core gameplay loop
+1. Choose a world and an available level/challenge.
+2. Read the incoming zombie lineup and select a suitable plant loadout.
+3. Place plants on lanes while balancing sunlight/resource generation and defensive coverage.
+4. Use Plant Food to temporarily enhance a plant's action when needed.
+5. Activate touch-based power-ups where supported, manage waves and defend the lawn.
+6. Complete the stage, collect rewards and unlock additional content/world progress.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified mechanics and content
+- Plants form a defensive formation across lanes against waves of advancing zombies.
+- Plant Food can supercharge plant actions and is a central sequel mechanic described by EA.
+- EA's launch announcement listed three worlds and over 60 levels at launch; further worlds and levels were promised in that initial release announcement.
+- Dozens of plants and zombies with distinct abilities/behaviors were highlighted at launch.
+- Touch-screen power-ups include pinching, flicking and zapping zombies directly.
+- Side missions, mini-games and Challenge Zones are part of the official launch feature list.
+- The current EA page describes optional in-game purchases and notes online features may be retired with notice; service state must be checked before depending on network features.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Plants%20vs.%20Zombies%202%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Plants%20vs.%20Zombies%202%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls
+The official material reviewed confirms touchscreen interactions and the direct touch power-up gestures (pinch, flick and zap) from the original launch announcement. It does not provide a complete current mobile control map. Capture current iOS/Android UI for plant selection, planting, Plant Food activation, lane targeting, power-ups, pause, settings, accessibility and gesture sensitivity. Do not copy original character or UI artwork.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official source register
+- **EA — Plants vs. Zombies 2 official page** — https://www.ea.com/games/plants-vs-zombies/plants-vs-zombies-2
+  - Type: Official product page
+  - Evidence: Plant army, Plant Food, zombies across time, mobile platform and ongoing content model.
+- **EA News — PopCap launches Plants vs. Zombies 2 worldwide** — https://news.ea.com/press-releases/press-releases-details/2013/PopCap-Launches-Plants-vs.-Zombies-2-Worldwide/default.aspx
+  - Type: Official launch announcement
+  - Evidence: Launch-time worlds, levels, new plant/zombie roster, Plant Food, touch power-ups, side missions, mini-games and Challenge Zones.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation direction
+Study the genre-level gameplay systems and technical quality, not protected franchise expression. Create original GameWave worlds, characters, plants, zombies, cars, clubs, athletes, UI, maps, audio, animation and code. Secure appropriate commercial rights before using real player likenesses, team/league brands, vehicle trademarks or publisher-owned assets. Do not add social-network functionality to GameWave; any such reference-system material is documented only as a feature of the cited commercial title.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media status
+Official publisher pages are linked externally. No game artwork, UI, screenshots, footage, models, textures, audio, code or packages were copied or downloaded.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Remaining research
+Official core loop, Plant Food, mobile platform, launch-time worlds/levels, touch power-ups, side missions, mini-games and Challenge Zones verified. Current complete world/level roster, exact plant/zombie abilities, full controls, update history, accessibility, purchase/service behavior and asset rights remain incomplete.
 
-## Required child folders
-```
-plants-vs-zombies-2/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This entry is partial research, not a complete content or asset inventory and not a playable GameWave game.

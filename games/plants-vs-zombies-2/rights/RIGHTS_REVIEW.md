@@ -1,27 +1,23 @@
-# Rights review — Plants Vs Zombies 2
+# Rights review — Plants vs. Zombies 2
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+**Decision:** `EXTERNAL_REFERENCE_ONLY`; local copying and commercial redistribution not approved.  
+**Review date:** 2026-12-25
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Official sources reviewed
+- EA — Plants vs. Zombies 2 official page: https://www.ea.com/games/plants-vs-zombies/plants-vs-zombies-2
+- EA News — PopCap launches Plants vs. Zombies 2 worldwide: https://news.ea.com/press-releases/press-releases-details/2013/PopCap-Launches-Plants-vs.-Zombies-2-Worldwide/default.aspx
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Rights assessment
+Electronic Arts/PopCap and other rights holders control Plants vs. Zombies 2's protected characters, plants, zombies, names, distinctive designs, world artwork, level layouts, UI, animation, music, sound and code. Official product and launch pages are research references only. No publisher-owned media or game assets were downloaded. Gamewave should use original plants, creatures, lanes, worlds and art, unless appropriate written commercial licences are secured.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Clearance checklist
+- [ ] Exact rights holder and asset creator identified.
+- [ ] Asset-specific licence/version and terms saved.
+- [ ] Commercial use, modification, display, redistribution and sublicensing permission verified.
+- [ ] Third-party marks, team/league/club identities, player likenesses, vehicle brands, music and embedded material cleared separately.
+- [ ] Attribution and restrictions recorded.
+- [ ] Written permission attached where the licence is unclear.
+- [ ] Original filename, acquisition date, SHA-256 and repository path recorded for every approved local file.
+- [ ] Independent rights approval completed before GameWave integration.
+
+No publisher-owned game assets or media files were acquired in this batch.

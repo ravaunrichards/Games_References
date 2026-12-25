@@ -1,24 +1,12 @@
-# Controls and configurations — Plants vs. Zombies 2
+# Controls and settings — Plants vs. Zombies 2
 
-**Research status:** UNRESEARCHED
+**Status:** PARTIAL / NOT COMPLETE.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / control area | Verified mapping or setting | Source / limitation |
+| --- | --- | --- |
+| iOS / Android touch | Official launch material identifies direct touch power-ups including pinch, flick and zap; ordinary planting/select actions require in-game capture. | EA launch announcement; full current touch layout not transcribed. |
+| Plant selection / placement | Exact current interaction regions, hold behavior and lane targeting not captured. | Capture current build for device aspect ratios and touch accessibility. |
+| Settings / accessibility | Not fully documented in sources consulted. | Capture language, sound, vibration, purchase controls and accessibility settings. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Completion capture
+Capture movement, camera, attack/action, abilities, interaction, selection, vehicle actions, menu navigation, map, inventory, objectives, communication, accessibility, sensitivity and remapping for each exact platform/input device. Record edition, version/build and date. Do not assume controls or handling carry over to another title in the same franchise.

@@ -1,21 +1,15 @@
-# Phase and content index — Fifa 23
+# Phase and gameplay index — FIFA 23
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** PARTIAL. These are source-backed high-level flows, not an exhaustive level/mode list.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase / mode | Description | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Mode selection | Kick-Off, Career, Ultimate Team, VOLTA and World Cup content | EA FIFA 23 launch announcement | Verified broad scope |
+| 02 | Team / tactics setup | Choose team, formation and lineup | Official product and gameplay sources | Broad gameplay phase; exact tactical presets pending |
+| 03 | Match play | Use Technical Dribbling and other football gameplay systems | EA Gameplay Deep Dive | Technical Dribbling verified |
+| 04 | Women's club football | Play women's club teams with dedicated animation capture | EA launch announcement | Verified |
+| 05 | World Cup content | Men's and women's World Cup experiences | EA launch announcement | Verified launch/roadmap context; update dates not mapped |
+| 06 | Career / FUT / VOLTA progression | Advance mode-specific progression and objectives | EA launch announcement | Modes verified; details incomplete |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirements
+Record every current and historical world, level, chapter, map, event, race, challenge, match mode, roster progression tier, side activity, expansion, ending and service-dependent playlist. Label historical content vs current service availability and include platform/edition/build evidence. Do not mark complete on the basis of the summary.

@@ -5,12 +5,12 @@ Last updated: 2026-12-25
 ## Catalogue status
 
 - Total catalogue entries: **487**
-- `RESEARCHED_PARTIAL`: **22**
-- `SOURCES_FOUND`: **4**
-- `UNRESEARCHED`: **461**
+- `RESEARCHED_PARTIAL`: **26**
+- `SOURCES_FOUND`: **3**
+- `UNRESEARCHED`: **458**
 - `RESEARCHED_VERIFIED` or `RESEARCHED_COMPLETE`: **0**
 
-These are research counts, not implementation counts. The 487 folders contain reference scaffolding; a folder does not mean a full game inspection, a complete asset collection or a playable GameWave implementation.
+These are source/research states, not playable-game or GameWave implementation counts. Every game folder starts with reference scaffolding; that is not evidence of complete research, media acquisition or a playable game.
 
 ## Titles with partial primary-source research
 
@@ -36,23 +36,26 @@ These are research counts, not implementation counts. The 487 folders contain re
 - Fallout 4
 - The Witcher 3: Wild Hunt
 - Call of Duty: Black Ops (current evidence sample: Black Ops 6 Multiplayer)
+- Plants vs. Zombies 2
+- EA SPORTS FC 25
+- FIFA 23
+- Need for Speed: Most Wanted (2012)
 
-## Latest batch summary
+## Latest batch
 
-The fourth batch adds partial official-source records for Overwatch 2, Fallout 4, The Witcher 3: Wild Hunt and Call of Duty: Black Ops (Black Ops 6 sample only). The records cover verified game systems, public official source references, partial phase indices, controls status, feature matrices, media references and rights notes.
+The fifth batch adds official source-backed records for Plants vs. Zombies 2, EA SPORTS FC 25, FIFA 23 and Need for Speed: Most Wanted (2012). Edition distinctions are preserved: FIFA 23 is not FC 25; Most Wanted (2012) is not Most Wanted (2005); launch counts are not represented as current counts; and live-service playlist/online status must be checked against date and platform.
 
 ## Rights and media status
 
-- Official publisher/platform product pages, help pages and announcements are linked for factual research.
-- Publisher-owned screenshots, gameplay footage, logos, models, textures, UI, music, voice, effects and executable game files have not been mirrored into this batch.
-- A public page or trailer is not a commercial asset licence.
-- Do not integrate protected content into GameWave without exact rights or written commercial permission.
-- For unrestricted use, create original GameWave characters, maps, missions, vehicles, equipment, environments, sounds, UI and code; use third-party CC0/licensed assets only after checking the exact file's terms and provenance.
+- Official publisher/product/support pages are linked for research only.
+- No proprietary publisher screenshots, game footage, logos, UI art, models, textures, music, voice, effects, game packages or source code were acquired for this batch.
+- Public availability does not grant commercial redistribution rights.
+- GameWave requires original characters, environments, maps, vehicles, equipment, teams, sound, UI and code or explicit commercial licences.
+- Real teams, leagues, club identities, player likenesses and car brands need their own relevant rights.
+- GameWave remains a game feature inside TIKORA, not a social-network product. A reference title's social/friend features are not an instruction to add social networking to GameWave.
 
-## Completion definition
+## Definition of completion
 
-A title is complete only after editions/platforms/versions are identified; menus, modes, settings and controls are documented; every applicable mission/map/phase/progression path is indexed; key entities and mechanics are catalogued; media and asset provenance/licences/attribution/checksums are recorded; and the documentation is reviewed. Unknown information remains explicitly unknown.
+A title is complete only when every applicable edition/platform/version is identified; all menus, modes, settings and controls are documented; every applicable mission/map/phase/progression path is indexed; key characters/entities/vehicles/items/mechanics are catalogued; local media/assets have exact source, licence, attribution, restrictions, acquisition date and SHA-256; and the result has been reviewed. Unknowns remain explicitly unknown.
 
-## GameWave scope
-
-GameWave is a game feature inside TIKORA, not a social-network product. This repository is a research/reference library and does not itself implement the GameWave application or playable games.
+This repository is not a completed GameWave implementation. The GameWave applications and playable game builds have not been modified by these reference-library commits.

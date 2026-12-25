@@ -1,77 +1,51 @@
 # FIFA 23
 
 - **Reference ID:** `fifa-23`
-- **Reference categories:** franchise-additions
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** franchise-additions
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+FIFA 23 is an association-football simulation released by EA before the EA SPORTS FC branding transition. EA's launch announcement describes HyperMotion2 on supported platforms, selected-generation cross-play, women's club football and both men's and women's World Cup content. The official gameplay deep dive documents Technical Dribbling and a dedicated women's football capture/animation pipeline. Cross-play was limited to same-generation platforms and selected modes, not universal across every platform or mode.
 
-## Source register
-**Publisher/source lead:** Electronic Arts official EA SPORTS FC/FIFA pages.
+## Core gameplay loop
+1. Choose a supported match mode such as Kick-Off, Career, Ultimate Team or VOLTA Football.
+2. Select clubs/national teams and set formation, tactics and lineups.
+3. Play a football match using passing, dribbling, shooting, defensive and goalkeeper actions.
+4. Progress through career, Ultimate Team, VOLTA or tournament objectives according to the selected mode.
+5. Use cross-play only where the official same-generation and mode restrictions permit.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified mechanics and content
+- EA's launch announcement listed FIFA Ultimate Team, Career Mode, VOLTA FOOTBALL and both men's and women's FIFA World Cup content.
+- HyperMotion2 was available only on PlayStation 5, Xbox Series X|S and PC according to the official launch announcement; console/PC generation differences are material.
+- Cross-play was enabled in certain modes on same-generation platforms; it was not described as universal across all modes/devices.
+- FIFA 23 included women's club football at launch and the official announcement described dedicated HyperMotion2 capture for women's football.
+- Technical Dribbling was introduced as a new default dribble style using the left stick, with animation and ML-Flow improvements described in the gameplay deep dive.
+- FIFA 23 is a distinct older product; do not merge its modes or controls with later EA SPORTS FC entries.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22FIFA%2023%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22FIFA%2023%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls
+The official source pages reviewed in this pass focus on features and game design, not complete control mappings. Capture PC, PlayStation and Xbox controls from FIFA 23's exact edition and preset. Verify dribbling and skill moves, pass/through ball/cross/shoot, defending/tackling, switching, goalkeeper, set pieces, timed finishing, player lock, menu, controller remapping and accessibility. The Technical Dribbling deep dive confirms left-stick use for that mechanic; it does not replace the full control table.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official source register
+- **EA — FIFA 23 Gameplay Deep Dive** — https://www.ea.com/news/pitch-notes-fifa-23-gameplay-deep-dive
+  - Type: Official gameplay design notes
+  - Evidence: HyperMotion2-era gameplay design, Technical Dribbling and women's football animation capture.
+- **EA Press — FIFA 23 launch overview** — https://news.ea.com/press-releases/press-releases-details/2022/EA-SPORTS-FIFA-23-Delivers-the-Most-Complete-Interactive-Football-Experience-Yet-with-HyperMotion2-Generational-Cross-Play-Womens-Club-Football-and-Both-Men's-and-Women's-FIFA-World-Cups/default.aspx
+  - Type: Official launch announcement
+  - Evidence: HyperMotion2, generational cross-play conditions, women's club football, World Cups and modes.
+- **EA — FIFA 23 Cross-Play Deep Dive** — https://www.ea.com/games/fifa/fifa-23/news/pitch-notes-fifa-23-cross-play-deep-dive
+  - Type: Official feature notes
+  - Evidence: Cross-play limitations by generation and mode; exact availability varies.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation direction
+Study the genre-level gameplay systems and technical quality, not protected franchise expression. Create original GameWave worlds, characters, plants, zombies, cars, clubs, athletes, UI, maps, audio, animation and code. Secure appropriate commercial rights before using real player likenesses, team/league brands, vehicle trademarks or publisher-owned assets. Do not add social-network functionality to GameWave; any such reference-system material is documented only as a feature of the cited commercial title.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media status
+Official publisher pages are linked externally. No game artwork, UI, screenshots, footage, models, textures, audio, code or packages were copied or downloaded.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Remaining research
+Official modes, platform-specific HyperMotion2, same-generation cross-play restrictions, women's club football, men's/women's World Cup content and Technical Dribbling confirmed. Full controls, gameplay parameter breakdown, full player/team/league roster, tournament mode phases, Career/FUT progression, platform compatibility, accessibility and rights remain incomplete.
 
-## Required child folders
-```
-fifa-23/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This entry is partial research, not a complete content or asset inventory and not a playable GameWave game.

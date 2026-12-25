@@ -1,22 +1,17 @@
-# Feature matrix — Plants Vs Zombies 2
+# Feature matrix — Plants vs. Zombies 2
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+**Status:** PARTIAL. Verified means supported by an official source; pending means not yet verified.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Status | Verified detail | Source | GameWave implementation note |
+| --- | --- | --- | --- | --- |
+| Lane defense | Verified | Plants defend lanes against advancing waves of zombies. | EA official product page | Preserve legibility of lane states, timing and threat priority. |
+| Plant Food | Verified | Plant Food supercharges plant actions. | EA official product page | Design clear, tactical charge and activation rules. |
+| Time-spanning worlds | Partial | Launch announcement described three new worlds and more to come; current complete world list not captured. | EA launch announcement | Track worlds by version and update. |
+| Plant / zombie roster | Partial | Launch material described dozens of new plants and zombies with unique powers/behaviors; full current roster not indexed. | EA launch announcement | Build original plant/zombie designs; do not copy signature character designs. |
+| Touch power-ups | Verified | Pinch, flick and zap power-ups are described in launch material. | EA launch announcement | Implement mobile-first gesture affordances. |
+| Side modes / challenges | Verified | Side missions, mini-games and Challenge Zones were included in launch feature list. | EA launch announcement | Separate core stage progression from optional challenges. |
+| Purchases / online dependency | Partial | EA page notes optional in-game purchases and possible retirement of online features with notice. | EA official page | Document purchases and service dependency honestly. |
+| Controls / complete current stage index | Not yet researched | Full controls and current level catalogue not captured. | Pending | Inspect actual current game build. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Rights / implementation safeguards
+Do not copy protected franchise assets. Use original GameWave content or obtain exact rights. Make live-service dependencies explicit, never simulate unavailable online services as working, and validate actual gameplay and controls.

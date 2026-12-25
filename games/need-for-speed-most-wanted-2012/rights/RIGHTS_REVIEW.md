@@ -1,27 +1,25 @@
-# Rights review — Need For Speed Most Wanted 2012
+# Rights review — Need for Speed: Most Wanted (2012)
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+**Decision:** `EXTERNAL_REFERENCE_ONLY`; local copying and commercial redistribution not approved.  
+**Review date:** 2026-12-25
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Official sources reviewed
+- EA — Need for Speed Most Wanted official page: https://www.ea.com/games/need-for-speed/need-for-speed-most-wanted
+- EA Press — Criterion reinvents Need for Speed Most Wanted: https://news.ea.com/press-releases/press-releases-details/2012/Criterion-Games-Reinvents-Best-Selling-Need-for-Speed-Most-Wanted/default.aspx
+- EA Press — Most Wanted demo and Fairhaven: https://news.ea.com/press-releases/press-releases-details/2012/Need-for-Speed-Most-Wanted-Demo-Available-Today--Now-Players-Can-Experience-the-Most-Critically-Acclaimed-Open-World-Racing-Game-of-2012/default.aspx
+- EA Press — Most Wanted launches: https://news.ea.com/press-releases/press-releases-details/2012/Need-for-Speed-Most-Wanted--The-Most-Socially-Connected-Game-of-This-Generation--Races-on-to-Retail-Shelves-Today/default.aspx
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Rights assessment
+Electronic Arts/Criterion and third-party manufacturers control the game's protected brand, Fairhaven, maps, cars, manufacturer marks, vehicle designs/likenesses, liveries, art, UI, models, animation, music, effects and code. The official sources are factual references only. No proprietary images or cars have been downloaded. The Autolog/friend competition functions are documented for historical study only and must not become social-network features in GameWave. GameWave should create original vehicles and open-world racing systems or license any real-world cars/brands.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Clearance checklist
+- [ ] Exact rights holder and asset creator identified.
+- [ ] Asset-specific licence/version and terms saved.
+- [ ] Commercial use, modification, display, redistribution and sublicensing permission verified.
+- [ ] Third-party marks, team/league/club identities, player likenesses, vehicle brands, music and embedded material cleared separately.
+- [ ] Attribution and restrictions recorded.
+- [ ] Written permission attached where the licence is unclear.
+- [ ] Original filename, acquisition date, SHA-256 and repository path recorded for every approved local file.
+- [ ] Independent rights approval completed before GameWave integration.
+
+No publisher-owned game assets or media files were acquired in this batch.

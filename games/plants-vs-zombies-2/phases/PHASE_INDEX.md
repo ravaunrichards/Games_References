@@ -1,21 +1,16 @@
-# Phase and content index — Plants vs zombies 2
+# Phase and gameplay index — Plants vs. Zombies 2
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** PARTIAL. These are source-backed high-level flows, not an exhaustive level/mode list.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase / mode | Description | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | World selection | Select a time-themed world and stage | EA product page / launch announcement | World progression confirmed; current world list pending |
+| 02 | Loadout / plant selection | Select plants suited to the zombie lineup | EA product page | Core system; full roster not indexed |
+| 03 | Lane defense | Place plants and prevent zombies crossing lanes | EA product page | Core series loop; detailed sequel level modifiers pending |
+| 04 | Plant Food | Supercharge plant actions at tactical moments | EA product page | Verified |
+| 05 | Touch power-ups | Use pinch, flick and zap gestures against zombies | EA launch announcement | Launch feature verified |
+| 06 | Side missions / mini-games / Challenge Zones | Play optional challenge content and world-end challenge areas | EA launch announcement | Launch feature verified; current content availability pending |
+| 07 | Content progression | Unlock further worlds, plants and stages | EA launch announcement | Historical launch progression statement; current catalogue incomplete |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirements
+Record every current and historical world, level, chapter, map, event, race, challenge, match mode, roster progression tier, side activity, expansion, ending and service-dependent playlist. Label historical content vs current service availability and include platform/edition/build evidence. Do not mark complete on the basis of the summary.

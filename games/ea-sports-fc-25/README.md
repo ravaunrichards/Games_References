@@ -1,75 +1,54 @@
 # EA SPORTS FC 25
 
 - **Reference ID:** `ea-sports-fc-25`
-- **Reference categories:** franchise-additions
-- **Research status:** SOURCES_FOUND
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** franchise-additions
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+EA SPORTS FC 25 is a football simulation with multiple modes and tactical systems. EA documents 5v5 Rush across Football Ultimate Team, Clubs and Kick-Off, FC IQ's tactical overhaul and Player Roles, Manager/Player Career changes and an expanded Clubs experience. EA's Career and mode pages provide mode-specific evidence; current live content and platform differences should be checked against the relevant build.
 
-## Source register
-**Verified starting source:** [EA SPORTS FC official product family reference; specific FC 25 page must be verified](https://www.ea.com/games/ea-sports-fc)
+## Core gameplay loop
+1. Choose a mode: Kick-Off, Career, Football Ultimate Team, Clubs or another available playlist.
+2. Select a team, players or club and configure tactics/roles.
+3. Play football matches using passing, movement, dribbling, shooting, defending and goalkeeper systems.
+4. In Rush, play a small-sided 5v5 match; in standard modes, use the documented 11v11 format.
+5. Progress career objectives, build a squad/club, complete challenges or advance seasonal content.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22EA%20SPORTS%20FC%2025%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22EA%20SPORTS%20FC%2025%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Verified mechanics and content
+- Rush is a 5v5 small-sided mode listed for Football Ultimate Team, Clubs and Kick-Off.
+- FC IQ redesigns tactical foundations with new Player Roles and AI influenced by real-world data, according to EA's feature notes.
+- Manager and Player Career feature Live Start Points and other changes; some advertised features were planned as post-launch updates, so availability must be verified by patch.
+- Clubs adds a Clubhouse, Facilities and Clubs Rush; club progression and friend interaction are specific to the Clubs mode.
+- Football Ultimate Team supports building a squad from player items and playing against other community members or solo.
+- EA's official store page advertises more than 19,000 players across 700+ teams, 120+ stadiums and 30+ leagues; these are EA's product claims and licensed content can change.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Controls
+The official sources reviewed here describe FC IQ, tactical systems and modes but do not provide a full current control table. Capture the exact PC keyboard/mouse, PlayStation and Xbox controls for standard 11v11 and 5v5 Rush separately. Document sprint, pass, through ball, cross, shoot, skill moves, player switch, jockey, tackle, contain, goalkeeper actions, set pieces, tactics menus, substitutions, pause, controller remapping, timed finishing and accessibility. Do not assume old FIFA bindings are the same as FC 25.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## Official source register
+- **EA — FC 25 official features** — https://www.ea.com/games/ea-sports-fc/fc-25/features
+  - Type: Official product/feature page
+  - Evidence: 5v5 Rush, FC IQ, player roles, Ultimate Team, Manager/Player Career, Clubs and authenticity claims.
+- **EA — FC 25 Gameplay Deep Dive** — https://www.ea.com/games/ea-sports-fc/fc-25/news/pitch-notes-fc-25-gameplay-deep-dive
+  - Type: Official gameplay design notes
+  - Evidence: FC IQ tactical changes, team movement and real-world-data-inspired AI/player roles.
+- **EA — FC 25 Career Mode Deep Dive** — https://www.ea.com/games/ea-sports-fc/fc-25/news/pitch-notes-fc-25-career-mode-deep-dive
+  - Type: Official Career Mode guide
+  - Evidence: Manager/Player Career features, Live Start Points, women's Career, tactical setups and scouting/player development.
+- **EA — Football Ultimate Team** — https://www.ea.com/games/ea-sports-fc/fc-25/features/ultimate-team
+  - Type: Official mode page
+  - Evidence: Build a player-item squad and play online or solo; FC 25 campaign examples and content.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## GameWave implementation direction
+Study the genre-level gameplay systems and technical quality, not protected franchise expression. Create original GameWave worlds, characters, plants, zombies, cars, clubs, athletes, UI, maps, audio, animation and code. Secure appropriate commercial rights before using real player likenesses, team/league brands, vehicle trademarks or publisher-owned assets. Do not add social-network functionality to GameWave; any such reference-system material is documented only as a feature of the cited commercial title.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Media status
+Official publisher pages are linked externally. No game artwork, UI, screenshots, footage, models, textures, audio, code or packages were copied or downloaded.
 
-## Required child folders
-```
-ea-sports-fc-25/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
+## Remaining research
+Official Rush, FC IQ, Player Roles, Manager/Player Career, Clubs, Ultimate Team and authenticity claims verified. Full controls, all gameplay mechanics, complete roster/league/stadium catalogue, transfer/economy rules, live-service content, accessibility, platform-specific behaviour and third-party football rights remain incomplete.
 
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`SOURCES_FOUND` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This entry is partial research, not a complete content or asset inventory and not a playable GameWave game.

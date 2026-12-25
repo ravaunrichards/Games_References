@@ -1,22 +1,16 @@
-# Feature matrix — Fifa 23
+# Feature matrix — FIFA 23
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+**Status:** PARTIAL. Verified means supported by an official source; pending means not yet verified.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Status | Verified detail | Source | GameWave implementation note |
+| --- | --- | --- | --- | --- |
+| HyperMotion2 | Verified with platform limitation | EA stated HyperMotion2 available on PS5, Xbox Series X|S and PC. | EA launch announcement | Do not promise identical technology/features on legacy consoles. |
+| Cross-play | Verified with restrictions | Same-generation cross-play in certain modes only. | EA cross-play deep dive / launch announcement | Use exact platform and mode support matrix. |
+| Women's club football | Verified | Women's club teams and dedicated capture/animation content included. | EA launch announcement | Use licensed player/club identities only. |
+| World Cup content | Verified | Men's Qatar 2022 and women's Australia/New Zealand 2023 World Cup content were announced. | EA launch announcement | Tournament licences and content windows are rights-bound. |
+| Technical Dribbling | Verified | New default dribble style uses Left Stick; outcomes depend partly on player attributes. | EA Gameplay Deep Dive | Capture responsiveness, animation and attribute interactions. |
+| Modes | Verified | FUT, Career, VOLTA and World Cup content named by EA. | EA launch announcement | Do not merge older FIFA modes into FC series without version evidence. |
+| Full controls / complete roster | Not yet researched | No complete input mapping or player catalogue in this pass. | Pending | Capture per platform and mode. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Rights / implementation safeguards
+Do not copy protected franchise assets. Use original GameWave content or obtain exact rights. Make live-service dependencies explicit, never simulate unavailable online services as working, and validate actual gameplay and controls.

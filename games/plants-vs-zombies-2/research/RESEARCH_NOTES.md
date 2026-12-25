@@ -1,28 +1,24 @@
-# Research notes — Plants vs zombies 2
+# Research notes — Plants vs. Zombies 2
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+**Status:** RESEARCHED_PARTIAL  
+**Checked:** 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official source register
+| Source | URL | Type | Evidence |
+| --- | --- | --- | --- |
+| EA — Plants vs. Zombies 2 official page | [official source](https://www.ea.com/games/plants-vs-zombies/plants-vs-zombies-2) | Official product page | Plant army, Plant Food, zombies across time, mobile platform and ongoing content model. |
+| EA News — PopCap launches Plants vs. Zombies 2 worldwide | [official source](https://news.ea.com/press-releases/press-releases-details/2013/PopCap-Launches-Plants-vs.-Zombies-2-Worldwide/default.aspx) | Official launch announcement | Launch-time worlds, levels, new plant/zombie roster, Plant Food, touch power-ups, side missions, mini-games and Challenge Zones. |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified findings
+- Plants form a defensive formation across lanes against waves of advancing zombies.
+- Plant Food can supercharge plant actions and is a central sequel mechanic described by EA.
+- EA's launch announcement listed three worlds and over 60 levels at launch; further worlds and levels were promised in that initial release announcement.
+- Dozens of plants and zombies with distinct abilities/behaviors were highlighted at launch.
+- Touch-screen power-ups include pinching, flicking and zapping zombies directly.
+- Side missions, mini-games and Challenge Zones are part of the official launch feature list.
+- The current EA page describes optional in-game purchases and notes online features may be retired with notice; service state must be checked before depending on network features.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open items
+Official core loop, Plant Food, mobile platform, launch-time worlds/levels, touch power-ups, side missions, mini-games and Challenge Zones verified. Current complete world/level roster, exact plant/zombie abilities, full controls, update history, accessibility, purchase/service behavior and asset rights remain incomplete.
+
+For any further research, identify precise edition/platform/build, use primary sources where available, capture controls and menus on the actual current build, index all phases/modes/items and record dated source evidence. Keep historical launch facts separate from current live-service facts.
