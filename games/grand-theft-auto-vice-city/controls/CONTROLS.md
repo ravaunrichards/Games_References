@@ -1,24 +1,37 @@
 # Controls and configurations — Grand Theft Auto: Vice City
 
-**Research status:** Official product source located; control documentation still requires title/platform verification.
+**Research status:** Official PS2 manual found. Only the PS2 layout below is documented here; all other platforms and editions remain unverified.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+Source: [Rockstar Games Vice City PS2 manual](https://media.rockstargames.com/rockstargames-newsite/img/manuals/en_us/GTATrilogy_GTAVC_PS2_Manual_M01.pdf)
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
+## PS2 — on foot
+- Triangle: enter vehicles.
+- Circle: shoot.
+- Cross: sprint.
+- Square: jump.
+- L2/R2: weapon select.
+- L1: center camera / context-sensitive actions.
+- R1: target lock-on.
+- Directional buttons: move.
+- L3: crouch.
+- Select: toggle camera view.
+- Start: pause menu.
+- R3: look behind.
 
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
+## PS2 — in vehicle
+- Triangle: exit vehicle.
+- Circle: shoot.
+- Cross: accelerate (helicopter ascend).
+- Square: brake (helicopter descend).
+- L2/R2: look left/right (helicopter rotate).
+- L1: change radio station.
+- R1: handbrake.
+- L2 + R2: look behind.
+- Directional buttons: steer.
+- L3: horn.
+- Select: toggle camera view.
+- Start: pause menu.
+- R3: toggle vehicle missions.
 
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Still outstanding
+PC keyboard/mouse, Xbox, mobile touch, later ports, remaster and Definitive Edition mappings; remapping options; graphics, audio, camera and accessibility settings. Verify each from the matching platform manual or in-game build before implementing Gamewave controls.

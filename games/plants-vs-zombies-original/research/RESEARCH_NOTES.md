@@ -1,28 +1,15 @@
-# Research notes — Plants vs zombies original
+# Research notes — Plants vs. Zombies (Original)
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+**Status:** RESEARCHED_PARTIAL
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+| Source | URL | Evidence recorded |
+|---|---|---|
+| EA official product page | https://www.ea.com/games/plants-vs-zombies/plants-vs-zombies | Original game premise, named example plants, plant/zombie gameplay, sun/fog/pool environmental modifiers, five modes, PC/Mac/mobile availability |
+| EA content policy | https://help.ea.com/en/articles/security-and-rules/ea-content-policy/ | Fan content rules; non-commercial restrictions relevant to original game IP |
+| Steam product listing | https://store.steampowered.com/app/3590/ | GOTY listing, PopCap developer, EA/PopCap publisher, single-player and achievements; supplementary store metadata |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Still outstanding
+Exact level-by-level campaign index, all plants and zombie variants, enemy wave rules, Almanac content, mini-games, puzzle/survival modes, upgrades, garden systems, soundtrack and sound effect provenance, original vs GOTY differences, platform input differences, UI and accessibility options.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Gamewave use
+The original's 2D lane-defense format is an appropriate reference for a 2D Gamewave strategy title. Create original plant and enemy species, art, animation, names, sound, levels and progression. Do not trace or recreate the protected Peashooter, Cherry Bomb, Wall-nut, zombie designs or signature visual identity.

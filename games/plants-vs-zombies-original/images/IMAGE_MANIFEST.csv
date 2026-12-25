@@ -1,13 +1,4 @@
 sequence,subject,source_page,direct_media_url,creator_or_owner,license,redistribution_allowed,attribution,restrictions,capture_date,sha256,local_path,status
-00,"Official cover / key art",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-01,"Title screen and main menu",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-02,"First-run setup and tutorial",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-03,"Early gameplay / first phase",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-04,"Mid-game / intermediate phase",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-05,"Advanced gameplay / endgame",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-06,"Characters, vehicles, plants, zombies, units or equipment",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-07,"Maps, routes, arenas and environments",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-08,"HUD, inventory, menus and UI",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-09,"Controls, graphics, audio and accessibility settings",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-10,"Cutscenes, story beats and endings",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-11,"Multiplayer, results, DLC and version differences",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
+00,Official product cover and artwork,https://www.ea.com/games/plants-vs-zombies/plants-vs-zombies,,Electronic Arts / PopCap,Copyrighted / commercial redistribution not authorized,NO,Electronic Arts / PopCap,Official page external reference only,2026-12-25,,,EXTERNAL_REFERENCE_ONLY
+01,Official product page gameplay imagery,https://www.ea.com/games/plants-vs-zombies/plants-vs-zombies,,Electronic Arts / PopCap,Copyrighted / commercial redistribution not authorized,NO,Electronic Arts / PopCap,Do not mirror or rehost without permission,2026-12-25,,,EXTERNAL_REFERENCE_ONLY
+02,Steam GOTY product gallery,https://store.steampowered.com/app/3590/,,PopCap Games / Electronic Arts,Copyrighted / commercial redistribution not authorized,NO,PopCap Games / Electronic Arts,External reference only,2026-12-25,,,EXTERNAL_REFERENCE_ONLY

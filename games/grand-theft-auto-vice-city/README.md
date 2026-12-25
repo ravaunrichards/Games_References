@@ -1,75 +1,26 @@
 # Grand Theft Auto: Vice City
 
 - **Reference ID:** `grand-theft-auto-vice-city`
-- **Reference categories:** franchise-additions
-- **Research status:** SOURCES_FOUND
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Research status:** RESEARCHED_PARTIAL
+- **Media status:** OFFICIAL GALLERY LOCATED; local downloads not authorized by evidence currently available
+- **Asset rights:** PENDING — request commercial-use permission from Take-Two/Rockstar for any reuse of game IP.
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified official product reference
+[Rockstar Games — Grand Theft Auto: Vice City](https://www.rockstargames.com/games/vicecity)
 
-## Source register
-**Verified starting source:** [Rockstar Games — Grand Theft Auto: Vice City](https://www.rockstargames.com/games/vicecity)
+Rockstar's product page identifies Rockstar North as developer, the 2002 release, and platforms including PS2, PC, Mac, iOS, Android, Xbox and others. Its description establishes the 1980s Vice City setting, a large urban environment spanning beach and swamp areas, non-linear play and a character-driven narrative. The official page exposes videos and four screenshots.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Grand%20Theft%20Auto%3A%20Vice%20City%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Grand%20Theft%20Auto%3A%20Vice%20City%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls reference
+[Rockstar official PS2 manual (PDF)](https://media.rockstargames.com/rockstargames-newsite/img/manuals/en_us/GTATrilogy_GTAVC_PS2_Manual_M01.pdf)
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+The manual provides separate on-foot and in-vehicle control tables. This is a PS2 control reference only; do not reuse it as the PC, Xbox, mobile or Definitive Edition mapping.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## Editions and media
+Keep original PS2/PC/Xbox releases, later ports and The Trilogy — The Definitive Edition distinct. Rockstar describes the Definitive Edition as adding lighting/environment upgrades, high-resolution textures, increased draw distance and GTA V-style controls/targeting:
+https://www.rockstargames.com/GTATrilogy
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Rights decision
+Rockstar's published fan-content policy describes limited non-commercial fan use and explicitly says the policy does not apply to exploitation for product promotion; licensing requests are directed to copyright@take2games.com. Gamewave is a commercial product, so do not copy Rockstar screenshots, art, models, textures, music, characters, vehicles, map or UI into a redistributable repository without an appropriate licence or written permission:
+https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
-
-## Required child folders
-```
-grand-theft-auto-vice-city/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`SOURCES_FOUND` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+Use external links as research references and create original Gamewave assets unless permission is obtained.
