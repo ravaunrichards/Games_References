@@ -1,21 +1,18 @@
-# Phase and content index — Astro bot
+# Phase index — Astro Bot
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+| Phase/state | Research scope | Status |
+|---|---|---|
+| 1. Boot/title and opening tutorial | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 2. Galaxy/world selection | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 3. Planet landing and exploration | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 4. Core platforming traversal | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 5. Ability pickup and ability-specific route | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 6. Bot rescue and collectible completion | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 7. Enemy encounter and combat challenge | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 8. Boss arena and boss defeat | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 9. Level clear/results and reward | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 10. Hub/ship progression and next planet | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 11. Optional challenge/secret level | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 12. Settings/accessibility and controller feedback | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
-
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+This is an index of applicable gameplay states derived from official feature descriptions, not proof that all states have been visually captured or tested.

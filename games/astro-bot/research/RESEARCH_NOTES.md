@@ -1,28 +1,22 @@
-# Research notes — Astro bot
+# Research notes — Astro Bot
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Primary sources
+- https://www.playstation.com/en-us/games/astro-bot
+- https://sonyinteractive.com/en/press-releases/2024/embark-on-a-galactic-quest-with-astro-bot-launching-today-on-playstation-5/
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified summary
+Official PlayStation page verifies a single-player 3D action platformer, 50+ planets, 300 bots to rescue, power-ups, boss encounters and PS5 exclusivity. Sony's launch release details six galaxies, 80+ levels, over 15 abilities and DualSense haptics/adaptive triggers; dated launch claims must be kept separate from current updates.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Feature families verified
+- **Genre and camera:** 3D action platforming; single-player.
+- **World structure:** 50+ planets; six galaxies and 80+ levels stated in launch release.
+- **Collectibles:** 300 bots to rescue.
+- **Abilities:** 15+ abilities described at launch.
+- **Combat:** Enemies, power-ups and large bosses.
+- **Controller:** DualSense haptics and adaptive triggers.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Scope discipline
+Official product pages establish broad feature claims, not exhaustive content inventories. Counts, modes, platform limits and features must be dated and tied to the exact edition/build. Do not infer missing systems or claim current parity from a launch announcement.
+
+## Open questions
+Exact control layouts and remapping; complete settings and accessibility inventory; all current content/rosters/maps/quests; DLC and patch chronology; performance and platform parity; and permitted media/asset licences remain outstanding.

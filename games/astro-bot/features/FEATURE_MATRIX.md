@@ -1,22 +1,16 @@
 # Feature matrix — Astro Bot
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+| System | Verified reference | GameWave study |
+|---|---|---|
+| Genre and camera | 3D action platforming; single-player | Study responsive 3D movement and readable camera framing. |
+| World structure | 50+ planets; six galaxies and 80+ levels stated in launch release | Build themed worlds with distinct traversal challenges. |
+| Collectibles | 300 bots to rescue | Track collection state, optional rescue routes and completion. |
+| Abilities | 15+ abilities described at launch | Give each ability a clear traversal/combat purpose. |
+| Combat | Enemies, power-ups and large bosses | Telegraph attacks and support learnable boss patterns. |
+| Controller | DualSense haptics and adaptive triggers | Use optional, configurable tactile feedback. |
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Implementation guardrails
+- Build original GameWave worlds, characters, models, animation, UI, audio and code.
+- Keep mechanics data-driven and testable.
+- Distinguish confirmed reference facts from GameWave design proposals.
+- Do not use franchise names, characters, art, music or other protected identifiers without the required licence.

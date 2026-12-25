@@ -1,21 +1,19 @@
-# Phase and content index — Baldur s gate 3
+# Phase index — Baldur's Gate 3
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+| Phase/state | Research scope | Status |
+|---|---|---|
+| 1. Character creation and origin selection | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 2. Opening cinematic and prologue | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 3. Crash/landing and first exploration | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 4. Recruitment and party formation | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 5. Dialogue, checks and branching choices | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 6. Exploration, stealth and environmental interaction | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 7. Turn-based combat encounter | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 8. Loot, inventory, equipment and progression | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 9. Camp, rest and companion relationship scenes | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 10. Act/region transition and quest progression | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 11. Major boss/story decision | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 12. Endgame and branching endings | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
+| 13. Co-op session and shared decision flow | Capture UI, interactions, transitions, success/failure and accessibility state | Index only; visual capture pending |
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
-
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+This is an index of applicable gameplay states derived from official feature descriptions, not proof that all states have been visually captured or tested.

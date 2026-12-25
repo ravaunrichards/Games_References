@@ -4,24 +4,23 @@ Last updated: 2026-12-25
 
 ## Catalogue status
 - Total titles: **487**
-- `RESEARCHED_PARTIAL`: **61**
+- `RESEARCHED_PARTIAL`: **64**
 - `SOURCES_FOUND`: **6**
-- `UNRESEARCHED`: **420**
+- `UNRESEARCHED`: **417**
 - Fully verified / complete: **0**
 
-## Newly researched in batch 15
-- **2048** — creator-identified classic game page and original source repository; 4×4 numbered-tile merge loop, arrow-key and swipe input, target and continue state.
-- **7 Days to Die** — official Steam and PlayStation product pages; survival/crafting/building/progression/loot/quests/vehicles/multiplayer feature families and edition boundaries.
-- **8 Ball Pool** — official Miniclip support articles; aiming, power, spin and conditional cue-ball placement on mobile and web.
+## Newly researched in batch 16
+- Astro Bot — 3D platforming, planets/galaxies, bots, abilities, bosses and DualSense feedback.
+- Baldur's Gate 3 — choice-driven narrative, turn-based combat, party/Origin characters, character creation, multiplayer and difficulty systems.
+- Animal Crossing: New Horizons — real-time island life, collection, crafting, island editing, residents, seasonal content and multiplayer.
 
 ## Remaining work
-- 420 titles remain without title-specific research.
-- 6 titles still have source leads awaiting stronger primary verification.
-- 61 titles have partial source-backed research; none is fully verified or complete.
-- Each partial record still requires full platform/build scope, settings and accessibility, controls, complete phase/mode/item catalogues, media provenance and rights review.
-- The reference archive does not itself create playable GameWave titles or modify/deploy the GameWave application.
+- 417 titles remain without title-specific research.
+- 6 titles have source leads awaiting stronger primary verification.
+- 64 titles have partial source-backed research; none is fully verified or complete.
+- Every partial record still needs full controls/settings, edition/build coverage, complete content/phase inventory, visual capture and rights review.
 
-## Media and rights policy
-Official product/support pages are factual references, not blanket asset licences. No proprietary screenshots, maps, models, sounds, music, game packages or code were copied in this batch. Any local media requires explicit commercial-use rights, modification/redistribution permission, attribution and SHA-256 provenance. GameWave content should be original or expressly licensed.
+## Rights and scope
+No proprietary media or game binaries were copied. Official publisher pages are research references, not asset licences. GameWave remains an original TIKORA feature, not a social network; no GameWave application code or deployment was changed by this research batch.
 
-A title is complete only when its agreed edition/platform/build scope, gameplay phases, controls/settings, roster/assets, primary sources, rights, attribution, provenance and independent review are all recorded. Unknowns remain explicit.
+A title becomes complete only after its agreed scope is fully documented, evidence-linked, rights-cleared and independently validated.

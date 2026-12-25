@@ -1,22 +1,17 @@
-# Feature matrix — Baldur S Gate 3
+# Feature matrix — Baldur's Gate 3
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+| System | Verified reference | GameWave study |
+|---|---|---|
+| Narrative | Choice-driven story with reactive consequences | Track branching states and consequence visibility. |
+| Party | Origin heroes and recruitable companions | Design party roles, affinity and companion quest states. |
+| Combat | Turn-based, team initiative, advantage/disadvantage and environmental interactions | Make turn order, action economy and environment legible. |
+| Character creation | 11 races, 12 classes, 46 subclasses and many spells/actions as stated on official page | Use data-driven class/race/ability catalogues; verify current version. |
+| Co-op | Up to four online; PS5 split-screen up to two | Synchronize party state and dialogue/loot decisions. |
+| Difficulty | Three broad settings; weighted dice and Tactician described | Expose difficulty and randomization options transparently. |
+| Exploration | Verticality, stealth, shove, climb, jump, dip and interact | Support systemic traversal and multi-solution spaces. |
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Implementation guardrails
+- Build original GameWave worlds, characters, models, animation, UI, audio and code.
+- Keep mechanics data-driven and testable.
+- Distinguish confirmed reference facts from GameWave design proposals.
+- Do not use franchise names, characters, art, music or other protected identifiers without the required licence.

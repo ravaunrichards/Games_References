@@ -1,77 +1,31 @@
 # Animal Crossing: New Horizons
 
 - **Reference ID:** `animal-crossing-new-horizons`
-- **Reference categories:** nintendo
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Category:** nintendo
+- **Research status:** RESEARCHED_PARTIAL
+- **Media:** EXTERNAL_REFERENCE_ONLY — no proprietary media downloaded
+- **Asset rights:** PENDING
 
 ## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+Study this title's systems, phases, controls, settings and quality as a reference for original GameWave experiences. GameWave remains a feature within TIKORA, not a social network. Do not reuse protected game branding or assets without permission.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Verified primary sources
+- https://animalcrossing.nintendo.com/new-horizons/
+- https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Animal-Crossing-New-Horizons-1438623.html
+- https://animalcrossing.nintendo.com/new-horizons/explore/
+- https://animalcrossing.nintendo.com/new-horizons/share/
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Research summary
+Nintendo's official pages verify deserted-island setup, real-time clock and seasons, collecting bugs/fish/fossils, gardening, crafting, island decoration/terraforming, resident friendship, museum, NookPhone apps, local/online island visits and multiplayer. The official UK page describes up to eight island residents, up to four local simultaneous players and up to seven visitors in the original described play modes; Switch 2 edition additions must be treated separately.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Animal%20Crossing%3A%20New%20Horizons%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Animal%20Crossing%3A%20New%20Horizons%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
-
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
-
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
-
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
-
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
-
-## Required child folders
-```
-animal-crossing-new-horizons/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
+## Remaining completion work
+- [ ] Full current edition/build and platform matrix.
+- [ ] Exact controls, remapping and settings per platform.
+- [ ] Full menu, accessibility, audio, graphics and network settings.
+- [ ] Complete map/level/quest/character/item/ability inventory as relevant.
+- [ ] All phase and edge-state captures with source references.
+- [ ] Every media item has explicit commercial licence/permission and provenance.
+- [ ] Rights review and independent evidence validation.
 
 ## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+`RESEARCHED_PARTIAL` — official source research exists; full reference coverage is not complete.
