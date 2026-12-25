@@ -1,75 +1,53 @@
 # Grand Theft Auto V
 
 - **Reference ID:** `grand-theft-auto-v`
-- **Reference categories:** action-adventure
-- **Research status:** SOURCES_FOUND
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** action-adventure
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Grand Theft Auto V is an open-world action-adventure title built around three playable protagonists whose stories intersect. The official sources describe Los Santos and Blaine County, mission-driven heists and a broad range of side activities. GTA Online is a separate online component within the product family and the current official page describes an online universe for up to 30 players.
 
-## Source register
-**Verified starting source:** [Rockstar Games — Grand Theft Auto V](https://www.rockstargames.com/gta-v)
+## Core gameplay loop
+1. Switch between the three lead characters as the interwoven story advances.
+2. Explore the city of Los Santos and surrounding Blaine County.
+3. Accept story missions, prepare and execute heists, and pursue side activities.
+4. Use land, air and water vehicles; tune vehicle and flight controls to the input device.
+5. Complete story progression separately from GTA Online's persistent online activities.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Grand%20Theft%20Auto%20V%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Grand%20Theft%20Auto%20V%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Verified feature notes
+- Three simultaneously playable lead characters: the original launch announcement describes interwoven stories.
+- The world comprises the dense Los Santos urban area and the wider Blaine County countryside.
+- Heists are a major mission structure, with additional activities such as golf, base jumping and yoga described at launch.
+- GTA Online is documented as an evolving online universe for up to 30 players on the current product page.
+- Platform generations and PC editions have different upgrade and migration paths; the current page identifies enhanced versions for current-generation platforms and upgraded PC.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Controls and configuration
+Rockstar's PC controls article says most gameplay controls can be rebound; menu navigation is the noted exception and uses keyboard/cursor navigation. Flying controls default to the numeric keypad, with mouse or remapping alternatives. Driving/flying/submarine control behavior can be switched between Camera and Vehicle, and mouse sensitivity/auto-centre settings are available. Gamepad calibration supports many DirectInput controllers. The digital manual announcement confirms the official manual includes controls and map information. Exact full key-by-key mappings are not transcribed in this batch.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## Official primary sources
+- **Rockstar Games — Grand Theft Auto V** — https://www.rockstargames.com/gta-v
+  - Type: Official current product page
+  - Evidence: Los Santos story premise, three protagonists, current platform upgrade information and GTA Online up to 30 players.
+- **Rockstar Newswire — Grand Theft Auto V Now Available** — https://www.rockstargames.com/newswire/article/o349k552518949/grand-theft-auto-v-now-available.html
+  - Type: Official launch announcement
+  - Evidence: Three simultaneously playable lead characters, Los Santos/Blaine County, heists and activities.
+- **Rockstar Newswire — Tailoring Your Settings and Controls in GTAV PC** — https://www.rockstargames.com/newswire/article/51974aa3a724o2/rockstar-game-tips-tailoring-your-settings-and-controls-in
+  - Type: Official controls/settings article
+  - Evidence: PC remapping, keyboard navigation, gamepad calibration, vehicle/flying control configuration.
+- **Rockstar Newswire — GTAV iFruit and Game Manual Companion Apps** — https://www.rockstargames.com/newswire/article/75o941131k8o95/the-free-gtav-ifruit-and-game-manual-companion-apps.html
+  - Type: Official manual announcement
+  - Evidence: Official digital manual includes game controls, features, activities and world map.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## GameWave implementation direction
+Study genre-level systems, usability, pacing and quality expectations. Create original GameWave stories, maps, characters, vehicles, equipment, UI, models, textures, audio, animation and code. Do not reproduce distinctive protected content or use publisher-owned assets without a commercial licence or written permission covering the intended use and distribution.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Media and rights
+The image manifest contains links to official pages only. No copyrighted images, footage, logos, game packages, models, audio or source code were downloaded in this batch.
 
-## Required child folders
-```
-grand-theft-auto-v/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
+## Remaining work
+Official protagonist, world, heist, side-activity, GTA Online capacity and PC control-setting sources verified. Full mission-by-mission index, character/vehicle lists, exact current mappings for all platforms, economy, online systems, DLC/update details, media permissions and full phase capture remain incomplete.
 
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`SOURCES_FOUND` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial research, not a complete inspection or a finished GameWave implementation.

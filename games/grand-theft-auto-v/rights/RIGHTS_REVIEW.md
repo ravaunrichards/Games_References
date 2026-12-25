@@ -1,27 +1,26 @@
 # Rights review — Grand Theft Auto V
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+**Decision:** EXTERNAL_REFERENCE_ONLY  
+**Review date:** 2026-12-25  
+**Asset reuse:** NOT APPROVED — no commercial reuse permission verified.
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Sources reviewed
+- Rockstar Games — Grand Theft Auto V: https://www.rockstargames.com/gta-v
+- Rockstar Newswire — Grand Theft Auto V Now Available: https://www.rockstargames.com/newswire/article/o349k552518949/grand-theft-auto-v-now-available.html
+- Rockstar Newswire — Tailoring Your Settings and Controls in GTAV PC: https://www.rockstargames.com/newswire/article/51974aa3a724o2/rockstar-game-tips-tailoring-your-settings-and-controls-in
+- Rockstar Newswire — GTAV iFruit and Game Manual Companion Apps: https://www.rockstargames.com/newswire/article/75o941131k8o95/the-free-gtav-ifruit-and-game-manual-companion-apps.html
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Rights assessment
+Rockstar Games/Take-Two control GTA V's protected identity, characters, locations, missions, logos, UI, vehicles as depicted, models, textures, animations, sound, music, dialogue and code. Public product pages and the digital manual announcement are references, not asset licences. No GTA V game files or publisher media were acquired. Gamewave should create distinct original characters, maps, mission structures, art and vehicles unless explicit commercial licences permit the exact intended use.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Asset clearance checklist
+- [ ] Exact rights holder and creator identified for each proposed file.
+- [ ] Exact asset page and full licence/permission terms saved.
+- [ ] Commercial use, modification, public display, distribution and sublicensing verified.
+- [ ] Trademarks, third-party likenesses, music, recordings and embedded third-party media separately cleared.
+- [ ] Attribution/notice requirements recorded.
+- [ ] Written permission attached if a licence is not explicit.
+- [ ] SHA-256, original filename, acquisition date and storage path recorded for each approved local file.
+- [ ] Rights review approved before GameWave integration or public redistribution.
+
+No publisher-owned game asset or media file was locally acquired in this batch.

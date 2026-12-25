@@ -1,22 +1,16 @@
-# Feature matrix — Valorant
+# Feature matrix — VALORANT
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+**Status:** PARTIAL. Verified means a listed primary source supports the statement. Not yet researched does not mean absent.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature area | Status | Verified description | Source | GameWave research implication |
+| --- | --- | --- | --- | --- |
+| Team format | Verified | Official product page describes a 5v5 tactical shooter. | Riot product page | Build stable team assignment and fair matchmaking. |
+| Round structure | Verified | Attack/defend, one life per round and round-based objectives. | Riot product page | Server-authoritative rounds, spawn/economy and objective state. |
+| Agents and abilities | Verified | Distinct agents carry abilities that create tactical opportunities. | Riot product page / Beginner's Guide | Design clear roles with counterplay; use original characters and abilities. |
+| Maps | Verified | Maps are designed around team strategies and coordinated plays. | Riot product page | Design original sightlines, lanes, sites and tactical rotations. |
+| Modes | Verified | Competitive, Unranked, Deathmatch and Spike Rush are named on the official site. | Riot product page | Separate competitive rules from warm-up/alternative playlists. |
+| Competitive progression | Partial | Competitive mode is confirmed; current rank/rating algorithm and seasonal rules are not captured. | Pending Riot support/dev sources | No fake ranks or simulated competitive users. |
+| Controls / platform settings | Not yet researched | Current mappings not transcribed from official documentation. | Pending | Capture current build for every input device. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Guardrails
+Separate verified facts from assumptions. Create original GameWave content. Do not claim parity with a protected title from a handful of reference pages. Validate gameplay, accessibility, security, persistence, performance and online fairness in the actual GameWave implementation.

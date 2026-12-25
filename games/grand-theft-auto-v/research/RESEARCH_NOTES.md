@@ -1,28 +1,33 @@
-# Research notes — Grand theft auto v
+# Research notes — Grand Theft Auto V
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+**Status:** RESEARCHED_PARTIAL  
+**Checked:** 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official sources
+| Source | URL | Type | Evidence |
+| --- | --- | --- | --- |
+| Rockstar Games — Grand Theft Auto V | [official page](https://www.rockstargames.com/gta-v) | Official current product page | Los Santos story premise, three protagonists, current platform upgrade information and GTA Online up to 30 players. |
+| Rockstar Newswire — Grand Theft Auto V Now Available | [official page](https://www.rockstargames.com/newswire/article/o349k552518949/grand-theft-auto-v-now-available.html) | Official launch announcement | Three simultaneously playable lead characters, Los Santos/Blaine County, heists and activities. |
+| Rockstar Newswire — Tailoring Your Settings and Controls in GTAV PC | [official page](https://www.rockstargames.com/newswire/article/51974aa3a724o2/rockstar-game-tips-tailoring-your-settings-and-controls-in) | Official controls/settings article | PC remapping, keyboard navigation, gamepad calibration, vehicle/flying control configuration. |
+| Rockstar Newswire — GTAV iFruit and Game Manual Companion Apps | [official page](https://www.rockstargames.com/newswire/article/75o941131k8o95/the-free-gtav-ifruit-and-game-manual-companion-apps.html) | Official manual announcement | Official digital manual includes game controls, features, activities and world map. |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified gameplay / feature findings
+- Three simultaneously playable lead characters: the original launch announcement describes interwoven stories.
+- The world comprises the dense Los Santos urban area and the wider Blaine County countryside.
+- Heists are a major mission structure, with additional activities such as golf, base jumping and yoga described at launch.
+- GTA Online is documented as an evolving online universe for up to 30 players on the current product page.
+- Platform generations and PC editions have different upgrade and migration paths; the current page identifies enhanced versions for current-generation platforms and upgraded PC.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Research limitations
+Official protagonist, world, heist, side-activity, GTA Online capacity and PC control-setting sources verified. Full mission-by-mission index, character/vehicle lists, exact current mappings for all platforms, economy, online systems, DLC/update details, media permissions and full phase capture remain incomplete.
+
+## Still required
+- Confirm current supported platforms, editions, regions, versions and patch lineages.
+- Capture exact menus, onboarding, modes, settings and accessibility options.
+- Index every mission, map, level, stage, playlist, mission branch, competitive phase and ending applicable to the title.
+- Complete the entity inventory: characters, vehicles, weapons, equipment, animals, abilities, maps and interactive objects.
+- Capture complete default controls and remapping per platform/input device.
+- Verify technical details only from trustworthy public documentation; do not infer private server or anti-cheat internals.
+- Record media metadata and rights restrictions; no local copyrighted media should be added without permission.
+
+Primary-source material supports the facts listed above. Unknown details remain unknown.

@@ -1,27 +1,26 @@
 # Rights review — Red Dead Redemption 2
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+**Decision:** EXTERNAL_REFERENCE_ONLY  
+**Review date:** 2026-12-25  
+**Asset reuse:** NOT APPROVED — no commercial reuse permission verified.
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Sources reviewed
+- Rockstar Store — Red Dead Redemption 2: https://store.rockstargames.com/game/buy-red-dead-redemption-2?drm=PlayStation
+- Rockstar Games — Red Dead Redemption 2 Quick Tips: https://www.rockstargames.com/newswire/article/25o2411817k8k7/Red-Dead-Redemption-2-Quick-Tips
+- Rockstar Support — Third-person camera perspective: https://support.rockstargames.com/articles/Gz8C860wUX2b8Hin1fxf1/changing-the-perspective-of-the-third-person-camera-in-red-dead-redemption-2
+- Rockstar Support — Tap Assist accessibility: https://support.rockstargames.com/articles/iHuafuI6D4LVge59s82oh/enabling-the-tap-assist-accessibility-settings-in-red-dead-redemption-2
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Rights assessment
+Rockstar Games/Take-Two and relevant third parties control protected RDR2 characters, story, gang identities, map, town designs, UI, models, wildlife depictions, weapons, horses, animation, music, dialogue and other content. Official pages are factual research references only. No RDR2 files or screenshots have been downloaded. Gamewave should create original western/frontier assets and narrative unless the relevant commercial rights are explicitly licensed.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Asset clearance checklist
+- [ ] Exact rights holder and creator identified for each proposed file.
+- [ ] Exact asset page and full licence/permission terms saved.
+- [ ] Commercial use, modification, public display, distribution and sublicensing verified.
+- [ ] Trademarks, third-party likenesses, music, recordings and embedded third-party media separately cleared.
+- [ ] Attribution/notice requirements recorded.
+- [ ] Written permission attached if a licence is not explicit.
+- [ ] SHA-256, original filename, acquisition date and storage path recorded for each approved local file.
+- [ ] Rights review approved before GameWave integration or public redistribution.
+
+No publisher-owned game asset or media file was locally acquired in this batch.

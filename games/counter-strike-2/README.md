@@ -1,77 +1,45 @@
 # Counter-Strike 2
 
 - **Reference ID:** `counter-strike-2`
-- **Reference categories:** first-person-shooter
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** first-person-shooter
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Counter-Strike 2 is Valve's current Counter-Strike competitive shooter and a free upgrade to CS:GO. Valve's official feature page describes Premier mode with Active Duty Pick-Ban, visible CS Rating and global/regional leaderboards. It also documents dynamic volumetric smoke that reacts to the environment and sub-tick updates for movement, shooting and grenade throws.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core gameplay loop
+1. Build a loadout and enter a chosen competitive or other available playlist.
+2. Coordinate with teammates around map objectives and economy/loadout decisions.
+3. Use movement, aim and utility to contest space and complete team objectives.
+4. Use smoke and other utility to block, reveal or alter lines of sight.
+5. In Premier, participate in Active Duty map pick/ban and track CS Rating.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified feature notes
+- Counter-Strike 2 is described by Valve as a free upgrade to CS:GO.
+- Premier mode uses an Active Duty Pick-Ban map selection process.
+- CS Rating is a visible measurement used for global and regional leaderboard placement.
+- Smoke grenades are dynamic volumetric objects that interact with lighting, gunfire and explosions.
+- Bullets and HE grenades can temporarily push smoke to alter visibility.
+- Sub-tick updates record the exact moment movement starts, a shot is fired or a grenade is thrown, according to Valve's feature explanation.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Counter-Strike%202%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Counter-Strike%202%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls and configuration
+The official Counter-Strike 2 feature page reviewed in this batch does not provide a full control table. Record keyboard/mouse and controller defaults only from current in-game settings or Valve-authored control documentation. Do not infer the exact current binding for movement, weapon switching, buy menu, communication, utility, scoreboard or console settings.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official primary sources
+- **Valve — Counter-Strike 2** — https://www.counter-strike.net/cs2
+  - Type: Official product / feature page
+  - Evidence: Free upgrade from CS:GO, Premier mode, CS Rating, Active Duty Pick-Ban, dynamic volumetric smoke and sub-tick updates.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation direction
+Study genre-level systems, usability, pacing and quality expectations. Create original GameWave stories, maps, characters, vehicles, equipment, UI, models, textures, audio, animation and code. Do not reproduce distinctive protected content or use publisher-owned assets without a commercial licence or written permission covering the intended use and distribution.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media and rights
+The image manifest contains links to official pages only. No copyrighted images, footage, logos, game packages, models, audio or source code were downloaded in this batch.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Remaining work
+Official CS2/CS:GO upgrade relationship, Premier pick-ban and rating description, dynamic smoke behavior and sub-tick feature description verified. Complete current mode rules, map/weapon/economy catalogue, controls, competitive rating computation, anti-cheat, server architecture, accessibility and media/asset rights remain incomplete.
 
-## Required child folders
-```
-counter-strike-2/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial research, not a complete inspection or a finished GameWave implementation.

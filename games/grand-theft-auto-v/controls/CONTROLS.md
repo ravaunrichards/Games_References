@@ -1,24 +1,14 @@
-# Controls and configurations — Grand Theft Auto V
+# Controls and settings — Grand Theft Auto V
 
-**Research status:** Official product source located; control documentation still requires title/platform verification.
+**Status:** PARTIAL. Only the following source-confirmed controls/settings are asserted.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / area | Verified information | Source / limitation |
+| --- | --- | --- |
+| PC keyboard/mouse | Most gameplay bindings are rebindable; menu navigation uses cursor keys/WASD, Mouse 1/Enter to select, Mouse 2/Backspace/Esc to back out; flying defaults to numpad. | Official Rockstar PC settings article; exact mapping capture incomplete. |
+| PC vehicle / flight settings | Mouse override and Camera/Vehicle control mode; mouse sensitivity and first-person vehicle auto-centre options. | Official Rockstar PC settings article. |
+| PC gamepad | Gamepad Calibration supports many DirectInput gamepads. | Official Rockstar PC settings article. |
+| PlayStation / Xbox | Full console control diagrams not captured in this batch. | Use official manual/current game control menu; don't infer from PC. |
+| Accessibility / graphics | PC article references extensive configurable graphics/display options; full modern settings audit pending. | Exact PC edition/build required. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Completion capture checklist
+Record movement, camera, primary/secondary actions, combat and ability actions, vehicles/traversal, inventory, menus, map, objectives, communication, accessibility, sensitivity, remapping, hold/toggle behavior and reset-to-default. Record the exact platform, input device, game edition and patch. Do not import defaults from another game or edition.

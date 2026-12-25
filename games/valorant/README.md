@@ -1,77 +1,48 @@
-# Valorant
+# VALORANT
 
 - **Reference ID:** `valorant`
-- **Reference categories:** first-person-shooter
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** first-person-shooter
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+VALORANT is a 5v5 tactical first-person shooter built around coordinated attacking and defending, precision gunplay and agent-specific abilities. Riot's official site describes one life per round and modes including Competitive, Unranked, Deathmatch and Spike Rush. Maps are purpose-built for team strategies.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core gameplay loop
+1. Select a supported mode and queue into a match.
+2. Choose an Agent during Agent Select and coordinate the team's capabilities.
+3. Attack or defend the objective while managing a one-life-per-round rule in the primary tactical mode.
+4. Use gunplay, positioning, utility and agent abilities to create tactical advantages.
+5. Play rounds toward the match objective, or choose alternative modes such as Deathmatch or Spike Rush.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified feature notes
+- Official product page labels the experience a 5v5 tactical shooter.
+- Core competitive mode alternates attack and defence around round-based objectives.
+- One life per round is highlighted as a central tension.
+- Agents possess distinct abilities that create tactical opportunities.
+- Officially listed modes include Competitive, Unranked, Deathmatch and Spike Rush.
+- Official site describes maps as designed for team strategies and coordinated plays.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Valorant%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Valorant%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls and configuration
+The official sources reviewed describe gameplay and Agent Select but do not publish a canonical current keybind table in the material captured here. Do not invent WASD, weapon, ability or console mappings. Capture the live Settings → Controls screen for current PC and console builds, including movement, weapon slots, ability slots, communication, map, interaction, sensitivity, remapping and platform-specific behavior.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official primary sources
+- **Riot Games — VALORANT** — https://playvalorant.com/en-us/
+  - Type: Official product page
+  - Evidence: 5v5 tactical shooter, agent abilities, attack/defend rounds, one life per round, game modes and tactical maps.
+- **Riot Games — Beginner's Guide** — https://playvalorant.com/en-us/news/announcements/beginners-guide/
+  - Type: Official learning guide
+  - Evidence: Agent Select, agent roles and team-oriented agent skill combinations.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation direction
+Study genre-level systems, usability, pacing and quality expectations. Create original GameWave stories, maps, characters, vehicles, equipment, UI, models, textures, audio, animation and code. Do not reproduce distinctive protected content or use publisher-owned assets without a commercial licence or written permission covering the intended use and distribution.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media and rights
+The image manifest contains links to official pages only. No copyrighted images, footage, logos, game packages, models, audio or source code were downloaded in this batch.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Remaining work
+Official 5v5 tactical structure, round life rule, attack/defend design, agents/abilities, map strategy and named playlists verified. Complete agent/ability roster, current map rotation, competitive rating mechanics, economy, full controls, platform input, accessibility and media rights remain incomplete.
 
-## Required child folders
-```
-valorant/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial research, not a complete inspection or a finished GameWave implementation.

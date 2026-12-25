@@ -1,28 +1,32 @@
-# Research notes — Valorant
+# Research notes — VALORANT
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+**Status:** RESEARCHED_PARTIAL  
+**Checked:** 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official sources
+| Source | URL | Type | Evidence |
+| --- | --- | --- | --- |
+| Riot Games — VALORANT | [official page](https://playvalorant.com/en-us/) | Official product page | 5v5 tactical shooter, agent abilities, attack/defend rounds, one life per round, game modes and tactical maps. |
+| Riot Games — Beginner's Guide | [official page](https://playvalorant.com/en-us/news/announcements/beginners-guide/) | Official learning guide | Agent Select, agent roles and team-oriented agent skill combinations. |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified gameplay / feature findings
+- Official product page labels the experience a 5v5 tactical shooter.
+- Core competitive mode alternates attack and defence around round-based objectives.
+- One life per round is highlighted as a central tension.
+- Agents possess distinct abilities that create tactical opportunities.
+- Officially listed modes include Competitive, Unranked, Deathmatch and Spike Rush.
+- Official site describes maps as designed for team strategies and coordinated plays.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Research limitations
+Official 5v5 tactical structure, round life rule, attack/defend design, agents/abilities, map strategy and named playlists verified. Complete agent/ability roster, current map rotation, competitive rating mechanics, economy, full controls, platform input, accessibility and media rights remain incomplete.
+
+## Still required
+- Confirm current supported platforms, editions, regions, versions and patch lineages.
+- Capture exact menus, onboarding, modes, settings and accessibility options.
+- Index every mission, map, level, stage, playlist, mission branch, competitive phase and ending applicable to the title.
+- Complete the entity inventory: characters, vehicles, weapons, equipment, animals, abilities, maps and interactive objects.
+- Capture complete default controls and remapping per platform/input device.
+- Verify technical details only from trustworthy public documentation; do not infer private server or anti-cheat internals.
+- Record media metadata and rights restrictions; no local copyrighted media should be added without permission.
+
+Primary-source material supports the facts listed above. Unknown details remain unknown.

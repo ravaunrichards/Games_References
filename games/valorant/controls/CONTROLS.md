@@ -1,24 +1,13 @@
-# Controls and configurations — Valorant
+# Controls and settings — VALORANT
 
-**Research status:** UNRESEARCHED
+**Status:** PARTIAL. Only the following source-confirmed controls/settings are asserted.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / area | Verified information | Source / limitation |
+| --- | --- | --- |
+| PC keyboard/mouse | Not transcribed from an official keybind page in this batch. | Capture current in-game Controls menu; don't rely on third-party defaults. |
+| Console controller | Full platform-specific mapping not captured in official material reviewed here. | Capture each supported console build separately. |
+| Agent abilities | Ability-specific actions vary by selected Agent. | Document each Agent/ability in separate role-verified records. |
+| Communication / accessibility | Not yet fully researched. | Capture ping, voice/text, accessibility and remapping options. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Completion capture checklist
+Record movement, camera, primary/secondary actions, combat and ability actions, vehicles/traversal, inventory, menus, map, objectives, communication, accessibility, sensitivity, remapping, hold/toggle behavior and reset-to-default. Record the exact platform, input device, game edition and patch. Do not import defaults from another game or edition.

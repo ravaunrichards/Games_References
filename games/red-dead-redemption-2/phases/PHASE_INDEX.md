@@ -1,21 +1,15 @@
-# Phase and content index — Red dead redemption 2
+# Phase and gameplay index — Red Dead Redemption 2
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** PARTIAL. These rows are broad systems and phases, not a full mission/level list.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase / feature | Scope | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Gang / story setup | Arthur Morgan and Van der Linde gang story | Rockstar Store product page | Verified synopsis; chapter list not indexed |
+| 02 | Frontier exploration | Travel through western wilderness, towns, farms, mountains and swamps | Rockstar Store product page | Verified setting breadth |
+| 03 | Gang life / activities | Hunt, socialize, steal, fight and complete activities | Rockstar Store product page | Verified broad loop |
+| 04 | Horse / travel systems | Horse inventory, horse wheel and cinematic travel | Rockstar Quick Tips | Specific system interactions verified |
+| 05 | Accessibility / control customization | Alternate schemes, sprint options and Tap Assist | Rockstar Quick Tips / Support | Verified |
+| 06 | Red Dead Online | Camp, posse and role-oriented frontier progression | Rockstar Store product page | Verified broad mode scope |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirements
+Enumerate all applicable story missions, chapters, quest branches, maps, regions, side activities, competitive playlists, rounds, ranks, expansions, endings and special events. Each entry needs a source, edition/platform/build and review note. Do not mark coverage complete based on this summary.

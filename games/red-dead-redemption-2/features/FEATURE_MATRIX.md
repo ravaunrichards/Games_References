@@ -1,22 +1,16 @@
 # Feature matrix — Red Dead Redemption 2
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+**Status:** PARTIAL. Verified means a listed primary source supports the statement. Not yet researched does not mean absent.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature area | Status | Verified description | Source | GameWave research implication |
+| --- | --- | --- | --- | --- |
+| Story / characters | Verified | Arthur Morgan and an ensemble Van der Linde gang narrative. | Rockstar Store product page | Use original protagonist and ensemble with evolving relationships. |
+| Frontier world | Verified | Western world with mountains, swamps, remote outposts, farms and towns. | Rockstar Store product page | Build varied biomes, ecosystems, settlements and traversal. |
+| Activities | Verified | Hunting, fishing, trading, bounty hunting, collecting and other frontier activities. | Rockstar Store product page | Use systemic activities linked to economy, equipment and world state. |
+| Horse interaction | Partial | Official tips document horse wheel, mounted melee and travel behaviors. | Rockstar Quick Tips | Design horse state, inventory and mounted interaction carefully. |
+| Online mode | Verified | Red Dead Online includes camp, posse play and role-based paths. | Rockstar Store product page | Keep multiplayer authoritative and separate from story saves. |
+| Controls / accessibility | Verified | Alternate controller schemes and Tap Assist options are documented. | Rockstar Quick Tips / Support | Make repeated-action settings accessible and user-controlled. |
+| Complete chapters / mission / animal index | Not yet researched | Full mission order, fauna, equipment, weapons and regional catalogue not captured. | Pending | Do not call the phase index complete. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Guardrails
+Separate verified facts from assumptions. Create original GameWave content. Do not claim parity with a protected title from a handful of reference pages. Validate gameplay, accessibility, security, persistence, performance and online fairness in the actual GameWave implementation.

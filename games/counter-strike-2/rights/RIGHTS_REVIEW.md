@@ -1,27 +1,23 @@
-# Rights review — Counter Strike 2
+# Rights review — Counter-Strike 2
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+**Decision:** EXTERNAL_REFERENCE_ONLY  
+**Review date:** 2026-12-25  
+**Asset reuse:** NOT APPROVED — no commercial reuse permission verified.
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Sources reviewed
+- Valve — Counter-Strike 2: https://www.counter-strike.net/cs2
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Rights assessment
+Valve and other rights holders control Counter-Strike's protected identity, maps, weapons, models, characters, skins, UI, logos, animations, effects, sound, music and code. The official feature page is a factual reference, not a reproduction licence. No proprietary game assets were copied or downloaded. Gamewave must produce original maps, weapons, skins, sounds, UI and code unless separately licensed.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Asset clearance checklist
+- [ ] Exact rights holder and creator identified for each proposed file.
+- [ ] Exact asset page and full licence/permission terms saved.
+- [ ] Commercial use, modification, public display, distribution and sublicensing verified.
+- [ ] Trademarks, third-party likenesses, music, recordings and embedded third-party media separately cleared.
+- [ ] Attribution/notice requirements recorded.
+- [ ] Written permission attached if a licence is not explicit.
+- [ ] SHA-256, original filename, acquisition date and storage path recorded for each approved local file.
+- [ ] Rights review approved before GameWave integration or public redistribution.
+
+No publisher-owned game asset or media file was locally acquired in this batch.

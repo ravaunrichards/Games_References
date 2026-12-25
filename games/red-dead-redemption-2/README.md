@@ -1,77 +1,54 @@
 # Red Dead Redemption 2
 
 - **Reference ID:** `red-dead-redemption-2`
-- **Reference categories:** action-adventure
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** action-adventure
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Red Dead Redemption 2 is an open-world western action-adventure centered on Arthur Morgan and the Van der Linde gang. Rockstar's product material describes a living frontier with hunting, travel, social activities, crime and combat. Red Dead Online adds a separate persistent multiplayer frontier with posse play and role-oriented activities.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core gameplay loop
+1. Play through Arthur Morgan's story and the gang's changing circumstances.
+2. Travel through frontier settlements, wilderness and varied regional environments.
+3. Ride, hunt, fish, gather, interact with residents and complete story or optional activities.
+4. Use alternate control schemes and accessibility options to tailor repeated actions.
+5. Explore Red Dead Online separately, including camp, posse and role-based activities.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified feature notes
+- Story centers on Arthur Morgan and the Van der Linde gang.
+- Gang members are presented as a developed ensemble of characters.
+- Frontier activities include living, hunting, partying, stealing and fighting.
+- Red Dead Online features posse play, camp building, exploration and roles such as Bounty Hunter, Trader, Collector, Moonshiner and Naturalist.
+- Quick Tips documents alternate controller schemes, sprint-control options, cinematic travel and horse-wheel behavior.
+- Tap Assist accessibility can reduce repeated tapping or turn it into a hold action.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Red%20Dead%20Redemption%202%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Red%20Dead%20Redemption%202%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls and configuration
+Rockstar's official quick tips give examples for PlayStation/Xbox: hold L1/LB and tap R1/RB to open the horse wheel; hold Square/X for continuous looting; hold Options/Menu for the map; Circle/B for horseback melee; hold L2/LT and tap D-pad Up for a warning shot; and D-pad Down while aiming in first person to look down sights. Alternate control schemes and sprint options exist. The official camera support article says hold L2/LT and press D-pad Left to switch shoulder while aiming. Tap Assist is in Pause Menu → Settings → Controls → Accessibility, with Off/2x/3x/4x/Hold choices.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official primary sources
+- **Rockstar Store — Red Dead Redemption 2** — https://store.rockstargames.com/game/buy-red-dead-redemption-2?drm=PlayStation
+  - Type: Official store/product page
+  - Evidence: Arthur Morgan, Van der Linde gang, frontier world and Red Dead Online roles/activities.
+- **Rockstar Games — Red Dead Redemption 2 Quick Tips** — https://www.rockstargames.com/newswire/article/25o2411817k8k7/Red-Dead-Redemption-2-Quick-Tips
+  - Type: Official gameplay tips
+  - Evidence: Horse wheel, looting, quick map, alternate controller schemes, horseback melee, aiming and cinematic travel.
+- **Rockstar Support — Third-person camera perspective** — https://support.rockstargames.com/articles/Gz8C860wUX2b8Hin1fxf1/changing-the-perspective-of-the-third-person-camera-in-red-dead-redemption-2
+  - Type: Official support
+  - Evidence: Shoulder-side camera toggle while aiming.
+- **Rockstar Support — Tap Assist accessibility** — https://support.rockstargames.com/articles/iHuafuI6D4LVge59s82oh/enabling-the-tap-assist-accessibility-settings-in-red-dead-redemption-2
+  - Type: Official support
+  - Evidence: Tap Assist options Off, 2x, 3x, 4x or Hold.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation direction
+Study genre-level systems, usability, pacing and quality expectations. Create original GameWave stories, maps, characters, vehicles, equipment, UI, models, textures, audio, animation and code. Do not reproduce distinctive protected content or use publisher-owned assets without a commercial licence or written permission covering the intended use and distribution.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media and rights
+The image manifest contains links to official pages only. No copyrighted images, footage, logos, game packages, models, audio or source code were downloaded in this batch.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Remaining work
+Official story premise, frontier world, Online roles, selected controller interactions, camera shoulder swap and Tap Assist accessibility verified. Full chapter/mission/ending index, map/animal/weapon/item catalogues, PC mappings, graphics/audio settings, current patch differences, performance and asset permissions remain incomplete.
 
-## Required child folders
-```
-red-dead-redemption-2/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial research, not a complete inspection or a finished GameWave implementation.
