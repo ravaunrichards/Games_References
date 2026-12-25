@@ -36,7 +36,7 @@ A link to an official gallery is not permission to copy its images. Preserve ori
 A created folder is not evidence that research or asset acquisition is complete. Do not mark a title complete without source and rights evidence.
 
 ## First verified source examples
-- Need for Speed: Most Wanted (EA): https://www.ea.com/games/need-for-speed/need-for-speed-most-wanted
+- Need for Speed: Most Wanted (2012 edition; EA page): https://www.ea.com/games/need-for-speed/need-for-speed-most-wanted
 - Need for Speed: Heat (EA): https://www.ea.com/games/need-for-speed/need-for-speed-heat
 - Need for Speed: Unbound (EA): https://www.ea.com/games/need-for-speed/need-for-speed-unbound
 - Grand Theft Auto III (Rockstar): https://www.rockstargames.com/games/grandtheftauto3

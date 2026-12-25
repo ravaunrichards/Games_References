@@ -575,8 +575,3 @@
 - FIFA 22
 - FIFA 23
 
-
-## Explicit edition-specific additions
-
-- Need for Speed: Most Wanted (2005)
-- Need for Speed: Most Wanted (2012)
