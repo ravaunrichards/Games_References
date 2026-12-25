@@ -3,17 +3,17 @@
 Last updated: 2026-12-25
 
 - Total catalogue: **487**
-- RESEARCHED_PARTIAL: **97**
+- RESEARCHED_PARTIAL: **102**
 - SOURCES_FOUND: **6**
-- UNRESEARCHED: **384**
+- UNRESEARCHED: **379**
 - Fully verified/complete: **0**
 
-## Batch 22
-- **Brain Test** — official source-backed identity, edition scope and core gameplay research recorded; controls/settings, exhaustive content, media rights and platform/version verification remain open.
-- **Brawlhalla** — official source-backed identity, edition scope and core gameplay research recorded; controls/settings, exhaustive content, media rights and platform/version verification remain open.
-- **Burnout Paradise** — official source-backed identity, edition scope and core gameplay research recorded; controls/settings, exhaustive content, media rights and platform/version verification remain open.
-- **Call of Duty** — official source-backed identity, edition scope and core gameplay research recorded; controls/settings, exhaustive content, media rights and platform/version verification remain open.
-- **Call of Duty: Modern Warfare** — official source-backed identity, edition scope and core gameplay research recorded; controls/settings, exhaustive content, media rights and platform/version verification remain open.
+## Batch 23
+- **Candy Crush Saga** — official source-backed identity, edition scope and documented gameplay/mode research recorded; controls/settings, exhaustive content, media rights and platform/build verification remain open.
+- **Car Mechanic Simulator** — official source-backed identity, edition scope and documented gameplay/mode research recorded; controls/settings, exhaustive content, media rights and platform/build verification remain open.
+- **Carrom Pool** — official source-backed identity, edition scope and documented gameplay/mode research recorded; controls/settings, exhaustive content, media rights and platform/build verification remain open.
+- **CarX Drift Racing 2** — official source-backed identity, edition scope and documented gameplay/mode research recorded; controls/settings, exhaustive content, media rights and platform/build verification remain open.
+- **CarX Street** — official source-backed identity, edition scope and documented gameplay/mode research recorded; controls/settings, exhaustive content, media rights and platform/build verification remain open.
 
 No proprietary media or game binaries were copied. External links are research references only. GameWave remains a feature inside TIKORA; this batch does not modify or deploy the app. Partial entries are not complete.
 

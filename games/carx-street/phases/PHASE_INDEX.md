@@ -1,21 +1,21 @@
-# Phase and content index — Carx street
+# Phase index — CarX Street
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: partial; sequence is a research framework, not a claim that every phase is confirmed in every edition.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Sequence | Phase | Research focus | Evidence | Status |
+|---|---|---|---|---|
+| 01 | First launch, account and tutorial | CarX's official site describes CarX Street as a racing game on mobile, PC and console, featuring mountain slopes, highways, city streets and detailed tuning. The Steam listing describes Sunset City exploration, club races and boss | https://carx-online.com/en | Partial |
+| 02 | Sunset City open-world navigation | CarX's official site describes CarX Street as a racing game on mobile, PC and console, featuring mountain slopes, highways, city streets and detailed tuning. The Steam listing describes Sunset City exploration, club races and boss | https://carx-online.com/en | Partial |
+| 03 | Garage, vehicle acquisition and collection | CarX's official site describes CarX Street as a racing game on mobile, PC and console, featuring mountain slopes, highways, city streets and detailed tuning. The Steam listing describes Sunset City exploration, club races and boss | https://carx-online.com/en | Partial |
+| 04 | Career and club progression | CarX's official site describes CarX Street as a racing game on mobile, PC and console, featuring mountain slopes, highways, city streets and detailed tuning. The Steam listing describes Sunset City exploration, club races and boss | https://carx-online.com/en | Partial |
+| 05 | Club races, bosses and district challenges | CarX's official site describes CarX Street as a racing game on mobile, PC and console, featuring mountain slopes, highways, city streets and detailed tuning. The Steam listing describes Sunset City exploration, club races and boss | https://carx-online.com/en | Partial |
+| 06 | Sprint and high-speed street events | CarX's official site describes CarX Street as a racing game on mobile, PC and console, featuring mountain slopes, highways, city streets and detailed tuning. The Steam listing describes Sunset City exploration, club races and boss | https://carx-online.com/en | Partial |
+| 07 | Drift and freedrift challenges | CarX's official site describes CarX Street as a racing game on mobile, PC and console, featuring mountain slopes, highways, city streets and detailed tuning. The Steam listing describes Sunset City exploration, club races and boss | https://carx-online.com/en | Partial |
+| 08 | Traffic, exploration and delivery quests | CarX's official site describes CarX Street as a racing game on mobile, PC and console, featuring mountain slopes, highways, city streets and detailed tuning. The Steam listing describes Sunset City exploration, club races and boss | https://carx-online.com/en | Partial |
+| 09 | Online multiplayer: platform-specific modes | CarX's official site describes CarX Street as a racing game on mobile, PC and console, featuring mountain slopes, highways, city streets and detailed tuning. The Steam listing describes Sunset City exploration, club races and boss | https://carx-online.com/en | Partial |
+| 10 | Engine, transmission, suspension and tire tuning | CarX's official site describes CarX Street as a racing game on mobile, PC and console, featuring mountain slopes, highways, city streets and detailed tuning. The Steam listing describes Sunset City exploration, club races and boss | https://carx-online.com/en | Partial |
+| 11 | Body kits, paint, rims, lights and interior customization | CarX's official site describes CarX Street as a racing game on mobile, PC and console, featuring mountain slopes, highways, city streets and detailed tuning. The Steam listing describes Sunset City exploration, club races and boss | https://carx-online.com/en | Partial |
+| 12 | Houses/garages, economy and vehicle storage | CarX's official site describes CarX Street as a racing game on mobile, PC and console, featuring mountain slopes, highways, city streets and detailed tuning. The Steam listing describes Sunset City exploration, club races and boss | https://carx-online.com/en | Partial |
+| 13 | Dynamic day/night, updates and platform parity | CarX's official site describes CarX Street as a racing game on mobile, PC and console, featuring mountain slopes, highways, city streets and detailed tuning. The Steam listing describes Sunset City exploration, club races and boss | https://carx-online.com/en | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+Full inventory of all applicable levels, missions, maps, challenges, vehicles, items, characters, modes, expansions, events and endings remains required. Add primary-source evidence and permitted media references for each verified phase.

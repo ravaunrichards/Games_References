@@ -1,28 +1,25 @@
-# Research notes — Carx street
+# Research notes — CarX Street
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+CarX Street open-world street-racing title. Keep CarX Drift Racing 2 and other CarX franchise games separate. Platform-specific versions (mobile, PC and console) require separate build and feature-parity notes.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+CarX's official site describes CarX Street as a racing game on mobile, PC and console, featuring mountain slopes, highways, city streets and detailed tuning. The Steam listing describes Sunset City exploration, club races and bosses, freedrift, drift and sprint events, leaderboards, delivery quests, multiplayer modes and vehicle customization. Mobile store descriptions also document career progression, dynamic day/night, garages/houses and real-time multiplayer. Feature parity must be checked per platform.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay model
+Explore Sunset City and discover events; select or build a vehicle for the event type; tune powertrain, suspension, tires and appearance; race through traffic, city streets, highways or mountain roads; earn reputation/rewards; progress through clubs, bosses, leaderboards and vehicle collections.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Primary-source bibliography
+| # | Source | Source type | What it supports |
+|---|---|---|---|
+| 1 | https://carx-online.com/en | Official developer/publisher/platform | Product identity, edition scope and documented features |
+| 2 | https://store.steampowered.com/app/1114150/CarX_Street/ | Official developer/publisher/platform support/storefront | Supplementary mechanics, modes or platform detail |
+
+## Evidence discipline
+- Official publisher/developer and official platform/storefront pages support only the claims visible on those pages.
+- Storefront descriptions, online-service status, feature lists and numeric content counts can change; record date, edition and platform.
+- Community guides may help identify open research questions but do not override official documentation.
+- No unsupported exact control mapping, complete roster, feature parity or licensing claim is made.
+
+## Open research
+Complete platform/build scope, exhaustive content and phase inventory, settings and controls, media permissions, asset provenance and independent review. Distinguish verified facts from inference.

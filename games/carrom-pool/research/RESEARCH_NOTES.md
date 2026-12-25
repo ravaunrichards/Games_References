@@ -1,28 +1,25 @@
-# Research notes — Carrom pool
+# Research notes — Carrom Pool
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Carrom Pool: Disc Game by Miniclip. Keep physical carrom rules references and unrelated similarly named games separate; document app mode variations independently.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+Miniclip describes Carrom Pool as a multiplayer board game. Its support guide documents Disc Pool, Carrom with the red queen, and Freestyle modes; striker aiming and shot-power controls; player profiles, leaderboards, friends, equipment, events and rewards. The guide says the striker has Force, Aim and Time attributes. Mode availability, matchmaking and event rewards should be checked against the live app build.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay model
+Choose a mode and stake/arena; position and aim the striker; set shot power; strike discs toward pockets while following the selected mode's rules; alternate turns with an opponent; satisfy the mode's win condition; collect match rewards and improve or customize equipment.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Primary-source bibliography
+| # | Source | Source type | What it supports |
+|---|---|---|---|
+| 1 | https://www.miniclip.com/games/carrom | Official developer/publisher/platform | Product identity, edition scope and documented features |
+| 2 | https://support.miniclip.com/hc/en-us/articles/4404675218577-How-to-Start-Playing-Carrom-Pool-A-Beginner-s-Guide | Official developer/publisher/platform support/storefront | Supplementary mechanics, modes or platform detail |
+
+## Evidence discipline
+- Official publisher/developer and official platform/storefront pages support only the claims visible on those pages.
+- Storefront descriptions, online-service status, feature lists and numeric content counts can change; record date, edition and platform.
+- Community guides may help identify open research questions but do not override official documentation.
+- No unsupported exact control mapping, complete roster, feature parity or licensing claim is made.
+
+## Open research
+Complete platform/build scope, exhaustive content and phase inventory, settings and controls, media permissions, asset provenance and independent review. Distinguish verified facts from inference.

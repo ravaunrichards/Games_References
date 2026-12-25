@@ -1,21 +1,20 @@
-# Phase and content index — Carx drift racing 2
+# Phase index — CarX Drift Racing 2
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: partial; sequence is a research framework, not a claim that every phase is confirmed in every edition.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Sequence | Phase | Research focus | Evidence | Status |
+|---|---|---|---|---|
+| 01 | First launch, tutorial and control calibration | CarX's official store listings describe a drift-racing simulator with online rooms, tandem drifting, club racing, single-player cups, ghost mode, more than 65 sports cars and multiple tracks. They document visual customization and | https://play.google.com/store/apps/details?id=com.carxtech.carxdr2 | Partial |
+| 02 | Garage and car selection | CarX's official store listings describe a drift-racing simulator with online rooms, tandem drifting, club racing, single-player cups, ghost mode, more than 65 sports cars and multiple tracks. They document visual customization and | https://play.google.com/store/apps/details?id=com.carxtech.carxdr2 | Partial |
+| 03 | Single-player cups and progression | CarX's official store listings describe a drift-racing simulator with online rooms, tandem drifting, club racing, single-player cups, ghost mode, more than 65 sports cars and multiple tracks. They document visual customization and | https://play.google.com/store/apps/details?id=com.carxtech.carxdr2 | Partial |
+| 04 | Track selection and drift scoring fundamentals | CarX's official store listings describe a drift-racing simulator with online rooms, tandem drifting, club racing, single-player cups, ghost mode, more than 65 sports cars and multiple tracks. They document visual customization and | https://play.google.com/store/apps/details?id=com.carxtech.carxdr2 | Partial |
+| 05 | Ghost mode and personal-best practice | CarX's official store listings describe a drift-racing simulator with online rooms, tandem drifting, club racing, single-player cups, ghost mode, more than 65 sports cars and multiple tracks. They document visual customization and | https://play.google.com/store/apps/details?id=com.carxtech.carxdr2 | Partial |
+| 06 | Tandem/XDS leader-follower sessions | CarX's official store listings describe a drift-racing simulator with online rooms, tandem drifting, club racing, single-player cups, ghost mode, more than 65 sports cars and multiple tracks. They document visual customization and | https://play.google.com/store/apps/details?id=com.carxtech.carxdr2 | Partial |
+| 07 | Online rooms and real-time multiplayer | CarX's official store listings describe a drift-racing simulator with online rooms, tandem drifting, club racing, single-player cups, ghost mode, more than 65 sports cars and multiple tracks. They document visual customization and | https://play.google.com/store/apps/details?id=com.carxtech.carxdr2 | Partial |
+| 08 | Club creation, membership and club races | CarX's official store listings describe a drift-racing simulator with online rooms, tandem drifting, club racing, single-player cups, ghost mode, more than 65 sports cars and multiple tracks. They document visual customization and | https://play.google.com/store/apps/details?id=com.carxtech.carxdr2 | Partial |
+| 09 | Performance tuning: suspension, tires and alignment | CarX's official store listings describe a drift-racing simulator with online rooms, tandem drifting, club racing, single-player cups, ghost mode, more than 65 sports cars and multiple tracks. They document visual customization and | https://play.google.com/store/apps/details?id=com.carxtech.carxdr2 | Partial |
+| 10 | Engine, gearbox, brakes and differential tuning | CarX's official store listings describe a drift-racing simulator with online rooms, tandem drifting, club racing, single-player cups, ghost mode, more than 65 sports cars and multiple tracks. They document visual customization and | https://play.google.com/store/apps/details?id=com.carxtech.carxdr2 | Partial |
+| 11 | Visual customization, body kits and vinyls | CarX's official store listings describe a drift-racing simulator with online rooms, tandem drifting, club racing, single-player cups, ghost mode, more than 65 sports cars and multiple tracks. They document visual customization and | https://play.google.com/store/apps/details?id=com.carxtech.carxdr2 | Partial |
+| 12 | Rewards, economy, updates and account persistence | CarX's official store listings describe a drift-racing simulator with online rooms, tandem drifting, club racing, single-player cups, ghost mode, more than 65 sports cars and multiple tracks. They document visual customization and | https://play.google.com/store/apps/details?id=com.carxtech.carxdr2 | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+Full inventory of all applicable levels, missions, maps, challenges, vehicles, items, characters, modes, expansions, events and endings remains required. Add primary-source evidence and permitted media references for each verified phase.

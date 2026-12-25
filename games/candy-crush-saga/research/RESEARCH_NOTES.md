@@ -1,28 +1,25 @@
-# Research notes — Candy crush saga
+# Research notes — Candy Crush Saga
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Original Candy Crush Saga (King); exclude Candy Crush Soda Saga, Candy Crush Jelly Saga, Candy Crush Friends Saga, Candy Crush Solitaire and other franchise titles.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified facts
+King's official Google Play listing describes a single-player match-three puzzle game with thousands of levels, candy matches, blockers such as jelly and chocolate, special candies and boosters including Color Bomb, Lollipop Hammer and Jelly Fish. The listing describes daily rewards, limited-time events, optional purchases and selected offline play. Exact level count and event inventory are live-service data and must be date-stamped.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Gameplay model
+Read the level objective and move limit; swap adjacent candies to create matches of three or more; resolve cascades and special-candy combinations; clear the specified target before moves run out; earn completion rewards and advance through the level map. Some modes and objectives vary by level and live update.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Primary-source bibliography
+| # | Source | Source type | What it supports |
+|---|---|---|---|
+| 1 | https://play.google.com/store/apps/details?id=com.king.candycrushsaga | Official developer/publisher/platform | Product identity, edition scope and documented features |
+| 2 | https://king.com/termsAndConditions | Official developer/publisher/platform support/storefront | Supplementary mechanics, modes or platform detail |
+
+## Evidence discipline
+- Official publisher/developer and official platform/storefront pages support only the claims visible on those pages.
+- Storefront descriptions, online-service status, feature lists and numeric content counts can change; record date, edition and platform.
+- Community guides may help identify open research questions but do not override official documentation.
+- No unsupported exact control mapping, complete roster, feature parity or licensing claim is made.
+
+## Open research
+Complete platform/build scope, exhaustive content and phase inventory, settings and controls, media permissions, asset provenance and independent review. Distinguish verified facts from inference.

@@ -1,21 +1,20 @@
-# Phase and content index — Carrom pool
+# Phase index — Carrom Pool
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: partial; sequence is a research framework, not a claim that every phase is confirmed in every edition.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Sequence | Phase | Research focus | Evidence | Status |
+|---|---|---|---|---|
+| 01 | First launch, tutorial and account linking | Miniclip describes Carrom Pool as a multiplayer board game. Its support guide documents Disc Pool, Carrom with the red queen, and Freestyle modes; striker aiming and shot-power controls; player profiles, leaderboards, friends, equ | https://www.miniclip.com/games/carrom | Partial |
+| 02 | Home screen, profile and settings | Miniclip describes Carrom Pool as a multiplayer board game. Its support guide documents Disc Pool, Carrom with the red queen, and Freestyle modes; striker aiming and shot-power controls; player profiles, leaderboards, friends, equ | https://www.miniclip.com/games/carrom | Partial |
+| 03 | Disc Pool rules and match flow | Miniclip describes Carrom Pool as a multiplayer board game. Its support guide documents Disc Pool, Carrom with the red queen, and Freestyle modes; striker aiming and shot-power controls; player profiles, leaderboards, friends, equ | https://www.miniclip.com/games/carrom | Partial |
+| 04 | Carrom rules and red-queen cover condition | Miniclip describes Carrom Pool as a multiplayer board game. Its support guide documents Disc Pool, Carrom with the red queen, and Freestyle modes; striker aiming and shot-power controls; player profiles, leaderboards, friends, equ | https://www.miniclip.com/games/carrom | Partial |
+| 05 | Freestyle scoring mode | Miniclip describes Carrom Pool as a multiplayer board game. Its support guide documents Disc Pool, Carrom with the red queen, and Freestyle modes; striker aiming and shot-power controls; player profiles, leaderboards, friends, equ | https://www.miniclip.com/games/carrom | Partial |
+| 06 | Striker placement, aiming and power input | Miniclip describes Carrom Pool as a multiplayer board game. Its support guide documents Disc Pool, Carrom with the red queen, and Freestyle modes; striker aiming and shot-power controls; player profiles, leaderboards, friends, equ | https://www.miniclip.com/games/carrom | Partial |
+| 07 | Turn resolution, fouls and match completion | Miniclip describes Carrom Pool as a multiplayer board game. Its support guide documents Disc Pool, Carrom with the red queen, and Freestyle modes; striker aiming and shot-power controls; player profiles, leaderboards, friends, equ | https://www.miniclip.com/games/carrom | Partial |
+| 08 | Friends, invitations and multiplayer matchmaking | Miniclip describes Carrom Pool as a multiplayer board game. Its support guide documents Disc Pool, Carrom with the red queen, and Freestyle modes; striker aiming and shot-power controls; player profiles, leaderboards, friends, equ | https://www.miniclip.com/games/carrom | Partial |
+| 09 | Arenas, leagues and leaderboards | Miniclip describes Carrom Pool as a multiplayer board game. Its support guide documents Disc Pool, Carrom with the red queen, and Freestyle modes; striker aiming and shot-power controls; player profiles, leaderboards, friends, equ | https://www.miniclip.com/games/carrom | Partial |
+| 10 | Strikers, powers, pucks and trails | Miniclip describes Carrom Pool as a multiplayer board game. Its support guide documents Disc Pool, Carrom with the red queen, and Freestyle modes; striker aiming and shot-power controls; player profiles, leaderboards, friends, equ | https://www.miniclip.com/games/carrom | Partial |
+| 11 | Chests, rewards, Lucky Shot and events | Miniclip describes Carrom Pool as a multiplayer board game. Its support guide documents Disc Pool, Carrom with the red queen, and Freestyle modes; striker aiming and shot-power controls; player profiles, leaderboards, friends, equ | https://www.miniclip.com/games/carrom | Partial |
+| 12 | Shop, currencies and purchase disclosure | Miniclip describes Carrom Pool as a multiplayer board game. Its support guide documents Disc Pool, Carrom with the red queen, and Freestyle modes; striker aiming and shot-power controls; player profiles, leaderboards, friends, equ | https://www.miniclip.com/games/carrom | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+Full inventory of all applicable levels, missions, maps, challenges, vehicles, items, characters, modes, expansions, events and endings remains required. Add primary-source evidence and permitted media references for each verified phase.

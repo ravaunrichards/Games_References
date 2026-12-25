@@ -1,21 +1,18 @@
-# Phase and content index — Candy crush saga
+# Phase index — Candy Crush Saga
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: partial; sequence is a research framework, not a claim that every phase is confirmed in every edition.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Sequence | Phase | Research focus | Evidence | Status |
+|---|---|---|---|---|
+| 01 | First launch, account and tutorial | King's official Google Play listing describes a single-player match-three puzzle game with thousands of levels, candy matches, blockers such as jelly and chocolate, special candies and boosters including Color Bomb, Lollipop Hamme | https://play.google.com/store/apps/details?id=com.king.candycrushsaga | Partial |
+| 02 | Candy Kingdom map and level selection | King's official Google Play listing describes a single-player match-three puzzle game with thousands of levels, candy matches, blockers such as jelly and chocolate, special candies and boosters including Color Bomb, Lollipop Hamme | https://play.google.com/store/apps/details?id=com.king.candycrushsaga | Partial |
+| 03 | Basic horizontal/vertical match-three boards | King's official Google Play listing describes a single-player match-three puzzle game with thousands of levels, candy matches, blockers such as jelly and chocolate, special candies and boosters including Color Bomb, Lollipop Hamme | https://play.google.com/store/apps/details?id=com.king.candycrushsaga | Partial |
+| 04 | Special candy creation and combination tutorials | King's official Google Play listing describes a single-player match-three puzzle game with thousands of levels, candy matches, blockers such as jelly and chocolate, special candies and boosters including Color Bomb, Lollipop Hamme | https://play.google.com/store/apps/details?id=com.king.candycrushsaga | Partial |
+| 05 | Jelly, chocolate and other blocker objectives | King's official Google Play listing describes a single-player match-three puzzle game with thousands of levels, candy matches, blockers such as jelly and chocolate, special candies and boosters including Color Bomb, Lollipop Hamme | https://play.google.com/store/apps/details?id=com.king.candycrushsaga | Partial |
+| 06 | Ingredient collection and target-score objectives | King's official Google Play listing describes a single-player match-three puzzle game with thousands of levels, candy matches, blockers such as jelly and chocolate, special candies and boosters including Color Bomb, Lollipop Hamme | https://play.google.com/store/apps/details?id=com.king.candycrushsaga | Partial |
+| 07 | Limited-move advanced puzzle boards | King's official Google Play listing describes a single-player match-three puzzle game with thousands of levels, candy matches, blockers such as jelly and chocolate, special candies and boosters including Color Bomb, Lollipop Hamme | https://play.google.com/store/apps/details?id=com.king.candycrushsaga | Partial |
+| 08 | Boosters, extra moves and assistance | King's official Google Play listing describes a single-player match-three puzzle game with thousands of levels, candy matches, blockers such as jelly and chocolate, special candies and boosters including Color Bomb, Lollipop Hamme | https://play.google.com/store/apps/details?id=com.king.candycrushsaga | Partial |
+| 09 | Daily rewards, timed events and leaderboards | King's official Google Play listing describes a single-player match-three puzzle game with thousands of levels, candy matches, blockers such as jelly and chocolate, special candies and boosters including Color Bomb, Lollipop Hamme | https://play.google.com/store/apps/details?id=com.king.candycrushsaga | Partial |
+| 10 | Settings, offline behavior and account sync audit | King's official Google Play listing describes a single-player match-three puzzle game with thousands of levels, candy matches, blockers such as jelly and chocolate, special candies and boosters including Color Bomb, Lollipop Hamme | https://play.google.com/store/apps/details?id=com.king.candycrushsaga | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+Full inventory of all applicable levels, missions, maps, challenges, vehicles, items, characters, modes, expansions, events and endings remains required. Add primary-source evidence and permitted media references for each verified phase.

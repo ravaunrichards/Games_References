@@ -1,24 +1,27 @@
-# Controls and configurations — Candy Crush Saga
+# Controls and settings — Candy Crush Saga
 
-**Research status:** UNRESEARCHED
+Status: partial; mappings below distinguish documented interaction from unverified bindings.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+## Verified interaction model
+Primary input is touch on mobile: select and swap adjacent candies using a drag gesture; menus and boosters use taps. Exact pointer, keyboard, controller, accessibility and remapping support must be tested separately on each platform/build. Do not infer PC bindings from mobile gestures.
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
+## Platform verification matrix
+| Platform/input | Current evidence | Still required |
+|---|---|---|
+| Mobile touch | Relevant to mobile release where applicable; see verified interaction model. | Exact gestures, HUD layout, remapping, supported devices and build |
+| PC keyboard/mouse | Not fully mapped for this title/build. | Default bindings, remapping, sensitivity and menu navigation |
+| Controller/console | Platform-dependent; exact mappings not fully verified. | Button map, vibration, dead zones and supported devices |
+| Accessibility | Not fully inventoried. | Subtitles, text scaling, color options, motion/comfort and assist options |
 
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
+## Settings audit
+- [ ] Graphics/display/performance
+- [ ] Audio/music/effects/voice
+- [ ] Input mapping/sensitivity/HUD
+- [ ] Camera and interface
+- [ ] Difficulty/rules/gameplay options
+- [ ] Accessibility/comfort
+- [ ] Language/subtitles
+- [ ] Network/account/privacy
+- [ ] Save/cloud/cross-progression
 
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+Record only observed settings for the exact build and platform.

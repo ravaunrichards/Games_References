@@ -1,27 +1,14 @@
-# Rights review — Carx Street
+# Rights review — CarX Street
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+Decision: PENDING. The cited official pages identify the game and provide research information; they do not grant permission to reuse assets.
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+- [ ] Confirm copyright owner, developer, publisher and applicable trademarks.
+- [ ] Verify rights for screenshots, key art, promotional images, video and UI captures.
+- [ ] Verify rights for characters, vehicles, models, tracks, maps, boards, icons and distinctive designs.
+- [ ] Verify music, sound effects, voice and other recordings.
+- [ ] Confirm commercial use, modification, storage, display and redistribution permissions separately.
+- [ ] Record licence name/version, exact terms, attribution and restrictions.
+- [ ] Obtain written approval where terms are ambiguous.
+- [ ] Calculate SHA-256 for every approved local asset and preserve original filename/source page.
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
-
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+Until approval, use external references only and create original GameWave assets. Do not extract protected files from game installations or app packages.

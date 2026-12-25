@@ -1,77 +1,31 @@
 # Car Mechanic Simulator
 
-- **Reference ID:** `car-mechanic-simulator`
-- **Reference categories:** simulation
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- Reference ID: `car-mechanic-simulator`
+- Developer/publisher: Red Dot Games; published by PlayWay S.A.
+- Scope: Catalogue label resolves to Car Mechanic Simulator 2021 (Steam App 1190000) as the documented reference edition. Earlier Car Mechanic Simulator releases and mobile spin-offs are separate products and are not silently merged.
+- Status: RESEARCHED_PARTIAL
+- Media: EXTERNAL_REFERENCE_ONLY; no binaries downloaded.
+- Rights: PENDING; public pages are not redistribution licences.
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+The Steam product page identifies Red Dot Games as developer and PlayWay S.A. as publisher, with release date 11 August 2021. It describes a garage-management and repair simulation with over 72 cars and 4,000+ parts, generated customer orders, story missions, auctions, barn finds, junkyard searches, workshop upgrades, tuning and a time-trial track. The exact inventory can vary with DLC and build.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core gameplay
+Accept a customer job; diagnose vehicle faults; inspect and disassemble relevant systems; order or source replacement parts; repair or replace components; reassemble and validate the vehicle; complete the order and reinvest earnings in workshop capability. Separate project-car restoration, auction and time-trial activities are additional loops.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Primary sources
+1. https://store.steampowered.com/app/1190000/Car_Mechanic_Simulator_2021/
+2. https://store.steampowered.com/app/1190000/Car_Mechanic_Simulator_2021/
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Car%20Mechanic%20Simulator%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Car%20Mechanic%20Simulator%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## GameWave application boundary
+Use this entry as a research reference for genre, interaction, progression and quality expectations. GameWave must use original code, interface, art, audio, characters, maps and other expressive assets unless an explicit licence grants the required commercial use, modification and redistribution rights. Do not copy proprietary game files or scrape protected media.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Completion gaps
+- Exact platform, region, edition, build/version and date-stamped feature parity.
+- Exhaustive modes, levels, maps, entities, units, missions, challenges, progression and update/DLC content.
+- Verified control mappings, menus, settings, accessibility and input remapping per platform.
+- Complete phase-by-phase evidence and representative UI captures.
+- Licensed media and asset provenance, including commercial use, modification and redistribution.
+- Independent review and automated library validation.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
-
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
-
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
-
-## Required child folders
-```
-car-mechanic-simulator/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+Not complete until applicable gaps are resolved.
