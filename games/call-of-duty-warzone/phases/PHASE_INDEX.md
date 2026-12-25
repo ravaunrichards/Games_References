@@ -1,21 +1,15 @@
-# Phase and content index — Call of duty warzone
+# Phase and gameplay index — Call of Duty: Warzone
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** PARTIAL. The following rows describe broad, source-verified game phases or system flows; they are not an exhaustive mission/level list.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase / mode | Scope | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Playlist / squad selection | Select currently available Battle Royale or Resurgence playlist | Call of Duty official Warzone page | Verified at high level |
+| 02 | Deployment / map entry | Join match and deploy into the currently selected map | Official Warzone page | Core loop; exact opening sequence not captured |
+| 03 | Loot / squad tactics | Gather equipment and coordinate engagements | Official Warzone page | Core loop; complete item list pending |
+| 04 | Battle Royale gas rotations | Avoid shrinking gas and eliminate competing squads | Official Warzone page | Verified |
+| 05 | Resurgence redeployment | Earn score to redeploy teammates while mode conditions allow | Official Warzone page | Verified at high level |
+| 06 | Final squad / match result | Battle Royale winner is last team standing; Resurgence has variant win conditions | Official Warzone page | Verified |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirement
+Index every applicable mission, quest, chapter, area, region, map, boss, activity, competitive playlist, round stage, expansion, ending, world-state change and progression tier. Record edition/platform/build, source URL, date and the exact fact verified. Keep rotating/live-service maps and playlists time-stamped. Do not mark complete until all applicable content is accounted for.

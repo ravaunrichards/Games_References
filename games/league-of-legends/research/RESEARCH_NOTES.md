@@ -1,28 +1,25 @@
-# Research notes — League of legends
+# Research notes — League of Legends
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+**Status:** RESEARCHED_PARTIAL  
+**Checked:** 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official sources reviewed
+| Source | URL | Type | Evidence |
+| --- | --- | --- | --- |
+| Riot Games — How to Play League of Legends | [official source](https://www.leagueoflegends.com/en-us/how-to-play/) | Official gameplay guide | Two teams of five, Nexus win objective, lanes, minions, turrets, inhibitors, Fog of War, jungle camps, Baron/Drakes and position roles. |
+| Riot Games — Game Modes | [official source](https://www.leagueoflegends.com/en-us/news/tags/game-updates/) | Official game updates hub | Official updates and mode announcements; use exact patch pages for rotating playlists. |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified gameplay and systems
+- Core Summoner's Rift format has two teams of five players.
+- Primary objective is to destroy the enemy Nexus.
+- Three lanes are protected by turrets and inhibitors; minion waves move from each base.
+- The shop/fountain area supports buying items and restoring resources; details vary by mode/champion.
+- Fog of War hides areas without vision.
+- Jungle routes and neutral monsters provide resources; Dragons and Baron Nashor provide powerful team buffs.
+- Five common positions are top, jungle, mid, bot and support.
+- The official guide describes the most popular mode, not every League playlist or rotating mode.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open work
+Official Summoner's Rift 5v5 objective, Nexus, lanes, turrets, inhibitors, minion waves, Fog of War, jungle objectives/Dragons/Baron and five common positions verified. Full current champion/ability roster, item/stat catalogue, map/mode rotations, ranked rules, control bindings, accessibility, current patch differences and media rights remain incomplete.
+
+Further work must identify all relevant editions/platforms/patches, all menus and settings, controls, modes, progression, missions/maps/levels, key game entities, update differences and media/asset permissions. Each fact should have source, review date, exact edition/platform, and an explicit verified/unknown state.

@@ -1,24 +1,13 @@
-# Controls and configurations — League of Legends
+# Controls and settings — League of Legends
 
-**Research status:** UNRESEARCHED
+**Status:** NOT YET COMPLETE — current official control table not captured in this batch.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / context | Verified mapping / option | Source and limitation |
+| --- | --- | --- |
+| PC keyboard/mouse | Full default bindings not transcribed in this source batch. | Capture the current client Hotkeys/Interface settings. |
+| Camera / minimap / targeting | Not captured from primary control documentation here. | Document camera lock, attack move, target selection and map controls in-game. |
+| Communication / pings | Not yet verified in this batch. | Capture current ping wheel and communication settings. |
+| Wild Rift mobile | Not the same client/control layout; research separately. | Do not copy mobile controls into PC League. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Completion capture
+Record all movement, camera, attack/defend, abilities, inventory, traversal, vehicles/mounts, map, ping/communications, menu, accessibility, sensitivity, toggle/hold, dead-zone and remapping functions. Record exact version, platform and input device. Don't mix platform profiles, remasters, separate mobile titles or expansions without verifying.

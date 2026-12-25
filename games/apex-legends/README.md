@@ -1,77 +1,54 @@
 # Apex Legends
 
 - **Reference ID:** `apex-legends`
-- **Reference categories:** battle-royale
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** battle-royale
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Apex Legends is a squad-based Battle Royale shooter built around selectable Legends with distinct abilities. EA documents the Passive, Tactical and Ultimate ability structure and input-specific controls for PC, PlayStation and Xbox. The current help page separates Core playlists (including Ranked and Unranked) from Freestyle playlists such as Wildcard, Mixtape and Bot Royale Evolved; mode availability can change with seasons.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Core gameplay loop
+1. Choose a Core or Freestyle playlist and queue with a squad/team size appropriate to that mode.
+2. Select a Legend and coordinate team roles and ability combinations.
+3. Drop into the current map, gather weapons/equipment and manage safe-zone rotations.
+4. Use weapon handling, positioning, team abilities and pings to engage or reposition.
+5. Survive through the changing ring and reach the final squads; playlist-specific victory conditions may differ.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified systems / features
+- Legends have three ability types: Passive, Tactical and Ultimate.
+- EA's character guide groups Legends into roles/classes such as Assault, Controller, Recon, Skirmisher and Support; rosters and classifications can change.
+- Core modes include Ranked and Unranked; Freestyle playlists include Wildcard, Mixtape and Bot Royale Evolved according to the currently documented support page.
+- Wildcard simplifies selected systems and is described as a faster, lower-friction playlist; playlist configuration should be rechecked each season.
+- EA publishes separate PC and PlayStation/Xbox control settings; input layout and mapping are platform-specific.
+- Legend roster and map rotations are live-service data and should not be hardcoded as timeless facts.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Apex%20Legends%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Apex%20Legends%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls
+EA's official current control-settings article provides PC keyboard/mouse and PlayStation/Xbox layouts. Verified PC examples: W/A/S/D movement, Shift sprint, E interact/pick up, Space jump, C crouch, left mouse attack, right mouse aim, R reload, Q tactical, Z ultimate, G grenade, M map, Tab inventory, 4 healing item. PlayStation examples: Square interact/reload, Cross jump, Circle crouch, R2 attack, L2 aim, Triangle weapon cycle, L1 tactical, L1+R1 ultimate, R1 ping, touchpad map, Options inventory. Xbox uses X interact/reload, A jump, B crouch, RT attack, LT aim, Y weapon cycle, LB tactical, LB+RB ultimate. Verify complete current binds in the support page before reuse.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official primary-source register
+- **EA — Apex Legends official site** — https://www.ea.com/games/apex-legends
+  - Type: Official product page
+  - Evidence: Squad-based battle royale, Legends, maps, seasonal updates and game modes.
+- **EA Help — PC and Controller Settings** — https://help.ea.com/en/articles/apex-legends/pc-and-controller-settings/
+  - Type: Official support
+  - Evidence: Published PC keyboard/mouse and PlayStation/Xbox controller bindings and settings guidance.
+- **EA — Apex Legends Abilities Guide** — https://www.ea.com/games/apex-legends/about/characters
+  - Type: Official game guide
+  - Evidence: Legend ability structure: Passive, Tactical and Ultimate; class/role-oriented roster.
+- **EA Help — Apex Legends Game Modes** — https://help.ea.com/en/articles/apex-legends/game-modes/
+  - Type: Official support
+  - Evidence: Core and Freestyle mode categories and playlist descriptions; playlist availability can rotate.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation direction
+Study high-level genre design, gameplay loops, control approaches, progression and quality expectations. Implement original GameWave characters, worlds, levels, maps, abilities, vehicles, creatures, weapons, UI, audio, animation, models, textures and code. Protected identities and assets require a commercial licence or written permission that explicitly covers the intended use and distribution.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media / assets
+Official source pages are linked as external references. No publisher screenshots, footage, logos, maps, models, textures, sounds, music, executable files or source code were copied or downloaded in this batch.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Remaining research
+Official Battle Royale identity, ability structure, role classes, current mode groupings and official PC/PlayStation/Xbox controls verified. Full per-Legend kit matrix, complete map rotation, weapons/loot catalogue, ranked scoring, patch histories, platform performance and complete phase/media rights capture remain incomplete.
 
-## Required child folders
-```
-apex-legends/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial source-backed research, not a completed title inspection or a completed GameWave implementation.

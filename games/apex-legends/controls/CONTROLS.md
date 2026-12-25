@@ -1,24 +1,14 @@
-# Controls and configurations — Apex Legends
+# Controls and settings — Apex Legends
 
-**Research status:** UNRESEARCHED
+**Status:** PARTIAL — official input layouts available for listed platforms.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / context | Verified mapping / option | Source and limitation |
+| --- | --- | --- |
+| PC keyboard/mouse | W/A/S/D move; Shift sprint; E interact; Space jump; C crouch; LMB attack; RMB ADS; R reload; Q tactical; Z ultimate; G grenade; M map; Tab inventory; 4 healing. | Official EA Help; exact settings can change by patch. |
+| PlayStation controller | Square interact/reload; Cross jump; Circle crouch; R2 attack; L2 ADS; Triangle weapon cycle; L1 tactical; L1+R1 ultimate; R1 ping; touchpad map; Options inventory. | Official EA Help; some context-specific interactions omitted from summary. |
+| Xbox controller | X interact/reload; A jump; B crouch; RT attack; LT ADS; Y weapon cycle; LB tactical; LB+RB ultimate; ping/map/inventory controls as listed by EA. | Official EA Help; complete current page should be checked before implementation. |
+| Legend abilities | Each Legend has Passive, Tactical and Ultimate abilities. | Official EA ability guide; individual kits require per-Legend documentation. |
+| Settings | Input-specific PC/controller settings; mode/season options may change. | Official EA Help; record version and date. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Completion capture
+Record all movement, camera, attack/defend, abilities, inventory, traversal, vehicles/mounts, map, ping/communications, menu, accessibility, sensitivity, toggle/hold, dead-zone and remapping functions. Record exact version, platform and input device. Don't mix platform profiles, remasters, separate mobile titles or expansions without verifying.

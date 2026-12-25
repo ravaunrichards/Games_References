@@ -1,21 +1,15 @@
-# Phase and content index — League of legends
+# Phase and gameplay index — League of Legends
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** PARTIAL. The following rows describe broad, source-verified game phases or system flows; they are not an exhaustive mission/level list.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase / mode | Scope | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Champion select / team setup | Choose champion and assign team composition/positions | Riot How to Play guide | Verified broad phase |
+| 02 | Laning / jungle opening | Top, jungle, mid, bot and support positions establish map roles | Riot How to Play guide | Verified |
+| 03 | Minion waves / economy | Earn gold and experience from minions and other sources | Riot How to Play guide | Verified |
+| 04 | Turret / inhibitor pressure | Push lanes through turrets and inhibitors | Riot How to Play guide | Verified |
+| 05 | Neutral objectives | Contest jungle monsters, Dragons and Baron Nashor | Riot How to Play guide | Verified |
+| 06 | Base / Nexus assault | Break base defenses and destroy enemy Nexus | Riot How to Play guide | Verified |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirement
+Index every applicable mission, quest, chapter, area, region, map, boss, activity, competitive playlist, round stage, expansion, ending, world-state change and progression tier. Record edition/platform/build, source URL, date and the exact fact verified. Keep rotating/live-service maps and playlists time-stamped. Do not mark complete until all applicable content is accounted for.

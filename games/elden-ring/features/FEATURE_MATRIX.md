@@ -1,22 +1,17 @@
 # Feature matrix — Elden Ring
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+**Status:** PARTIAL. Verified indicates support in the primary sources; a pending row is unknown, not absent.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature area | Status | Verified detail | Evidence | GameWave design implication |
+| --- | --- | --- | --- | --- |
+| Open world / dungeons | Verified | Lands Between combines expansive landscapes and interconnected dungeons. | Bandai Namco product page | Create original region structure and traversal. |
+| Character builds | Verified | Player-created character progression uses weapons, magic, skills and attributes. | Bandai Namco product page | Make build choices meaningful and balanced. |
+| Combat approaches | Verified | Stealth, weapons, skills, magic and summon/ally systems create encounter options. | Bandai Namco product page | Provide encounter counterplay and multiple approaches. |
+| Mount traversal | Verified | Player can ride across the world using a spectral steed. | Bandai Namco product page | Design original mount physics and movement. |
+| Shadow of the Erdtree | Verified | Expansion adds Land of Shadow, story, weapons, equipment, skills, magic, enemies and bosses. | Bandai Namco expansion page | Keep expansion content separate from base-game ownership. |
+| Online play | Partial | Official materials establish online play; exact co-op, invasion, arena capacity/session limits not mapped in this pass. | Official product/news pages | Implement authentic, secure networking only when documented. |
+| Current edition/platform matrix | Partial | Official edition announcements show platform/version-specific availability; details need a current matrix. | Bandai Namco edition page | Record platform, region and release status with dates. |
+| Controls / boss order / complete region map | Not yet researched | No full input or phase index yet. | Pending | Capture by current platform and exact edition. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Engineering / implementation safeguards
+Use original GameWave assets and code. Build authoritative state for online play, fair competitive rules, reliable persistence, accessible controls, optimized rendering and robust security. Do not claim a protected title's exact multiplayer or anti-cheat implementation from public-facing feature pages.

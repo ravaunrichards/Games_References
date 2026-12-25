@@ -1,28 +1,22 @@
-# Research notes — Call of duty warzone
+# Research notes — Call of Duty: Warzone
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+**Status:** RESEARCHED_PARTIAL  
+**Checked:** 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official sources reviewed
+| Source | URL | Type | Evidence |
+| --- | --- | --- | --- |
+| Call of Duty — Warzone official page | [official source](https://www.callofduty.com/warzone) | Official current product/modes page | Battle Royale gas circle and last-team-standing objective; Resurgence redeployment; current named maps and seasonal progression. |
+| Call of Duty — Warzone overview and updates | [official source](https://www.callofduty.com/warzone) | Official product and news hub | Mode availability, seasonal updates and platform links; exact playlist rotation is time-sensitive. |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified gameplay and systems
+- Battle Royale uses a shrinking gas circle; last team standing wins.
+- Resurgence gives eliminated teammates a path to redeployment through score accumulation while its conditions remain active.
+- The official page currently features multiple maps for different modes; exact names and map-mode assignments are live-service data.
+- Battle Pass and seasonal progression are linked from the official product page.
+- Playlist rotations, maps, equipment and game rules can change between seasons and updates.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open work
+Official Battle Royale and Resurgence rules, broad season progression and current product-page map/mode information verified. Exact map rotation as it changes, full playlist/mode rules, weapons/operator/equipment inventories, current controls, ranked systems, technical multiplayer and asset permissions remain incomplete.
+
+Further work must identify all relevant editions/platforms/patches, all menus and settings, controls, modes, progression, missions/maps/levels, key game entities, update differences and media/asset permissions. Each fact should have source, review date, exact edition/platform, and an explicit verified/unknown state.

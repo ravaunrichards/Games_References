@@ -1,28 +1,26 @@
-# Research notes — Elden ring
+# Research notes — Elden Ring
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+**Status:** RESEARCHED_PARTIAL  
+**Checked:** 2026-12-25
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Official sources reviewed
+| Source | URL | Type | Evidence |
+| --- | --- | --- | --- |
+| Bandai Namco — Elden Ring official page | [official source](https://en.bandainamcoent.eu/elden-ring/elden-ring) | Official product page | Tarnished/Shattering premise, open world and dungeons, player-created character, weapons/magic/skills, horse traversal, stealth and online play. |
+| Bandai Namco — Shadow of the Erdtree | [official source](https://en.bandainamcoent.eu/elden-ring/elden-ring/shadow-of-the-erdtree) | Official expansion page | Land of Shadow, new story, weapons, equipment, weapon skills, magic, enemies, bosses and plotlines. |
+| Bandai Namco — Elden Ring Tarnished Edition | [official source](https://en.bandainamcoent.eu/elden-ring/news/elden-ring-tarnished-edition) | Official edition announcement | Tarnished Edition bundle contents and platform/version context; edition availability is platform-specific. |
+| Bandai Namco — Elden Ring Online Play | [official source](https://en.bandainamcoent.eu/elden-ring/news) | Official news hub | Use title-specific official multiplayer articles; exact network/session details still require focused review. |
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Verified gameplay and systems
+- Open-world action RPG in the Lands Between following the Shattering.
+- Player creates a Tarnished character and shapes a build through attributes, weapons, magic and skills.
+- World combines broad explorable landscapes with interconnected dungeons and legacy-style spaces.
+- Traversal includes riding a spectral steed; stealth and summonable allies support different encounter approaches.
+- Shadow of the Erdtree adds the Land of Shadow, additional narrative, weapons, equipment, weapon skills, magic, enemies and bosses.
+- Bandai Namco product pages document multiple platforms and edition differences; confirm exact current availability per region/device before any platform-specific claims.
+- Online multiplayer exists; session limits and available features depend on mode/version and need separate documentation.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+## Open work
+Official story/world, open areas/dungeons, character creation/build systems, weapons/magic/skills, stealth/summons, mount traversal and Shadow of the Erdtree scope verified. Full region/legacy-dungeon/boss/quest/ending index, controls per platform, online-session rules, current edition/region matrix, accessibility and asset rights remain incomplete.
+
+Further work must identify all relevant editions/platforms/patches, all menus and settings, controls, modes, progression, missions/maps/levels, key game entities, update differences and media/asset permissions. Each fact should have source, review date, exact edition/platform, and an explicit verified/unknown state.
