@@ -1,21 +1,18 @@
-# Phase and content index — Bloodborne
+# Phase index — Bloodborne
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: partial; sequence is a research framework, not a claim that every phase is confirmed in every edition.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Sequence | Phase | Mechanics/content | Evidence | Verified |
+|---|---|---|---|---|
+| 01 | Opening cinematic and character creation | Third-person action RPG focused on exploration, aggressive melee combat, firearm-assisted timing/parries, dodging, resource management, enemy encounters, boss battles and character/build progression. Exact weapon, item, NPC, area, | https://www.playstation.com/en-us/games/bloodborne/ | Partial |
+| 02 | Hunter's Dream hub and initial equipment | Third-person action RPG focused on exploration, aggressive melee combat, firearm-assisted timing/parries, dodging, resource management, enemy encounters, boss battles and character/build progression. Exact weapon, item, NPC, area, | https://www.playstation.com/en-us/games/bloodborne/ | Partial |
+| 03 | Central Yharnam exploration and survival | Third-person action RPG focused on exploration, aggressive melee combat, firearm-assisted timing/parries, dodging, resource management, enemy encounters, boss battles and character/build progression. Exact weapon, item, NPC, area, | https://www.playstation.com/en-us/games/bloodborne/ | Partial |
+| 04 | Shortcuts, lantern/checkpoint and resource loop | Third-person action RPG focused on exploration, aggressive melee combat, firearm-assisted timing/parries, dodging, resource management, enemy encounters, boss battles and character/build progression. Exact weapon, item, NPC, area, | https://www.playstation.com/en-us/games/bloodborne/ | Partial |
+| 05 | Boss encounters and progression gates | Third-person action RPG focused on exploration, aggressive melee combat, firearm-assisted timing/parries, dodging, resource management, enemy encounters, boss battles and character/build progression. Exact weapon, item, NPC, area, | https://www.playstation.com/en-us/games/bloodborne/ | Partial |
+| 06 | Weapon, firearm, attire and hunter tool progression | Third-person action RPG focused on exploration, aggressive melee combat, firearm-assisted timing/parries, dodging, resource management, enemy encounters, boss battles and character/build progression. Exact weapon, item, NPC, area, | https://www.playstation.com/en-us/games/bloodborne/ | Partial |
+| 07 | Optional areas, NPC quests and secrets | Third-person action RPG focused on exploration, aggressive melee combat, firearm-assisted timing/parries, dodging, resource management, enemy encounters, boss battles and character/build progression. Exact weapon, item, NPC, area, | https://www.playstation.com/en-us/games/bloodborne/ | Partial |
+| 08 | Late-game areas, final encounters and endings | Third-person action RPG focused on exploration, aggressive melee combat, firearm-assisted timing/parries, dodging, resource management, enemy encounters, boss battles and character/build progression. Exact weapon, item, NPC, area, | https://www.playstation.com/en-us/games/bloodborne/ | Partial |
+| 09 | The Old Hunters expansion (separate scope) | Third-person action RPG focused on exploration, aggressive melee combat, firearm-assisted timing/parries, dodging, resource management, enemy encounters, boss battles and character/build progression. Exact weapon, item, NPC, area, | https://www.playstation.com/en-us/games/bloodborne/ | Partial |
+| 10 | Online features and network-service verification | Third-person action RPG focused on exploration, aggressive melee combat, firearm-assisted timing/parries, dodging, resource management, enemy encounters, boss battles and character/build progression. Exact weapon, item, NPC, area, | https://www.playstation.com/en-us/games/bloodborne/ | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+Full inventory of all applicable levels, missions, maps, challenges, bosses, modes, puzzles, events, endings, expansion content and platform variants remains required. Add primary-source evidence and licensed media references for each verified phase.

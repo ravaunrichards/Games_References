@@ -1,21 +1,19 @@
-# Phase and content index — Bloons td 6
+# Phase index — Bloons TD 6
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: partial; sequence is a research framework, not a claim that every phase is confirmed in every edition.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Sequence | Phase | Mechanics/content | Evidence | Verified |
+|---|---|---|---|---|
+| 01 | First launch, account and tutorial | Players build and upgrade defensive towers along enemy paths, manage in-game resources, combine tower synergies and Hero abilities, and survive increasingly difficult rounds. Modes and events add boss encounters, map sequences, co | https://ninjakiwi.com/ | Partial |
+| 02 | Map and difficulty selection | Players build and upgrade defensive towers along enemy paths, manage in-game resources, combine tower synergies and Hero abilities, and survive increasingly difficult rounds. Modes and events add boss encounters, map sequences, co | https://ninjakiwi.com/ | Partial |
+| 03 | Early rounds and initial tower placement | Players build and upgrade defensive towers along enemy paths, manage in-game resources, combine tower synergies and Hero abilities, and survive increasingly difficult rounds. Modes and events add boss encounters, map sequences, co | https://ninjakiwi.com/ | Partial |
+| 04 | Tower upgrades, targeting and economy management | Players build and upgrade defensive towers along enemy paths, manage in-game resources, combine tower synergies and Hero abilities, and survive increasingly difficult rounds. Modes and events add boss encounters, map sequences, co | https://ninjakiwi.com/ | Partial |
+| 05 | Hero deployment and ability timing | Players build and upgrade defensive towers along enemy paths, manage in-game resources, combine tower synergies and Hero abilities, and survive increasingly difficult rounds. Modes and events add boss encounters, map sequences, co | https://ninjakiwi.com/ | Partial |
+| 06 | Mid/late-round defence and advanced Bloon types | Players build and upgrade defensive towers along enemy paths, manage in-game resources, combine tower synergies and Hero abilities, and survive increasingly difficult rounds. Modes and events add boss encounters, map sequences, co | https://ninjakiwi.com/ | Partial |
+| 07 | Boss Events and special rules | Players build and upgrade defensive towers along enemy paths, manage in-game resources, combine tower synergies and Hero abilities, and survive increasingly difficult rounds. Modes and events add boss encounters, map sequences, co | https://ninjakiwi.com/ | Partial |
+| 08 | Odysseys and multi-map progression | Players build and upgrade defensive towers along enemy paths, manage in-game resources, combine tower synergies and Hero abilities, and survive increasingly difficult rounds. Modes and events add boss encounters, map sequences, co | https://ninjakiwi.com/ | Partial |
+| 09 | Co-op and Contested Territory | Players build and upgrade defensive towers along enemy paths, manage in-game resources, combine tower synergies and Hero abilities, and survive increasingly difficult rounds. Modes and events add boss encounters, map sequences, co | https://ninjakiwi.com/ | Partial |
+| 10 | Challenge/Content Browser creation and sharing | Players build and upgrade defensive towers along enemy paths, manage in-game resources, combine tower synergies and Hero abilities, and survive increasingly difficult rounds. Modes and events add boss encounters, map sequences, co | https://ninjakiwi.com/ | Partial |
+| 11 | Rewards, Monkey Knowledge and meta-progression | Players build and upgrade defensive towers along enemy paths, manage in-game resources, combine tower synergies and Hero abilities, and survive increasingly difficult rounds. Modes and events add boss encounters, map sequences, co | https://ninjakiwi.com/ | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+Full inventory of all applicable levels, missions, maps, challenges, bosses, modes, puzzles, events, endings, expansion content and platform variants remains required. Add primary-source evidence and licensed media references for each verified phase.

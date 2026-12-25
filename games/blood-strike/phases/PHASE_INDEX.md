@@ -1,21 +1,17 @@
-# Phase and content index — Blood strike
+# Phase index — Blood Strike
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: partial; sequence is a research framework, not a claim that every phase is confirmed in every edition.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Sequence | Phase | Mechanics/content | Evidence | Verified |
+|---|---|---|---|---|
+| 01 | Account/region selection and first-run setup | First-person shooter with battle-royale and team modes. Players choose a Striker, loot and fight, use character abilities and tactical items, coordinate with teammates, complete match objectives and pursue survival/victory. Specif | https://www.blood-strike.com/ | Partial |
+| 02 | Training/combat tutorial and movement practice | First-person shooter with battle-royale and team modes. Players choose a Striker, loot and fight, use character abilities and tactical items, coordinate with teammates, complete match objectives and pursue survival/victory. Specif | https://www.blood-strike.com/ | Partial |
+| 03 | Lobby, mode selection and squad formation | First-person shooter with battle-royale and team modes. Players choose a Striker, loot and fight, use character abilities and tactical items, coordinate with teammates, complete match objectives and pursue survival/victory. Specif | https://www.blood-strike.com/ | Partial |
+| 04 | Match deployment and landing | First-person shooter with battle-royale and team modes. Players choose a Striker, loot and fight, use character abilities and tactical items, coordinate with teammates, complete match objectives and pursue survival/victory. Specif | https://www.blood-strike.com/ | Partial |
+| 05 | Looting, combat and tactical ability use | First-person shooter with battle-royale and team modes. Players choose a Striker, loot and fight, use character abilities and tactical items, coordinate with teammates, complete match objectives and pursue survival/victory. Specif | https://www.blood-strike.com/ | Partial |
+| 06 | Objective/zone pressure and team coordination | First-person shooter with battle-royale and team modes. Players choose a Striker, loot and fight, use character abilities and tactical items, coordinate with teammates, complete match objectives and pursue survival/victory. Specif | https://www.blood-strike.com/ | Partial |
+| 07 | Knock/revive/respawn systems where mode permits | First-person shooter with battle-royale and team modes. Players choose a Striker, loot and fight, use character abilities and tactical items, coordinate with teammates, complete match objectives and pursue survival/victory. Specif | https://www.blood-strike.com/ | Partial |
+| 08 | Match results, rewards, progression and loadout management | First-person shooter with battle-royale and team modes. Players choose a Striker, loot and fight, use character abilities and tactical items, coordinate with teammates, complete match objectives and pursue survival/victory. Specif | https://www.blood-strike.com/ | Partial |
+| 09 | Seasonal events, ranked and live-service update review | First-person shooter with battle-royale and team modes. Players choose a Striker, loot and fight, use character abilities and tactical items, coordinate with teammates, complete match objectives and pursue survival/victory. Specif | https://www.blood-strike.com/ | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+Full inventory of all applicable levels, missions, maps, challenges, bosses, modes, puzzles, events, endings, expansion content and platform variants remains required. Add primary-source evidence and licensed media references for each verified phase.

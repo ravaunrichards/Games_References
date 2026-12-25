@@ -1,22 +1,13 @@
 # Feature matrix — Blood Strike
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: partial.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+| Area | Verified summary | Source | Status |
+|---|---|---|---|
+| Core gameplay | First-person shooter with battle-royale and team modes. Players choose a Striker, loot and fight, use character abilities and tactical items, coordinate with teammates, complete match objectives and pursue survival/victory. Specific maps, weapon balancing, ranked rules, respawn systems, monetization and season content are version-dependent. | https://www.blood-strike.com/ | Partial |
+| Phases/modes | Account/region selection and first-run setup; Training/combat tutorial and movement practice; Lobby, mode selection and squad formation; Match deployment and landing; Looting, combat and tactical ability use; Objective/zone pressure and team coordination; Knock/revive/respawn systems where mode permits; Match results, rewards, progression and loadout management; Seasonal events, ranked and live-service update review | https://www.blood-strike.com/ | Partial |
+| Controls | Official site provides a combat tutorial and special-movement section, but exact keyboard/mouse and mobile touch mappings change by platform and customizable HUD. Capture the in-game control layout for the selected build; do not invent key/button assignments. | https://www.blood-strike.com/ | Partial |
+| Settings/accessibility | Incomplete inventory; verify exact platform/build | Pending | Open |
+| Progression/content | Core loop documented; exhaustive roster pending | https://www.blood-strike.com/ | Partial |
+| Audio/visual/media | External links only; no reuse rights established | https://www.blood-strike.com/ | Open |
+| Platform/version differences | Separate platform and edition verification required | https://www.blood-strike.com/; https://store.steampowered.com/app/3199170/BLOODSTRIKE/; https://play.google.com/store/apps/details?id=com.netease.newspike | Open |

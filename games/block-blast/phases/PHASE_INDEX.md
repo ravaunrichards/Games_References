@@ -1,21 +1,16 @@
-# Phase and content index — Block blast
+# Phase index — Block Blast!
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+Status: partial; sequence is a research framework, not a claim that every phase is confirmed in every edition.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| Sequence | Phase | Mechanics/content | Evidence | Verified |
+|---|---|---|---|---|
+| 01 | First launch, onboarding and tutorial | Single-player spatial block puzzle. Place available shapes on the grid, complete horizontal rows or vertical columns to clear space, and plan around limited remaining board area. Score/high-score pursuit and combo-style multi-line | https://www.blockblast.com/ | Partial |
+| 02 | Classic board session and initial piece placement | Single-player spatial block puzzle. Place available shapes on the grid, complete horizontal rows or vertical columns to clear space, and plan around limited remaining board area. Score/high-score pursuit and combo-style multi-line | https://www.blockblast.com/ | Partial |
+| 03 | Line completion and board clearing | Single-player spatial block puzzle. Place available shapes on the grid, complete horizontal rows or vertical columns to clear space, and plan around limited remaining board area. Score/high-score pursuit and combo-style multi-line | https://www.blockblast.com/ | Partial |
+| 04 | Multi-line clears and score/high-score progression | Single-player spatial block puzzle. Place available shapes on the grid, complete horizontal rows or vertical columns to clear space, and plan around limited remaining board area. Score/high-score pursuit and combo-style multi-line | https://www.blockblast.com/ | Partial |
+| 05 | Daily puzzle or challenge flow (verify availability/build) | Single-player spatial block puzzle. Place available shapes on the grid, complete horizontal rows or vertical columns to clear space, and plan around limited remaining board area. Score/high-score pursuit and combo-style multi-line | https://www.blockblast.com/ | Partial |
+| 06 | Adventure mode progression (official site lists Adventure experience) | Single-player spatial block puzzle. Place available shapes on the grid, complete horizontal rows or vertical columns to clear space, and plan around limited remaining board area. Score/high-score pursuit and combo-style multi-line | https://www.blockblast.com/ | Partial |
+| 07 | End-of-run/game-over and replay | Single-player spatial block puzzle. Place available shapes on the grid, complete horizontal rows or vertical columns to clear space, and plan around limited remaining board area. Score/high-score pursuit and combo-style multi-line | https://www.blockblast.com/ | Partial |
+| 08 | Settings, rewards and optional monetization review | Single-player spatial block puzzle. Place available shapes on the grid, complete horizontal rows or vertical columns to clear space, and plan around limited remaining board area. Score/high-score pursuit and combo-style multi-line | https://www.blockblast.com/ | Partial |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+Full inventory of all applicable levels, missions, maps, challenges, bosses, modes, puzzles, events, endings, expansion content and platform variants remains required. Add primary-source evidence and licensed media references for each verified phase.

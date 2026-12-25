@@ -1,22 +1,13 @@
-# Feature matrix — Bloons Td 6
+# Feature matrix — Bloons TD 6
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+Status: partial.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
-
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+| Area | Verified summary | Source | Status |
+|---|---|---|---|
+| Core gameplay | Players build and upgrade defensive towers along enemy paths, manage in-game resources, combine tower synergies and Hero abilities, and survive increasingly difficult rounds. Modes and events add boss encounters, map sequences, cooperative play, territory competition and custom challenge content. Exact tower stats, round formulas, upgrade prerequisites and balance values must be tied to a specific version. | https://ninjakiwi.com/ | Partial |
+| Phases/modes | First launch, account and tutorial; Map and difficulty selection; Early rounds and initial tower placement; Tower upgrades, targeting and economy management; Hero deployment and ability timing; Mid/late-round defence and advanced Bloon types; Boss Events and special rules; Odysseys and multi-map progression; Co-op and Contested Territory; Challenge/Content Browser creation and sharing; Rewards, Monkey Knowledge and meta-progression | https://ninjakiwi.com/ | Partial |
+| Controls | Touch, mouse and controller inputs vary by platform. Core actions are selecting a tower/Hero, placing it on a legal map location, selecting/upgrading/setting targeting, activating abilities and navigating menus. Exact mappings and interface layouts must be verified on each platform. | https://ninjakiwi.com/ | Partial |
+| Settings/accessibility | Incomplete inventory; verify exact platform/build | Pending | Open |
+| Progression/content | Core loop documented; exhaustive roster pending | https://ninjakiwi.com/ | Partial |
+| Audio/visual/media | External links only; no reuse rights established | https://ninjakiwi.com/ | Open |
+| Platform/version differences | Separate platform and edition verification required | https://ninjakiwi.com/; https://support.ninjakiwi.com/; https://play.google.com/store/apps/details?id=com.ninjakiwi.bloonstd6; https://store.playstation.com/en-us/concept/10000502/ | Open |
