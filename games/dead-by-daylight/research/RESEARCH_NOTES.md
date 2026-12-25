@@ -1,28 +1,31 @@
-# Research notes — Dead by daylight
+# Dead by Daylight — research notes
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Current core Dead by Daylight asymmetric multiplayer game, with platform, chapter, licensed character and live-service patch version explicitly recorded. Separate the original 4v1 game from mobile edition and spin-offs; licensed chapters have independent rights and availability.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified overview
+Asymmetric online horror match: one Killer hunts four Survivors. Killers use unique powers to hunt, down and hook Survivors; Survivors cooperate to repair generators, power exit gates and escape. The official game guide outlines killer hunt/chase/hook basics and survivor generator/escape objectives. The roster, maps, perks, items and rules evolve through live updates.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Core loop and systems
+Queue and select role/character/loadout → enter a procedurally selected map layout → Killer patrols, tracks, chases and hooks; Survivors repair generators, heal, rescue and evade → objectives progress and hooks/downs alter match state → power exit gates or trigger alternate endgame conditions → escape or sacrifice → results, progression and challenges.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+4v1 asymmetrical multiplayer; Killer powers and add-ons; Survivor perks/items/offerings; generator repair skill checks; chase, vault and pallet interactions; hooks, rescues, healing and status effects; map offerings and procedural layout; bloodpoints/progression; archives/tomes/challenges; matchmaking and cross-platform features subject to current patch.
+
+## Controls
+Role-specific third-person Survivor and first-person Killer control schemes vary by platform. Capture movement, camera, interact, repair/heal, skill-check, vault/pallet, item use, attack/power, pickup/carry/hook, menu and accessibility bindings for the current build. Mobile controls must not be copied from PC/console.
+
+## Content inventory boundary
+The game has a large evolving roster of original and licensed Killers/Survivors, realms/maps, perks, items, offerings, cosmetics, chapters and events. No static character or content count is asserted. Record each patch, chapter, licensing status, platform availability and gameplay changes separately.
+
+## Phases
+Client/account → role and character/loadout → matchmaking → map offering and loading → objective/chase phase → generator/exit-gate progression or endgame → escape/sacrifice result → bloodpoint/progression/challenge updates. Custom matches and tutorial flows need separate indexes.
+
+## Official sources
+- Dead by Daylight official site — https://deadbydaylight.com/
+- Official gameplay and role guide — https://deadbydaylight.com/game/
+- Behaviour Interactive official site — https://www.bhvr.com/
+
+## Outstanding research
+Current patch-specific roster, maps, perks, powers, add-ons, items, offerings, status effects, event rules and progression; exact match formulas and timings; platform/crossplay parity; matchmaking and server status; licensed IP rights; accessibility; control mappings and full QA.
+
+Only the linked official developer, publisher or platform material is treated as primary evidence. Mutable content, availability and service claims require a dated build-specific recheck.

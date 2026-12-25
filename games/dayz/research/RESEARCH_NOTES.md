@@ -1,28 +1,31 @@
-# Research notes — Dayz
+# DayZ — research notes
 
-**Status:** UNRESEARCHED unless a verified source is recorded in the game README.
+## Scope
+Standalone DayZ survival sandbox, with PC, console and current platform editions distinguished. Track Chernarus, Livonia and any additional terrain/DLC as separate map records. Do not conflate with the original ARMA 2 DayZ mod or DayZ-inspired games.
 
-## Bibliography
-| Source title | Publisher / author | URL | Source type | Edition / platform | Date checked | What it verifies |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Official product/manual/media/support | Pending | Pending | Pending |
+## Verified overview
+Persistent online open-world survival sandbox set in a post-apocalyptic world. Players search for food, water, clothing, medical supplies and equipment while managing hunger, thirst, temperature, injury, infection and threats from infected and other players. Bohemia's official description identifies a 60-player server experience; its community reference details hunting, crafting, injury simulation, transferable disease, persistent loot economy and improvised base building.
 
-## Required research sections
-- Exact title, edition, release/version lineage and publisher/developer.
-- Official game/product page, manual, help/support pages and official media gallery.
-- Supported platforms and requirements where documented.
-- All gameplay modes and core loop.
-- Main menu, submenus, first-run onboarding and HUD.
-- Controls by platform/input device, including default bindings and remapping.
-- Game settings and accessibility options.
-- Characters, classes, vehicles, plants/zombies, factions, weapons, equipment or other game-specific entities.
-- Maps, tracks, levels, missions, chapters, arenas, environments and progression phases.
-- Gameplay mechanics, movement, camera, combat, physics, scoring and AI.
-- Progression, inventory, customization, unlocks, achievements and saves.
-- Multiplayer, matchmaking, network model and server dependency where documented.
-- Audio, music, animation, visual effects and art direction.
-- Version, platform, DLC, remaster and update differences.
-- Media source and asset rights assessment.
+## Core loop and systems
+Join a server and spawn → orient using terrain and landmarks → scavenge food, water, clothing and tools → monitor health, hydration, energy and temperature → avoid or fight infected and players → hunt, cook, craft and treat injuries → establish alliances or evade others → maintain equipment/base and survive across sessions.
 
-## Evidence standard
-Attach a URL and concise evidence note to each claim. Mark unverified details as unknown. Fan wikis, reviews and community guides may supplement but must not replace official documentation when official documentation exists. Do not scrape inaccessible apps or restricted content.
+Persistent multiplayer servers; character survival needs; injury and medical treatment; diseases and immunity; temperature and weather; hunting/fishing/cooking; crafting; inventory and item condition; firearms/melee; infected AI; player PvP/cooperation; loot economy; vehicles; base building; map navigation and server rules/mods.
+
+## Controls
+First-person/third-person survival controls vary by PC and console. Capture movement, stance, inventory, item combining, hotbar, aiming/fire, melee, interaction, voice chat, map/navigation, vehicle operation, building and radial/menu inputs per platform. No universal exact binding list is asserted.
+
+## Content inventory boundary
+Official materials identify Chernarus as a 230 km² terrain and describe Livonia as a separate terrain; maps, spawn regions, towns, military sites, loot tables, wildlife, infected types, vehicles, weapons, crafting recipes and base-building pieces require version-specific enumeration. Server mods create additional content and must be separated from vanilla.
+
+## Phases
+Launch → choose official/community server and character → spawn → early survival and orientation → inland/loot progression → player encounters and group formation → crafting/medical/base progression → ongoing persistent survival, death and respawn. There is no fixed campaign or universal win state.
+
+## Official sources
+- Bohemia Interactive official DayZ page — https://www.bohemia.net/en/games/dayz
+- Bohemia Interactive community DayZ reference — https://community.bohemia.net/wiki/DayZ
+- Steam DayZ official store listing — https://store.steampowered.com/app/221100/DayZ/
+
+## Outstanding research
+Current build and platform differences; server caps/rules and official network status; complete terrain/loot/weapon/vehicle/animal/infected/crafting/medical catalogues; status effects and treatment mechanics; persistence and wipe policies; mod ecosystem boundaries; controls/accessibility; server and community media rights.
+
+Only the linked official developer, publisher or platform material is treated as primary evidence. Mutable content, availability and service claims require a dated build-specific recheck.

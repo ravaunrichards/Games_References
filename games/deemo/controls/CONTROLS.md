@@ -1,24 +1,15 @@
-# Controls and configurations — Deemo
+# DEEMO — controls and settings
 
-**Research status:** UNRESEARCHED
+## Known input model
+Touchscreen tapping is the original mobile input baseline. Console/PC editions may use controller, keyboard or touch depending on version. Capture timing calibration, note speed, lane layout, pause/retry, display/audio options and accessibility for each exact edition; do not infer Reborn or Last Recital controls.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+## Required exact-build capture
+- [ ] Movement, camera and navigation.
+- [ ] Primary/secondary actions and contextual interactions.
+- [ ] Inventory, menus, pause, restart and save controls.
+- [ ] Vehicle, multiplayer or rhythm-specific inputs where applicable.
+- [ ] Default bindings, remapping and alternate input support.
+- [ ] Sensitivity, timing calibration, audio and display options.
+- [ ] Accessibility, subtitles, language and assist options.
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+Do not guess exact bindings. Record platform, edition, build, source, and capture date.
