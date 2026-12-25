@@ -1,13 +1,8 @@
 sequence,subject,source_page,direct_media_url,creator_or_owner,license,redistribution_allowed,attribution,restrictions,capture_date,sha256,local_path,status
-00,"Official cover / key art",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-01,"Title screen and main menu",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-02,"First-run setup and tutorial",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-03,"Early gameplay / first phase",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-04,"Mid-game / intermediate phase",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-05,"Advanced gameplay / endgame",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-06,"Characters, vehicles, plants, zombies, units or equipment",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-07,"Maps, routes, arenas and environments",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-08,"HUD, inventory, menus and UI",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-09,"Controls, graphics, audio and accessibility settings",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-10,"Cutscenes, story beats and endings",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-11,"Multiplayer, results, DLC and version differences",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
+00,"Official key art",https://www.ea.com/games/need-for-speed/need-for-speed-heat,,Electronic Arts,Copyrighted / commercial redistribution not verified,NO,Electronic Arts,External reference only; do not mirror without written commercial permission,2026-12-25,,,EXTERNAL_REFERENCE_ONLY
+01,"Official launch trailer",https://www.ea.com/games/need-for-speed/need-for-speed-heat,,Electronic Arts,Copyrighted / commercial redistribution not verified,NO,Electronic Arts,External reference only; do not mirror without written commercial permission,2026-12-25,,,EXTERNAL_REFERENCE_ONLY
+02,"Garage and vehicle presentation",https://www.ea.com/games/need-for-speed/need-for-speed-heat,,Electronic Arts,Copyrighted / commercial redistribution not verified,NO,Electronic Arts,External reference only; do not mirror without written commercial permission,2026-12-25,,,EXTERNAL_REFERENCE_ONLY
+03,"Night city street race",https://www.ea.com/games/need-for-speed/need-for-speed-heat,,Electronic Arts,Copyrighted / commercial redistribution not verified,NO,Electronic Arts,External reference only; do not mirror without written commercial permission,2026-12-25,,,EXTERNAL_REFERENCE_ONLY
+04,"Wet-road reflections and urban driving",https://www.ea.com/games/need-for-speed/need-for-speed-heat,,Electronic Arts,Copyrighted / commercial redistribution not verified,NO,Electronic Arts,External reference only; do not mirror without written commercial permission,2026-12-25,,,EXTERNAL_REFERENCE_ONLY
+05,"Tunnel driving and lighting",https://www.ea.com/games/need-for-speed/need-for-speed-heat,,Electronic Arts,Copyrighted / commercial redistribution not verified,NO,Electronic Arts,External reference only; do not mirror without written commercial permission,2026-12-25,,,EXTERNAL_REFERENCE_ONLY
+06,"Police pursuit / day-night feature references",https://www.ea.com/games/need-for-speed/need-for-speed-heat,,Electronic Arts,Copyrighted / commercial redistribution not verified,NO,Electronic Arts,External reference only; do not mirror without written commercial permission,2026-12-25,,,EXTERNAL_REFERENCE_ONLY
