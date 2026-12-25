@@ -1,24 +1,13 @@
-# Controls and configurations — Call of Duty: Black Ops
+# Controls and settings — Call of Duty: Black Ops (series reference; Black Ops 6 multiplayer sample)
 
-**Research status:** UNRESEARCHED
+**Status:** PARTIAL / NOT YET CAPTURED. Controls are not asserted unless supported by a source.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / area | Verified information | Source / limitation |
+| --- | --- | --- |
+| Black Ops 6 PC keyboard/mouse | No complete current bindings captured from official sources in this batch. | Pending exact PC settings capture. |
+| Black Ops 6 PlayStation / Xbox | No complete controller mappings captured from official sources in this batch. | Pending per-console settings capture. |
+| Other Black Ops editions | Do not infer from Black Ops 6; separate edition-specific settings are required. | Pending individual title research. |
+| Progression / menu | Player XP, Weapon XP and Battle Pass XP are separate progression concepts; controls not mapped. | Official Black Ops 6 guide. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Required capture
+For each edition and input device document movement/camera, combat, aim, abilities, interact, inventory, menus, objectives, communication, scoreboard, accessibility, sensitivity, hold/toggle behavior, remapping and reset. Save source URL, platform, edition/build and date. Do not treat one edition's bindings as universal.

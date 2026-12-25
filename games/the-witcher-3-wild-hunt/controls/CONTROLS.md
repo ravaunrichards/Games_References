@@ -1,24 +1,14 @@
-# Controls and configurations — The Witcher 3: Wild Hunt
+# Controls and settings — The Witcher 3: Wild Hunt
 
-**Research status:** UNRESEARCHED
+**Status:** PARTIAL / NOT YET CAPTURED. Controls are not asserted unless supported by a source.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / area | Verified information | Source / limitation |
+| --- | --- | --- |
+| PC keyboard/mouse | Full default bindings not captured from an official control source in this batch. | Pending exact PC build capture. |
+| PlayStation controller | DualSense features are mentioned for PS5; exact game bindings not captured. | Pending exact PS5 manual/menu capture. |
+| Xbox controller | Full current mapping not captured. | Pending Xbox settings/manual. |
+| Nintendo Switch | Official site confirms Switch availability; exact control layout not captured. | Pending Switch controls capture. |
+| Signs / alchemy / Witcher Senses | Contextual mappings not transcribed. | Capture each input profile and hold/toggle behavior. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Required capture
+For each edition and input device document movement/camera, combat, aim, abilities, interact, inventory, menus, objectives, communication, scoreboard, accessibility, sensitivity, hold/toggle behavior, remapping and reset. Save source URL, platform, edition/build and date. Do not treat one edition's bindings as universal.

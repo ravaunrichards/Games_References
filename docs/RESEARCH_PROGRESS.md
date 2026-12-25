@@ -2,39 +2,57 @@
 
 Last updated: 2026-12-25
 
-## Catalogue baseline
+## Catalogue status
 
 - Total catalogue entries: **487**
-- `RESEARCHED_PARTIAL`: **10**
-- `SOURCES_FOUND`: **5**
-- `UNRESEARCHED`: **472**
-- Fully verified/completed titles: **0**
+- `RESEARCHED_PARTIAL`: **18**
+- `SOURCES_FOUND`: **4**
+- `UNRESEARCHED`: **465**
+- `RESEARCHED_VERIFIED` or `RESEARCHED_COMPLETE`: **0**
 
-These are research-state counts, not game implementation counts. A game folder and its nine reference templates are not evidence that the title has been fully investigated.
+These are research counts, not implementation counts. The 487 folders contain reference scaffolding; a folder does not mean a full game inspection, a complete asset collection or a playable GameWave implementation.
 
-## Latest completed research batch
+## Titles with partial primary-source research
 
-The latest batch added source-backed partial records for:
+- Grand Theft Auto: Vice City
+- Plants vs. Zombies (Original)
+- Grand Theft Auto: San Andreas
+- Need for Speed Heat
+- Need for Speed Unbound
+- EA SPORTS FC 26
+- Fortnite
+- PUBG: Battlegrounds
+- Minecraft
+- Cyberpunk 2077
+- Grand Theft Auto V
+- Red Dead Redemption 2
+- VALORANT
+- Counter-Strike 2
+- Apex Legends
+- Call of Duty: Warzone
+- League of Legends
+- Elden Ring
+- Overwatch 2
+- Fallout 4
+- The Witcher 3: Wild Hunt
+- Call of Duty: Black Ops (current evidence sample: Black Ops 6 Multiplayer)
 
-- **Fortnite** — official Battle Royale description and Epic support guidance for input-specific control settings.
-- **PUBG: Battlegrounds** — official 100-player match loop, Solo/Duo/Squad, Training Mode, vehicles, Blue Zone and published PC keyboard/mouse commands.
-- **Minecraft** — official sandbox overview and definitions for Survival, Hardcore, Creative, Adventure and Spectator modes; controls and edition parity remain open.
-- **Cyberpunk 2077** — official story/world, combat approaches, build progression, Update 2.0 skill-system notes and Phantom Liberty/Dogtown scope.
+## Latest batch summary
 
-Each of these titles is marked `RESEARCHED_PARTIAL`, not complete.
+The fourth batch adds partial official-source records for Overwatch 2, Fallout 4, The Witcher 3: Wild Hunt and Call of Duty: Black Ops (Black Ops 6 sample only). The records cover verified game systems, public official source references, partial phase indices, controls status, feature matrices, media references and rights notes.
 
 ## Rights and media status
 
-- Official publisher pages and support materials are linked for factual reference.
-- This batch did not download or mirror any publisher-owned screenshots, videos, logos, game files, models, textures, UI art, music, dialogue or effects.
-- An official webpage being publicly accessible does not authorize commercial copying or redistribution.
-- No protected asset should be integrated into GameWave without a licence or written permission covering the exact intended use.
-- Where rights are not available, GameWave should use original characters, vehicles, environments, maps, audio, UI and code.
+- Official publisher/platform product pages, help pages and announcements are linked for factual research.
+- Publisher-owned screenshots, gameplay footage, logos, models, textures, UI, music, voice, effects and executable game files have not been mirrored into this batch.
+- A public page or trailer is not a commercial asset licence.
+- Do not integrate protected content into GameWave without exact rights or written commercial permission.
+- For unrestricted use, create original GameWave characters, maps, missions, vehicles, equipment, environments, sounds, UI and code; use third-party CC0/licensed assets only after checking the exact file's terms and provenance.
 
 ## Completion definition
 
-A title is not complete until its exact editions/platforms and versions are identified; menus, modes, settings and controls are documented; every applicable story phase/map/mission/level/progression path is indexed; key entities and game systems are catalogued; media sources and dates are recorded; every locally acquired file has provenance, licence, attribution and SHA-256; and the records have been reviewed. Unknown information must remain explicitly unknown.
+A title is complete only after editions/platforms/versions are identified; menus, modes, settings and controls are documented; every applicable mission/map/phase/progression path is indexed; key entities and mechanics are catalogued; media and asset provenance/licences/attribution/checksums are recorded; and the documentation is reviewed. Unknown information remains explicitly unknown.
 
 ## GameWave scope
 
-GameWave is a game feature inside TIKORA. This reference library is for game research and original game-development guidance only; it does not authorize adding social-network features to GameWave.
+GameWave is a game feature inside TIKORA, not a social-network product. This repository is a research/reference library and does not itself implement the GameWave application or playable games.

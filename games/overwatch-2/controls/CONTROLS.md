@@ -1,24 +1,14 @@
-# Controls and configurations — Overwatch 2
+# Controls and settings — Overwatch 2
 
-**Research status:** UNRESEARCHED
+**Status:** PARTIAL / NOT YET CAPTURED. Controls are not asserted unless supported by a source.
 
-## Platforms to verify
-| Platform | Input device | Default controls source | Remapping supported? | Verified? |
-|---|---|---|---|---|
-| PC | Keyboard/mouse | Pending | Pending | No |
-| PC / console | Controller/gamepad | Pending | Pending | No |
-| Mobile | Touchscreen | Pending | Pending | No |
-| Other supported platform | Platform-specific | Pending | Pending | No |
+| Platform / area | Verified information | Source / limitation |
+| --- | --- | --- |
+| PC keyboard/mouse | No complete current official bindings captured in this batch. | Record in-game Controls per current patch. |
+| PlayStation controller | No complete current official mapping captured. | Record console-specific bindings and controller settings. |
+| Xbox controller | No complete current official mapping captured. | Record console-specific bindings and controller settings. |
+| Hero abilities | Actions and cooldowns depend on selected hero; exact ability matrix not transcribed. | Use official hero directory and current patch notes for each hero. |
+| Accessibility / remapping | Not yet fully researched. | Capture sensitivity, reticle, subtitles, color options, aim assist and remapping where applicable. |
 
-## Control areas to document
-- Movement, navigation and camera.
-- Primary/secondary actions.
-- Combat, aiming, blocking, abilities or sports actions where relevant.
-- Vehicle steering, acceleration, braking, transmission and camera where relevant.
-- Interactions, inventory, building, targeting, menus and map.
-- Pause, restart, save, accessibility and UI navigation.
-
-## Configuration areas to verify
-Graphics quality, resolution, frame-rate, field of view, camera sensitivity, mouse sensitivity, controller sensitivity/dead zone, key/button mapping, vibration, audio mix, music, effects, dialogue/voice, subtitles, language, difficulty, accessibility, HUD, network and save options.
-
-Record exact defaults only from the specific game edition and platform. Distinguish verified options from options that are not supported or not yet checked. Every Gamewave control setting that is derived from this research must be implemented and tested before being called functional.
+## Required capture
+For each edition and input device document movement/camera, combat, aim, abilities, interact, inventory, menus, objectives, communication, scoreboard, accessibility, sensitivity, hold/toggle behavior, remapping and reset. Save source URL, platform, edition/build and date. Do not treat one edition's bindings as universal.

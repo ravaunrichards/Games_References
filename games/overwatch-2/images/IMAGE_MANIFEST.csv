@@ -1,13 +1,3 @@
-sequence,subject,source_page,direct_media_url,creator_or_owner,license,redistribution_allowed,attribution,restrictions,capture_date,sha256,local_path,status
-00,"Official cover / key art",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-01,"Title screen and main menu",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-02,"First-run setup and tutorial",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-03,"Early gameplay / first phase",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-04,"Mid-game / intermediate phase",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-05,"Advanced gameplay / endgame",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-06,"Characters, vehicles, plants, zombies, units or equipment",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-07,"Maps, routes, arenas and environments",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-08,"HUD, inventory, menus and UI",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-09,"Controls, graphics, audio and accessibility settings",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-10,"Cutscenes, story beats and endings",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
-11,"Multiplayer, results, DLC and version differences",PENDING,PENDING,PENDING,PENDING,NO,PENDING,PENDING,PENDING,PENDING,PENDING,NOT_DOWNLOADED
+"sequence","subject","source_page","direct_media_url","creator_or_owner","license","redistribution_allowed","attribution","restrictions","capture_date","sha256","local_path","status"
+"01","Official Overwatch hero directory","https://overwatch.blizzard.com/en-us/heroes/","","Blizzard Entertainment","Publisher-owned images; external reference only","NO","Blizzard Entertainment","Do not mirror hero art, character models or logos.","2026-12-25","","","EXTERNAL_REFERENCE_ONLY"
+"02","Official Overwatch mode update","https://news.blizzard.com/en-us/article/24215720/directors-take-overwatch-your-way","","Blizzard Entertainment","Publisher-owned media; external reference only","NO","Blizzard Entertainment","Use text as time-scoped mode reference.","2026-12-25","","","EXTERNAL_REFERENCE_ONLY"

@@ -1,77 +1,48 @@
-# Call of Duty: Black Ops
+# Call of Duty: Black Ops (series reference; Black Ops 6 multiplayer sample)
 
 - **Reference ID:** `call-of-duty-black-ops`
-- **Reference categories:** first-person-shooter
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** first-person-shooter
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+This catalogue folder is a broad Call of Duty: Black Ops franchise reference. The verified sample in this research pass is specifically Black Ops 6 Multiplayer, not every Black Ops campaign or edition. Activision's guide describes Free-for-All and team-based multiplayer structures, mode-specific objectives, maps and playlist rotation, plus separate Player XP, Weapon XP and Battle Pass XP progression.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Gameplay loop
+1. Select Multiplayer and a current playlist in the specifically documented Black Ops 6 build.
+2. Join a Free-for-All or team-based match according to the playlist.
+3. Learn the objective, map and match flow while configuring controls.
+4. Earn Player XP, Weapon XP and Battle Pass XP through matches and challenges.
+5. Unlock player ranks, weapon attachments and seasonal rewards through their respective progression tracks.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified systems
+- The reference folder covers the Black Ops series; exact facts in this batch apply to Black Ops 6 Multiplayer only.
+- Activision's guide describes Free-for-All (all enemies are hostile) and Team gameplay (work with teammates).
+- The official guide describes multiple Core and Strike map playlists and says featured playlists can change regularly.
+- Examples in the guide include Team Deathmatch, Domination and Kill Confirmed; exact mode inventory varies by edition/update.
+- Player XP ranks up and unlocks equipment/rewards; Weapon XP unlocks weapon attachments; Battle Pass XP advances seasonal content.
+- The source notes that playlists change regularly, so this research record is not a permanent mode list.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Call%20of%20Duty%3A%20Black%20Ops%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Call%20of%20Duty%3A%20Black%20Ops%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls
+The official guide source used in this batch discusses match flow and modes but not the complete current controls. Capture keyboard/mouse and controller bindings from Black Ops 6's exact in-game Settings. The broader Black Ops series includes multiple editions and control changes, so do not use Black Ops 6 mappings as a series-wide reference. Record movement, stance, tactical sprint, aim/fire, reload, weapon swap, equipment, scorestreak, ping/communication, interaction, map, scoreboard and accessibility by edition.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official source register
+- **Call of Duty — Black Ops 6 Multiplayer: How to Play** — https://www.callofduty.com/guides/blackops6/training/call-of-duty-guides-black-ops-6-multiplayer-how-to-play
+  - Type: Official Activision guide
+  - Evidence: Black Ops 6 multiplayer match flow, playlists and core/strike map context; specific sample edition only.
+- **Call of Duty — Black Ops 6 Multiplayer Guide** — https://www.callofduty.com/guides/blackops6/getting-started/call-of-duty-guides-black-ops-6-multiplayer-guide-cod-101-read-this-first
+  - Type: Official Activision guide
+  - Evidence: Team and Free-for-All structures, Player XP, Weapon XP, Battle Pass XP and unlock progression.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation direction
+Reference the high-level game loop, interaction patterns, quality bar, progression design and genre conventions. Create original GameWave worlds, characters, missions, maps, equipment, weapons, monsters, UI, models, textures, animations, sound, music and code. Protected title identities and assets require explicit commercial permissions or licences covering the actual use and distribution.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media status
+Only official page/video references are listed. No publisher-owned imagery, gameplay video, audio, models, textures, code or game package was downloaded or stored in the repo.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Remaining research
+Black Ops 6 guide supports Free-for-All/Team match structures, objective examples, playlist rotation and three XP tracks. This does not complete the broader Black Ops series folder: editions/campaigns, maps, weapons, controls, Zombies modes, story missions, progression, accessibility and rights must be researched separately.
 
-## Required child folders
-```
-call-of-duty-black-ops/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial research, not a complete edition/phase inventory or a completed GameWave implementation.

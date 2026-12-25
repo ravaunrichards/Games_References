@@ -1,27 +1,24 @@
 # Rights review — Fallout 4
 
-**Overall status:** PENDING. No implied permission is granted by creating this folder or linking to a source.
+**Decision:** `EXTERNAL_REFERENCE_ONLY`; commercial reuse and redistribution not approved.  
+**Review date:** 2026-12-25
 
-## Rights checklist
-- [ ] Publisher/developer and copyright owner identified.
-- [ ] Screenshot/key art licence checked.
-- [ ] Characters, creatures and distinctive designs checked.
-- [ ] Cars/vehicle models, manufacturer marks and liveries checked.
-- [ ] Plants, zombies, units, costumes and other franchise-specific entities checked.
-- [ ] Maps, levels, buildings, worlds and layouts checked.
-- [ ] Logos, trademarks, trade dress and UI artwork checked.
-- [ ] Music, sound effects, voice and other recordings checked.
-- [ ] 3D models, meshes, textures, shaders, rigs and animations checked.
-- [ ] Source code, SDK, modding and fan-content terms checked.
-- [ ] Commercial use, modification, storage, public display and redistribution permissions recorded.
-- [ ] Required attribution and notices recorded.
-- [ ] Written permission/licence attached or linked when needed.
-- [ ] SHA-256 checksums recorded for approved local files.
+## Sources reviewed
+- Bethesda — Fallout 4 Anniversary Edition / Welcome Home: https://fallout.bethesda.net/en-US/games/fallout-4/welcome-home
+- Bethesda — Fallout 4: Player Freedom in an Open World: https://bethesda.net/en-US/news/fallout-4-player-freedom-in-an-open-world
+- Bethesda — Anniversary Edition details: https://fallout.bethesda.net/en-US/games/fallout-4/welcome-home
 
-## Decision
-- **External reference only** until a source grants the intended rights.
-- **Approved local asset** only after its exact licence/permission is recorded.
-- **Gamewave original replacement** where rights are not available.
-- **Blocked** where the planned use requires permission that has not been granted.
+## Rights assessment
+Bethesda/ZeniMax and other rights holders control Fallout 4's identity, characters, factions, Commonwealth locations, creatures, Power Armor designs, weapons, interface, models, textures, sound, music and code. Official pages are not permission to reuse these materials. No publisher content was downloaded. Gamewave should create an original post-apocalyptic world, characters, equipment, settlements and UI unless exact commercial rights are secured.
 
-Do not extract assets from game installations, application packages, protected downloads or private services. Real vehicle brands, professional team/league identities, celebrity likenesses, franchise characters and signature artwork can require separate licences.
+## Clearance checklist
+- [ ] Exact content creator and rights holder identified.
+- [ ] Exact licence/version and terms saved.
+- [ ] Commercial use, modification, distribution, sublicensing and public display explicitly allowed.
+- [ ] Trademarks, likenesses, music, voice and third-party embedded material separately cleared.
+- [ ] Attribution and notices recorded.
+- [ ] Written permission attached where needed.
+- [ ] Original filename, download date, SHA-256 and repository path recorded for any approved local asset.
+- [ ] Independent rights approval completed before GameWave integration/public release.
+
+No publisher-owned game assets were acquired in this batch.

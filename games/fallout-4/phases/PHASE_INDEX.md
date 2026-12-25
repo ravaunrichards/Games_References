@@ -1,21 +1,16 @@
-# Phase and content index — Fallout 4
+# Phase and gameplay index — Fallout 4
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** PARTIAL. This table captures broad phases and systems only.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase / system | Scope | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Vault / character introduction | Sole Survivor exits the Vault into the post-nuclear world | Bethesda product page | Verified premise; exact intro mission sequence not indexed |
+| 02 | Commonwealth exploration | Explore locations and meet characters/factions | Bethesda product page | Verified broad world scope |
+| 03 | S.P.E.C.I.A.L. / Perk development | Develop skills and choose Perks for a preferred playstyle | Bethesda product page | Verified |
+| 04 | Quests / factions / choices | Take quests, join factions and influence outcomes | Bethesda product page | Verified broad scope; full quest index pending |
+| 05 | Scavenging / weapon modification | Collect resources and customize equipment | Bethesda pages | Verified broad systems |
+| 06 | Workshop settlement building | Build and improve settlements in the wasteland | Bethesda player-freedom article | Verified |
+| 07 | Expansion content | Automatron, Far Harbor, Wasteland Workshop, Contraptions Workshop, Vault-Tec Workshop and Nuka-World | Bethesda Anniversary Edition page | Verified list |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirement
+Record every relevant mission, quest, chapter, map, level, arena, objective, playlist, rank tier, boss, expansion and ending, or all sandbox progression states where there is no linear campaign. Each record requires source, edition/platform/build and factual review notes. Do not mark complete with a partial system index.

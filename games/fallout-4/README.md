@@ -1,77 +1,51 @@
 # Fallout 4
 
 - **Reference ID:** `fallout-4`
-- **Reference categories:** open-world
-- **Research status:** UNRESEARCHED
-- **Media acquisition:** NOT DOWNLOADED
-- **Asset rights:** PENDING — no proprietary asset may be added without permission/licence evidence.
+- **Reference category:** open-world
+- **Research status:** `RESEARCHED_PARTIAL`
+- **Research checked:** 2026-12-25
+- **Media acquisition:** `EXTERNAL_REFERENCE_ONLY`
+- **Asset rights:** `PENDING`
 
-## Purpose
-Use this title as a quality and feature reference for Gamewave. Study its original identity, design, game loop, controls, options, progression, environments, characters/vehicles/units, visual effects, audio, and level/mission phases. Build original Gamewave implementations; do not present this folder as authorization to clone or redistribute the commercial game.
+## Verified overview
+Fallout 4 is an open-world role-playing game set in the post-nuclear Commonwealth. Bethesda describes the player character as the Sole Survivor, whose development is shaped by the S.P.E.C.I.A.L. attributes and Perks. The official material emphasizes player choice, faction and quest decisions, weapon modification, Power Armor, settlement construction and optional crafting. The Anniversary Edition bundles the base game, six official add-ons and Creation Club content; edition availability should be checked by platform and region.
 
-## Source register
-**Publisher/source lead:** Identify and verify the game's publisher/developer official website, support/manual pages, and permitted media sources.
+## Gameplay loop
+1. Leave the Vault as the Sole Survivor and explore the Commonwealth.
+2. Complete quests, meet characters and choose how to interact with factions.
+3. Develop the character through S.P.E.C.I.A.L. attributes and Perks.
+4. Scavenge resources, modify weapons and equipment, and use crafting/Workshop systems.
+5. Build and maintain settlements, explore locations and pursue the main story or optional activities.
 
-**Source verification:** not yet completed. Start with the publisher's official product, news, support, and media pages; do not assume a search-result or fan-site image is licensed.
+## Verified systems
+- S.P.E.C.I.A.L. attributes and Perks allow different character approaches including stealth, hacking, dialogue and direct combat.
+- The Commonwealth contains hundreds of locations, characters, quests and factions according to Bethesda's current page.
+- Workshop settlement building allows the player to rebuild parts of the wasteland.
+- Weapons can be customized and modified; Power Armor is a major equipment system.
+- Official Anniversary Edition product page lists the base game, six add-ons (Automatron, Wasteland Workshop, Far Harbor, Contraptions Workshop, Vault-Tec Workshop and Nuka-World) and more than 150 Creation Club items.
+- Bethesda's older player-freedom article says modding and settlement/crafting customization are central design themes.
 
-- [Discovery search — official site, gameplay, controls and features](https://www.google.com/search?q=%22Fallout%204%22%20official%20game%20website%20screenshots%20controls%20manual%20features)
-- [Discovery search — official screenshots/media gallery](https://www.google.com/search?q=%22Fallout%204%22%20official%20screenshots%20media%20gallery%20gameplay)
-- Search links are discovery aids only, not verified source citations or proof of asset rights.
+## Controls
+The official sources reviewed for this batch focus on game systems and edition content rather than complete controls. Capture PC keyboard/mouse, PlayStation and Xbox controls from the exact current build and in-game Control settings. Record movement, camera, V.A.T.S., aim/fire, reload, weapon switch, Pip-Boy, Workshop mode, dialogue, stealth, Power Armor, companion commands, map, inventory and remapping. Do not assume Fallout 4 control mappings match Fallout 76 or other entries.
 
-## Full gameplay and phase coverage
-Record evidence for every phase that exists in this title:
-- Box art/key art and official title identity.
-- Boot/loading, legal notices, first-run setup, accessibility and onboarding.
-- Main menu, submenus, lobby, character/vehicle/unit selection.
-- Tutorials and first playable section.
-- Each campaign chapter, mission, map, world, match mode, tournament round, level group or progression tier.
-- Early, middle, advanced and endgame gameplay.
-- Characters, playable classes, vehicles, wildlife, units, plants, zombies, weapons, equipment and customization as relevant.
-- Environments, maps, routes, arenas, stadiums, tracks, buildings, biomes and interactive props.
-- HUD, inventory, shop, maps, objectives, scoreboards, pause screens and results.
-- Control diagrams, settings screens, graphics/audio/accessibility options.
-- Story cinematics, in-game cutscenes, mission transitions and endings.
-- DLC, expansions, seasonal features and major versions where applicable.
+## Official source register
+- **Bethesda — Fallout 4 Anniversary Edition / Welcome Home** — https://fallout.bethesda.net/en-US/games/fallout-4/welcome-home
+  - Type: Official current product page
+  - Evidence: Sole Survivor, Commonwealth, S.P.E.C.I.A.L., perks, settlements, crafting, factions, Power Armor, expansions and Creation Club.
+- **Bethesda — Fallout 4: Player Freedom in an Open World** — https://bethesda.net/en-US/news/fallout-4-player-freedom-in-an-open-world
+  - Type: Official Bethesda news
+  - Evidence: Open-world player freedom, Workshop settlement building, weapons crafting and optional customization.
+- **Bethesda — Anniversary Edition details** — https://fallout.bethesda.net/en-US/games/fallout-4/welcome-home
+  - Type: Official edition page
+  - Evidence: Base game, six official add-ons and over 150 Creation Club items listed for Anniversary Edition.
 
-Never label phase coverage complete until each applicable phase has a recorded source and review note.
+## GameWave implementation direction
+Reference the high-level game loop, interaction patterns, quality bar, progression design and genre conventions. Create original GameWave worlds, characters, missions, maps, equipment, weapons, monsters, UI, models, textures, animations, sound, music and code. Protected title identities and assets require explicit commercial permissions or licences covering the actual use and distribution.
 
-## Gameplay/features to research
-Document the title's core loop, modes, objectives, rules, AI, physics, collisions, movement, camera, combat/sports/racing/building/puzzle systems, progression, rewards, save behavior, multiplayer/network features, accessibility, performance and platform differences. Separate verified facts from inference.
+## Media status
+Only official page/video references are listed. No publisher-owned imagery, gameplay video, audio, models, textures, code or game package was downloaded or stored in the repo.
 
-## Original Gamewave implementation guidance
-- Preserve the reference's recognizable high-level genre expectations and quality bar.
-- Create original Gamewave names, characters, worlds, maps, models, textures, UI, music, sound effects, code and animations.
-- Use the same real-world car models, sports teams, famous characters or franchise-specific plants/zombies only when Gamewave has the required licences or written permissions.
-- Otherwise create original equivalents and identify them clearly as original Gamewave content.
-- Do not copy source code, extract game archives, rip models/textures/audio, bypass DRM, or scrape private/protected application data.
+## Remaining research
+Official Commonwealth, Sole Survivor, S.P.E.C.I.A.L./Perks, faction/quest, crafting, Workshop settlements, weapon modification, Power Armor and Anniversary Edition contents verified. Full quest/ending/settlement system index, item/creature/weapon catalogue, controls, accessibility, platform/patch differences and asset rights remain incomplete.
 
-## Required child folders
-```
-fallout-4/
-  README.md
-  research/          # title-specific verified facts, sources, research notes
-  media/             # authorized screenshots, video stills and media register
-  assets/            # permitted source assets and asset provenance
-  controls/          # controls by platform, mapping and configurations
-  phases/            # level, mission, mode and progression coverage
-  rights/            # licence, releases, restrictions and approvals
-```
-
-Create actual child-folder files as material is verified. Do not add empty or unlicensed binaries just to make the directory look complete.
-
-## Completion checklist
-- [ ] Official publisher/developer identified and verified.
-- [ ] Official product page and current/legacy edition identified.
-- [ ] Manuals, support and platform-specific control sources reviewed.
-- [ ] All relevant menus and configuration options researched.
-- [ ] Every applicable mission/level/map/mode/phase indexed.
-- [ ] Characters, cars, plants/zombies, units, equipment or other key entities catalogued.
-- [ ] Official screenshots/videos linked and dated.
-- [ ] Every locally stored image has source, creator, licence/permission, attribution and checksum.
-- [ ] Every asset has a rights decision and provenance record.
-- [ ] Game features and mechanics mapped to Gamewave requirements.
-- [ ] Version/platform differences documented.
-- [ ] Research reviewed and marked complete only with evidence.
-
-## Status
-`UNRESEARCHED` — folder scaffolding exists; this does not mean all research, images or assets have been downloaded.
+This is partial research, not a complete edition/phase inventory or a completed GameWave implementation.

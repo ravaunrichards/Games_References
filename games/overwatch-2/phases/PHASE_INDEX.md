@@ -1,21 +1,15 @@
-# Phase and content index — Overwatch 2
+# Phase and gameplay index — Overwatch 2
 
-**Status:** NOT RESEARCHED / NOT VERIFIED
+**Status:** PARTIAL. This table captures broad phases and systems only.
 
-Use this file to enumerate the actual content flow of the exact title, edition and platform. Do not assume every title has chapters or the same structure.
+| ID | Phase / system | Scope | Primary source | Verification |
+| --- | --- | --- | --- | --- |
+| 01 | Playlist selection | Select current competitive, unranked or alternative playlist | Blizzard Director's Take | Mode structure verified in the context described by the source |
+| 02 | Team / hero selection | Choose a Tank, Damage or Support hero | PlayStation role guide / official hero directory | Verified role structure |
+| 03 | Objective engagement | Coordinate around mode objective and map | Official product/role descriptions | General gameplay phase; individual mode rules need capture |
+| 04 | Team fight / ability use | Use hero weapons and abilities to create tactical advantages | Official hero directory | High-level system verified |
+| 05 | Match completion / progression | Complete mode objective and view match results | Blizzard mode update | Detailed rewards/seasonal rules pending |
+| 06 | Stadium / special modes | Use alternate playlist rules where currently enabled | Blizzard Director's Take | Availability must be rechecked by season |
 
-| Order | Phase / level / mission / map / mode | Edition | Platform | Primary mechanic | Reference source | Image/video manifest IDs | Verified |
-|---|---|---|---|---|---|---|---|
-| 00 | Startup / first-run setup | Pending | Pending | Pending | Pending | 00–02 | No |
-| 01 | Tutorial / onboarding | Pending | Pending | Pending | Pending | 02–03 | No |
-| 02 | Early game | Pending | Pending | Pending | Pending | 03 | No |
-| 03 | Mid-game | Pending | Pending | Pending | Pending | 04 | No |
-| 04 | Late-game / endgame | Pending | Pending | Pending | Pending | 05 | No |
-| 05 | Special modes / DLC / seasons | Pending | Pending | Pending | Pending | 11 | No |
-
-## Required capture coverage
-Record all applicable missions, maps, stages, tracks, arenas, campaigns, story chapters, match modes, tournament rounds, puzzle packs, levels, board states, bosses, factions, vehicles, units, characters and endings.
-
-For every row, record the exact title edition and platform, a source URL, review date, factual note, and related permitted image/video IDs. Keep separate phase sets where remasters, mobile editions, ports or updated editions differ.
-
-Do not claim phase coverage complete until each phase available in the selected edition has been checked.
+## Completion requirement
+Record every relevant mission, quest, chapter, map, level, arena, objective, playlist, rank tier, boss, expansion and ending, or all sandbox progression states where there is no linear campaign. Each record requires source, edition/platform/build and factual review notes. Do not mark complete with a partial system index.

@@ -1,22 +1,15 @@
-# Feature matrix — Call Of Duty Black Ops
+# Feature matrix — Call of Duty: Black Ops (series reference; Black Ops 6 multiplayer sample)
 
-**Status:** NOT RESEARCHED / NOT VERIFIED.
+**Status:** PARTIAL. Verified means the source supports the stated feature; pending means it has not yet been established.
 
-| Feature area | Exists in this exact edition? | Description / rules | Platform differences | Source | Gamewave implementation notes | Verified |
-|---|---|---|---|---|---|---|
-| Core gameplay loop | Unknown | Pending | Pending | Pending | Pending | No |
-| Modes / campaign / levels | Unknown | Pending | Pending | Pending | Pending | No |
-| Characters / vehicles / units / entities | Unknown | Pending | Pending | Pending | Pending | No |
-| World / levels / maps / tracks / arenas | Unknown | Pending | Pending | Pending | Pending | No |
-| Controls / input mapping | Unknown | Pending | Pending | Pending | Pending | No |
-| Physics / animation / interaction | Unknown | Pending | Pending | Pending | Pending | No |
-| UI / HUD / menu flow | Unknown | Pending | Pending | Pending | Pending | No |
-| Progression / inventory / unlocks | Unknown | Pending | Pending | Pending | Pending | No |
-| AI / opponents / NPCs | Unknown | Pending | Pending | Pending | Pending | No |
-| Multiplayer / matchmaking | Unknown | Pending | Pending | Pending | Pending | No |
-| Audio / music / dialogue | Unknown | Pending | Pending | Pending | Pending | No |
-| Save / cloud / account requirements | Unknown | Pending | Pending | Pending | Pending | No |
-| Accessibility / localization | Unknown | Pending | Pending | Pending | Pending | No |
-| Performance / device support | Unknown | Pending | Pending | Pending | Pending | No |
+| Feature | Status | Verified detail | Source | GameWave implementation implication |
+| --- | --- | --- | --- | --- |
+| Series coverage | Partial | Folder represents Black Ops franchise; detailed evidence in this batch is Black Ops 6 only. | Activision BO6 guides | Split every edition into separate child research records. |
+| Match structures | Verified for Black Ops 6 | Free-for-All and Team match structures documented. | Activision Multiplayer Guide | Implement playlist-specific team rules and clear objectives. |
+| Core / Strike maps | Verified for Black Ops 6 | Official guide references Core and Strike maps and playlist variants. | Activision How to Play | Maintain dated map rotation data. |
+| Modes | Partial | Official guide names Team Deathmatch, Domination, Kill Confirmed and other modes; playlist set changes. | Activision Multiplayer Guide | Do not hardcode a permanent mode list. |
+| Progression | Verified for Black Ops 6 | Player XP, Weapon XP and Battle Pass XP have separate uses. | Activision Multiplayer Guide | Separate account, weapon and seasonal reward progression. |
+| Controls | Not yet researched | No full current bindings captured. | Pending | Capture per platform/edition. |
 
-Do not copy code, protected visual assets or distinctive expression. Use this matrix to implement original Gamewave equivalents, or obtain written licences for any reused protected identity/content.
+## Safeguards
+Do not infer proprietary AI, anti-cheat, matchmaking or server implementation. GameWave must use original content and test actual gameplay, accessibility, fairness, persistence, performance and security.
