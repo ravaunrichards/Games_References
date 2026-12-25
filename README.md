@@ -16,6 +16,8 @@ Commercial game screenshots, box art, character designs, cars, plants, zombies, 
 - `games/<game-slug>/phases/` — title-specific level, mission, match, campaign and progression index.
 - `games/<game-slug>/assets/` — asset manifest, provenance, licence, and checksum tracking.
 - `games/<game-slug>/controls/` — per-platform controls and configuration research.
+- `games/<game-slug>/features/` — verified feature/mechanics matrix and Gamewave implementation mapping.
+- `games/<game-slug>/rights/` — title-specific IP, licensing and redistribution review.
 - `games/<game-slug>/features/` — menus, modes, phases, mechanics, progression, and UX references.
 - `games/<game-slug>/rights/` — rights and redistribution decision.
 - `catalog/REFERENCE_CATALOGUE.md` — full index by genre and franchise.
